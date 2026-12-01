@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T23:59:53.054Z",
+  "generatedAt": "2026-12-01T08:43:33.569Z",
   "sources": [
     {
       "name": "Hotelier India",
@@ -105,8 +105,7 @@
       "fetched": 10,
       "kept": 4,
       "dropped": {
-        "staff appointment": 1,
-        "too old": 2
+        "staff appointment": 2
       },
       "error": null
     },
@@ -118,8 +117,8 @@
       "kept": 4,
       "dropped": {
         "award announcement with no real content": 1,
-        "non-English": 1,
-        "too old": 2
+        "too old": 1,
+        "non-English": 1
       },
       "error": null
     },
@@ -130,6 +129,7 @@
       "fetched": 20,
       "kept": 4,
       "dropped": {
+        "several headlines in one title": 1,
         "award announcement with no real content": 1
       },
       "error": null
@@ -157,9 +157,11 @@
       "name": "Business Traveller",
       "ok": true,
       "fetched": 18,
-      "kept": 4,
+      "kept": 0,
       "dropped": {
-        "non-English": 5
+        "non-English": 2,
+        "sponsored": 1,
+        "no usable body text": 12
       },
       "error": null
     },
@@ -170,12 +172,17 @@
       "fetched": 10,
       "kept": 4,
       "dropped": {
-        "too old": 4
+        "too old": 5
       },
       "error": null
     }
   ],
   "droppedItems": [
+    {
+      "source": "Travel Trade Journal",
+      "title": "The Ritz-Carlton, Bangalore appoints Vidhya Srimathi as Director of Sales",
+      "reason": "staff appointment"
+    },
     {
       "source": "Travel Trade Journal",
       "title": "Radisson Blu Faridabad appoints Shubhankar Jyoti as General Manager",
@@ -193,115 +200,170 @@
     },
     {
       "source": "Hospitality Net",
-      "title": "RIU Hotels & Resorts rewards its top agencies in the United States and Canada at the ninth edition of the RIU Awards in Playa del Carmen",
+      "title": "Expedia Owns the Hotel Ads Inside ChatGPT, U.S. Hotel Deals Jump 30%, Heritage Earns Its Rate Premium",
+      "reason": "several headlines in one title"
+    },
+    {
+      "source": "Hospitality Net",
+      "title": "Introducing the HSMAI Europe Lifetime Achievement Award",
       "reason": "award announcement with no real content"
     },
     {
       "source": "Business Traveller",
-      "title": "Neue Einreiseregeln weltweit: Das hat sich aktuell geändert",
+      "title": "Deutschlands schlechteste Autobahn-Rastanlagen",
       "reason": "non-English"
     },
     {
       "source": "Business Traveller",
-      "title": "Streiks: Wir navigieren Sie durch die geplanten Ausstände",
+      "title": "This Outerwear Sets the Tone for Winter",
+      "reason": "sponsored"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "24 Dezember 2026",
+      "reason": "no usable body text"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "23 Dezember 2026",
+      "reason": "no usable body text"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Business Traveller Advents-Kalender, Tag 1: Gewinnen Sie 20 Stowey-Handsfree-Doppelhaken für die Reise!",
       "reason": "non-English"
     },
     {
       "source": "Business Traveller",
-      "title": "Ein Auftritt, sechs Airlines: Lufthansa Group App bündelt Airline-Services und Miles & More",
-      "reason": "non-English"
+      "title": "22 Dezember 2026",
+      "reason": "no usable body text"
     },
     {
       "source": "Business Traveller",
-      "title": "Wie Sie einen Extra-Tag in Colombo, Sri Lanka, verbringen können",
-      "reason": "non-English"
+      "title": "21 Dezember 2026",
+      "reason": "no usable body text"
     },
     {
       "source": "Business Traveller",
-      "title": "Return on Time: Woran sich ein gutes Event künftig messen lässt",
-      "reason": "non-English"
+      "title": "20 Dezember 2026",
+      "reason": "no usable body text"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "19 Dezember 2026",
+      "reason": "no usable body text"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "18 Dezember 2026",
+      "reason": "no usable body text"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "17 Dezember 2026",
+      "reason": "no usable body text"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "16 Dezember 2026",
+      "reason": "no usable body text"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "15 Dezember 2026",
+      "reason": "no usable body text"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "14 Dezember 2026",
+      "reason": "no usable body text"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "13 Dezember 2026",
+      "reason": "no usable body text"
     }
   ],
   "items": [
     {
-      "title": "Adani may take stake in existing airline or back startup, says group CFO",
-      "link": "https://hospitality.economictimes.indiatimes.com/news/travel/adani-may-take-stake-in-existing-airline-or-back-startup-says-group-cfo/136247226",
-      "source": "ET HospitalityWorld",
-      "region": "India",
-      "pubDate": "2026-11-28T13:30:00.000Z",
-      "snippet": "Adani Group has expressed its intention to invest in the airline industry to support growth and expansion. The group's CFO mentioned that India's aviation market has significant untapped potential, with approximately 60 crore potential passengers. Current government regulations limit the group's equity stake in scheduled airlines, prompting a request for an exemption."
-    },
-    {
-      "title": "Devyani International gets NCLT nod to merge three wholly-owned subsidiaries with itself",
-      "link": "https://hospitality.economictimes.indiatimes.com/news/restaurants/devyani-international-gets-nclt-nod-to-merge-three-wholly-owned-subsidiaries-with-itself/136247081",
-      "source": "ET HospitalityWorld",
-      "region": "India",
-      "pubDate": "2026-11-28T12:34:51.000Z",
-      "snippet": "The merger involves its wholly-owned subsidiaries: Sky Gate Hospitality, Blackvelvet Hospitality, and Say Chefs Eatery. This approval was granted by the Chandigarh Bench of the NCLT on November 27, 2026, following prior acquisition in June 2025. No new equity shares will be issued as a result of this merger."
-    },
-    {
-      "title": "Adani Group Seeks Government Approval for Airline Investments",
-      "link": "https://travelbizmonitor.com/top-stories/adani-group-seeks-government-approval-for-airline-investments/",
-      "source": "TravelBiz Monitor",
-      "region": "India",
-      "pubDate": "2026-11-28T09:59:51.000Z",
-      "snippet": "Adani Group has requested the government to allow it to invest in the airline sector, with the conglomerate looking to support the development of airlines in India, a senior official said on Friday."
-    },
-    {
-      "title": "How to Buy a Rare Watch Direct From the Maker – and Skip Auction Prices",
-      "link": "https://www.businesstraveller.com/lifestyle/how-to-buy-a-rare-watch-direct-from-the-maker-and-skip-auction-prices/",
-      "source": "Business Traveller",
-      "region": "Global",
-      "pubDate": "2026-11-27T17:36:14.000Z",
-      "snippet": "Independent watchmakers only produce a few dozen timepieces a year – and they don’t sell them to just anyone. Here's the playbook for getting into the workshop and onto the order book."
-    },
-    {
-      "title": "Mama Shelter arrives in Africa, on the day it opens in Mexico City",
-      "link": "https://hospitality-on.com/en/hospitality/mama-shelter-arrives-africa-day-it-opens-mexico-city",
-      "source": "Hospitality ON",
-      "region": "Global",
-      "pubDate": "2026-11-27T17:35:44.000Z",
-      "snippet": "Mama Shelter opens its first hotel on the African continent on 1 December, in Cape Town, at 111 Bree Street. On the same day, Ennismore's brand inaugurates its first address in Latin America, in Mexico City."
-    },
-    {
-      "title": "Leonardo’s UK Loss Shows the Cost of Renting Hotels",
-      "link": "https://skift.com/2026/11/27/leonardos-uk-loss-shows-the-cost-of-renting-hotels/",
-      "source": "Skift",
-      "region": "Global",
-      "pubDate": "2026-11-27T15:50:11.000Z",
-      "snippet": "Skift Take: Leonardo's UK hotels are making money from guests, but not enough to cover the rent. With costs rising and more rooms coming onto the market, the lease-heavy model that let hotel groups expand fast in the UK is starting to look like a liability."
-    },
-    {
-      "title": "Hotel Tech’s Shelf Reaches 1,900 Products, Everyone Courts the Small-Company Traveler, and Promises Go Missing Between Sales and Operations",
-      "link": "https://www.hospitalitynet.org/editorial/4135730/hotel-techs-shelf-reaches-1900-products-everyone-courts-the-small-company-traveler-and-promises-go-missing-between-sales-and-operations",
+      "title": "HVS Europe Hotel Transactions Bulletin - Week Ending 27 November 2026",
+      "link": "https://www.hospitalitynet.org/news/4135763/hvs-europe-hotel-transactions-bulletin-week-ending-27-november-2026",
       "source": "Hospitality Net",
       "region": "Global",
-      "pubDate": "2026-11-27T15:45:00.000Z",
-      "snippet": "Friday closed the week with a count of nearly 1,900 hotel technology products on the shelf, and a look at who now sells rooms to the business travelers that small companies send out on their own."
+      "pubDate": "2026-12-01T08:35:03.000Z",
+      "snippet": "HVS weekly European hotel transaction bulletin covering eight deals across the UK, Belgium, Italy, Sweden, and Germany, including acquisitions by Leonardo Hotels, H10, AEW, and Limestone Capital."
     },
     {
-      "title": "Medusa Beverages wins two bronze medals at China Beer Competition 2026",
-      "link": "https://www.hotelierindia.com/fb/medusa-beverages-wins-two-bronze-medals-at-china-beer-competition-2026",
-      "source": "Hotelier India",
+      "title": "Spalba invests over ₹30cr in Lead Khata for high-intent event leads",
+      "link": "https://travelbizmonitor.com/top-stories/spalba-invests-over-%e2%82%b930cr-in-lead-khata-for-high-intent-event-leads/",
+      "source": "TravelBiz Monitor",
       "region": "India",
-      "pubDate": "2026-11-27T09:10:10.000Z",
-      "snippet": ""
+      "pubDate": "2026-12-01T08:33:38.000Z",
+      "snippet": "Spalba, Asia’s first immersive event sourcing marketplace, has invested over ₹30 crore to develop and launch Lead Khata, a pay-per-enquiry platform designed to improve lead quality for hotels, banquet halls, and independent event venues. A significant share of enquirers has already walked through the venue on a Digital Twin before reaching out."
     },
     {
-      "title": "Onyxx Nature Resort opens near Jim Corbett National Park, targets destination weddings and MICE",
-      "link": "https://traveltradejournal.com/onyxx-nature-resort-opens-near-jim-corbett-national-park-targets-destination-weddings-and-mice/",
+      "title": "Fairmont Dallas appoints new F&B Director and Wedding Sales Manager",
+      "link": "https://www.traveldailynews.com/people/new-appointments/fairmont-dallas-leadership-appointments/",
+      "source": "Travel Daily News",
+      "region": "Global",
+      "pubDate": "2026-12-01T08:11:56.000Z",
+      "snippet": "DALLAS – Two leadership appointments at Fairmont Dallas aim to strengthen the hotel’s food and beverage operations and wedding business. The hotel has appointed Farid El Khessassi as Director of Food & Beverage. Meanwhile, Nicholas Gauthier joins as Wedding Sales & Services Manager. Farid El Khessassi brings 18 years of luxury hospitality experience to the hotel’s food and beverage operations."
+    },
+    {
+      "title": "TREx Pune’s second edition brings 350-plus buyers into a structured business marketplace",
+      "link": "https://travelbizmonitor.com/top-stories/trex-punes-second-edition-brings-350-plus-buyers-into-a-structured-business-marketplace/",
+      "source": "TravelBiz Monitor",
+      "region": "India",
+      "pubDate": "2026-12-01T07:00:21.000Z",
+      "snippet": "The second edition of TREx Pune introduced a buzzer-led appointment format, bringing 35 sellers face to face with more than 350 travel buyers over two days, including 70-plus hosted agents from Tier-3 towns across Maharashtra. At most travel trade shows, buyers walk the floor to meet exhibitors."
+    },
+    {
+      "title": "Foodlink F&B Holdings IPO subscribed 3 times on final day",
+      "link": "https://hospitality.economictimes.indiatimes.com/news/restaurants/foodlink-fb-holdings-ipo-subscribed-3-times-on-final-day/136314038",
+      "source": "ET HospitalityWorld",
+      "region": "India",
+      "pubDate": "2026-12-01T06:30:00.000Z",
+      "snippet": "The Rs 360.76-crore IPO received bids for 3,22,56,900 shares against 1,04,74,048 shares on offer, as per the NSE data. The retail quota was subscribed 7.10 times, while the non-institutional investors category was booked 2.89 times. The portion for Qualified Institutional Buyers (QIBs) fetched 1.78 times subscription."
+    },
+    {
+      "title": "Accor partners with Adani Realty to manage four Jaypee Hotels in India",
+      "link": "https://traveltradejournal.com/accor-partners-with-adani-realty-to-manage-four-jaypee-hotels-in-india/",
       "source": "Travel Trade Journal",
       "region": "India",
-      "pubDate": "2026-11-27T08:51:45.000Z",
-      "snippet": "Onyxx Nature Resort has announced its official launch with a wedding celebration at its property in Village Chhoi, Ramnagar, near Jim Corbett National Park in Uttarakhand. Positioned as a boutique four-star property, the resort features 54 rooms and approximately 58,000 sq. ft. of event space, catering to destination weddings, leisure travellers, families and corporate groups."
+      "pubDate": "2026-12-01T06:26:17.000Z",
+      "snippet": "Accor has entered into a strategic management agreement with Adani Realty for four luxury and premium hotels across New Delhi, Agra and Mussoorie, adding over 695 rooms to its portfolio. The agreement advances the hospitality group’s ambition of reaching 300 operational hotels in India by 2030."
     },
     {
-      "title": "Hotelivate-Savills’ Hotel Check-In: Q2 2026/27(Jul-Sept)",
-      "link": "https://www.hotelivate.com/listed-hotel-companies/hotelivate-savills-hotel-check-in-q2-2026-27jul-sept/",
-      "source": "Hotelivate",
+      "title": "LPG price today: 19 kg commercial cylinders get costlier from December 1; check rates in your city",
+      "link": "https://hospitality.economictimes.indiatimes.com/news/operations/lpg-price-today-19-kg-commercial-cylinders-get-costlier-from-december-1-check-rates-in-your-city/136313936",
+      "source": "ET HospitalityWorld",
       "region": "India",
-      "pubDate": "2026-11-27T04:48:38.000Z",
-      "snippet": "Hotelivate-Savills’ Hotel Check-In: Q2 2026/27(Jul-Sept) by Hotelivate | Nov 27, 2026 Hotelivate-Savills’ Hotel Check-in (HCI): India Quarterly Report is an update on critical metrics and data points for the Indian Hospitality Industry . The sector has witnessed rapid growth over the past few years and is now slowly achieving a state of maturity."
+      "pubDate": "2026-12-01T05:30:00.000Z",
+      "snippet": "Starting December 1, the prices of LPG have been adjusted, marking the fourth straight month of hikes for commercial cylinders."
+    },
+    {
+      "title": "Adani Says It Wants to Invest in Indian Airlines After Months of Mixed Signals",
+      "link": "https://skift.com/2026/11/30/adani-says-it-wants-to-invest-in-indian-airlines-after-months-of-mixed-signals/",
+      "source": "Skift",
+      "region": "Global",
+      "pubDate": "2026-12-01T04:55:06.000Z",
+      "snippet": "Skift Take: India needs more airlines, and Adani has the money to back one. The harder question is whether the country's biggest private airport operator can own part of a carrier while staying neutral toward all the others that use its airports. Four months after its flagship company called reports of an airline venture \"baseless,\" Adani Group now says it wants to invest in India's airlines."
+    },
+    {
+      "title": "IHG crosses the 1,000-hotel mark in Greater China",
+      "link": "https://hospitality-on.com/en/hospitality/ihg-crosses-1000-hotel-mark-greater-china",
+      "source": "Hospitality ON",
+      "region": "Global",
+      "pubDate": "2026-11-30T18:47:05.000Z",
+      "snippet": "IHG has reached 1,000 open hotels in Greater China, a major milestone in its leading growth engine. Its 1,000th property is the InterContinental Shenzhen ICSZ, which served as a host hotel for the 2026 APEC summit."
+    },
+    {
+      "title": "Strata to invest ₹250 crore in Reserve to expand hospitality, healthcare and commercial real estate portfolio",
+      "link": "https://www.hotelierindia.com/operations/strata-to-invest-%e2%82%b9250-crore-in-reserve-to-expand-hospitality-healthcare-and-commercial-real-estate-portfolio",
+      "source": "Hotelier India",
+      "region": "India",
+      "pubDate": "2026-11-30T08:50:36.000Z",
+      "snippet": ""
     }
   ]
 }
