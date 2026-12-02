@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T08:43:33.569Z",
+  "generatedAt": "2026-12-02T15:17:52.076Z",
   "sources": [
     {
       "name": "Hotelier India",
@@ -57,7 +57,9 @@
       "ok": true,
       "fetched": 60,
       "kept": 4,
-      "dropped": {},
+      "dropped": {
+        "award announcement with no real content": 1
+      },
       "error": null
     },
     {
@@ -105,7 +107,7 @@
       "fetched": 10,
       "kept": 4,
       "dropped": {
-        "staff appointment": 2
+        "staff appointment": 1
       },
       "error": null
     },
@@ -116,9 +118,7 @@
       "fetched": 100,
       "kept": 4,
       "dropped": {
-        "award announcement with no real content": 1,
-        "too old": 1,
-        "non-English": 1
+        "award announcement with no real content": 1
       },
       "error": null
     },
@@ -129,7 +129,6 @@
       "fetched": 20,
       "kept": 4,
       "dropped": {
-        "several headlines in one title": 1,
         "award announcement with no real content": 1
       },
       "error": null
@@ -157,11 +156,9 @@
       "name": "Business Traveller",
       "ok": true,
       "fetched": 18,
-      "kept": 0,
+      "kept": 4,
       "dropped": {
-        "non-English": 2,
-        "sponsored": 1,
-        "no usable body text": 12
+        "non-English": 7
       },
       "error": null
     },
@@ -172,20 +169,20 @@
       "fetched": 10,
       "kept": 4,
       "dropped": {
-        "too old": 5
+        "too old": 4
       },
       "error": null
     }
   ],
   "droppedItems": [
     {
-      "source": "Travel Trade Journal",
-      "title": "The Ritz-Carlton, Bangalore appoints Vidhya Srimathi as Director of Sales",
-      "reason": "staff appointment"
+      "source": "Hotelier India",
+      "title": "Conrad Maldives Rangali Island wins four honours at World Travel Awards 2026",
+      "reason": "award announcement with no real content"
     },
     {
       "source": "Travel Trade Journal",
-      "title": "Radisson Blu Faridabad appoints Shubhankar Jyoti as General Manager",
+      "title": "The Ritz-Carlton, Bangalore appoints Vidhya Srimathi as Director of Sales",
       "reason": "staff appointment"
     },
     {
@@ -194,175 +191,125 @@
       "reason": "award announcement with no real content"
     },
     {
-      "source": "Hospitality ON",
-      "title": "Extended stay and secondary cities, hospitality explores new ground",
-      "reason": "non-English"
-    },
-    {
       "source": "Hospitality Net",
-      "title": "Expedia Owns the Hotel Ads Inside ChatGPT, U.S. Hotel Deals Jump 30%, Heritage Earns Its Rate Premium",
-      "reason": "several headlines in one title"
-    },
-    {
-      "source": "Hospitality Net",
-      "title": "Introducing the HSMAI Europe Lifetime Achievement Award",
+      "title": "Host Hotels & Resorts President and CEO Jim Risoleo to Receive the 2027 Arne Sorenson Social Impact Leadership Award",
       "reason": "award announcement with no real content"
     },
     {
       "source": "Business Traveller",
-      "title": "Deutschlands schlechteste Autobahn-Rastanlagen",
+      "title": "Neue Einreiseregeln weltweit: Das hat sich aktuell geändert",
       "reason": "non-English"
     },
     {
       "source": "Business Traveller",
-      "title": "This Outerwear Sets the Tone for Winter",
-      "reason": "sponsored"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "24 Dezember 2026",
-      "reason": "no usable body text"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "23 Dezember 2026",
-      "reason": "no usable body text"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Business Traveller Advents-Kalender, Tag 1: Gewinnen Sie 20 Stowey-Handsfree-Doppelhaken für die Reise!",
+      "title": "Qatar Airways erhält Skytrax-Auszeichnung für World’s Best Business Class und Onboard-Wi-Fi",
       "reason": "non-English"
     },
     {
       "source": "Business Traveller",
-      "title": "22 Dezember 2026",
-      "reason": "no usable body text"
+      "title": "Wie Sie eine seltene Uhr direkt vom Hersteller erwerben – und Auktionspreise umgehen",
+      "reason": "non-English"
     },
     {
       "source": "Business Traveller",
-      "title": "21 Dezember 2026",
-      "reason": "no usable body text"
+      "title": "Vorteile oder Punkte: Was wünschen sich Reisende wirklich von Hotel-Treueprogrammen?",
+      "reason": "non-English"
     },
     {
       "source": "Business Traveller",
-      "title": "20 Dezember 2026",
-      "reason": "no usable body text"
+      "title": "Business Traveller Advents-Kalender, Tag 2: Gewinnen Sie einen Valigeria Roncato UNO Aluminium Cabin Spinner",
+      "reason": "non-English"
     },
     {
       "source": "Business Traveller",
-      "title": "19 Dezember 2026",
-      "reason": "no usable body text"
+      "title": "Malaysia Airlines setzt erstmals auf Dreamliner für Langstrecken: Was Passagiere erwarten können",
+      "reason": "non-English"
     },
     {
       "source": "Business Traveller",
-      "title": "18 Dezember 2026",
-      "reason": "no usable body text"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "17 Dezember 2026",
-      "reason": "no usable body text"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "16 Dezember 2026",
-      "reason": "no usable body text"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "15 Dezember 2026",
-      "reason": "no usable body text"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "14 Dezember 2026",
-      "reason": "no usable body text"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "13 Dezember 2026",
-      "reason": "no usable body text"
+      "title": "Fluggastrechte – was sich ab Oktober 2027 ändert",
+      "reason": "non-English"
     }
   ],
   "items": [
     {
-      "title": "HVS Europe Hotel Transactions Bulletin - Week Ending 27 November 2026",
-      "link": "https://www.hospitalitynet.org/news/4135763/hvs-europe-hotel-transactions-bulletin-week-ending-27-november-2026",
-      "source": "Hospitality Net",
-      "region": "Global",
-      "pubDate": "2026-12-01T08:35:03.000Z",
-      "snippet": "HVS weekly European hotel transaction bulletin covering eight deals across the UK, Belgium, Italy, Sweden, and Germany, including acquisitions by Leonardo Hotels, H10, AEW, and Limestone Capital."
-    },
-    {
-      "title": "Spalba invests over ₹30cr in Lead Khata for high-intent event leads",
-      "link": "https://travelbizmonitor.com/top-stories/spalba-invests-over-%e2%82%b930cr-in-lead-khata-for-high-intent-event-leads/",
-      "source": "TravelBiz Monitor",
-      "region": "India",
-      "pubDate": "2026-12-01T08:33:38.000Z",
-      "snippet": "Spalba, Asia’s first immersive event sourcing marketplace, has invested over ₹30 crore to develop and launch Lead Khata, a pay-per-enquiry platform designed to improve lead quality for hotels, banquet halls, and independent event venues. A significant share of enquirers has already walked through the venue on a Digital Twin before reaching out."
-    },
-    {
-      "title": "Fairmont Dallas appoints new F&B Director and Wedding Sales Manager",
-      "link": "https://www.traveldailynews.com/people/new-appointments/fairmont-dallas-leadership-appointments/",
-      "source": "Travel Daily News",
-      "region": "Global",
-      "pubDate": "2026-12-01T08:11:56.000Z",
-      "snippet": "DALLAS – Two leadership appointments at Fairmont Dallas aim to strengthen the hotel’s food and beverage operations and wedding business. The hotel has appointed Farid El Khessassi as Director of Food & Beverage. Meanwhile, Nicholas Gauthier joins as Wedding Sales & Services Manager. Farid El Khessassi brings 18 years of luxury hospitality experience to the hotel’s food and beverage operations."
-    },
-    {
-      "title": "TREx Pune’s second edition brings 350-plus buyers into a structured business marketplace",
-      "link": "https://travelbizmonitor.com/top-stories/trex-punes-second-edition-brings-350-plus-buyers-into-a-structured-business-marketplace/",
-      "source": "TravelBiz Monitor",
-      "region": "India",
-      "pubDate": "2026-12-01T07:00:21.000Z",
-      "snippet": "The second edition of TREx Pune introduced a buzzer-led appointment format, bringing 35 sellers face to face with more than 350 travel buyers over two days, including 70-plus hosted agents from Tier-3 towns across Maharashtra. At most travel trade shows, buyers walk the floor to meet exhibitors."
-    },
-    {
-      "title": "Foodlink F&B Holdings IPO subscribed 3 times on final day",
-      "link": "https://hospitality.economictimes.indiatimes.com/news/restaurants/foodlink-fb-holdings-ipo-subscribed-3-times-on-final-day/136314038",
-      "source": "ET HospitalityWorld",
-      "region": "India",
-      "pubDate": "2026-12-01T06:30:00.000Z",
-      "snippet": "The Rs 360.76-crore IPO received bids for 3,22,56,900 shares against 1,04,74,048 shares on offer, as per the NSE data. The retail quota was subscribed 7.10 times, while the non-institutional investors category was booked 2.89 times. The portion for Qualified Institutional Buyers (QIBs) fetched 1.78 times subscription."
-    },
-    {
-      "title": "Accor partners with Adani Realty to manage four Jaypee Hotels in India",
-      "link": "https://traveltradejournal.com/accor-partners-with-adani-realty-to-manage-four-jaypee-hotels-in-india/",
-      "source": "Travel Trade Journal",
-      "region": "India",
-      "pubDate": "2026-12-01T06:26:17.000Z",
-      "snippet": "Accor has entered into a strategic management agreement with Adani Realty for four luxury and premium hotels across New Delhi, Agra and Mussoorie, adding over 695 rooms to its portfolio. The agreement advances the hospitality group’s ambition of reaching 300 operational hotels in India by 2030."
-    },
-    {
-      "title": "LPG price today: 19 kg commercial cylinders get costlier from December 1; check rates in your city",
-      "link": "https://hospitality.economictimes.indiatimes.com/news/operations/lpg-price-today-19-kg-commercial-cylinders-get-costlier-from-december-1-check-rates-in-your-city/136313936",
-      "source": "ET HospitalityWorld",
-      "region": "India",
-      "pubDate": "2026-12-01T05:30:00.000Z",
-      "snippet": "Starting December 1, the prices of LPG have been adjusted, marking the fourth straight month of hikes for commercial cylinders."
-    },
-    {
-      "title": "Adani Says It Wants to Invest in Indian Airlines After Months of Mixed Signals",
-      "link": "https://skift.com/2026/11/30/adani-says-it-wants-to-invest-in-indian-airlines-after-months-of-mixed-signals/",
+      "title": "Inside the Guest Experience Strategy Behind MSC World Asia",
+      "link": "https://skift.com/2026/12/02/inside-the-guest-experience-strategy-behind-msc-world-asia/",
       "source": "Skift",
       "region": "Global",
-      "pubDate": "2026-12-01T04:55:06.000Z",
-      "snippet": "Skift Take: India needs more airlines, and Adani has the money to back one. The harder question is whether the country's biggest private airport operator can own part of a carrier while staying neutral toward all the others that use its airports. Four months after its flagship company called reports of an airline venture \"baseless,\" Adani Group now says it wants to invest in India's airlines."
+      "pubDate": "2026-12-02T15:15:43.000Z",
+      "snippet": "Skift Take: The test of a cruise ship’s design is how well it lets guests spend the same vacation differently. Flexible dining, adaptable venues, and shared spaces for different age groups give families more control over their day without making it harder to spend time together. This sponsored content was created in collaboration with a Skift partner."
     },
     {
-      "title": "IHG crosses the 1,000-hotel mark in Greater China",
-      "link": "https://hospitality-on.com/en/hospitality/ihg-crosses-1000-hotel-mark-greater-china",
-      "source": "Hospitality ON",
+      "title": "HSMAI Announces 2026 Top 25 Extraordinary Minds in Hospitality Sales, Marketing, Revenue Optimization, and Distribution",
+      "link": "https://www.hospitalitynet.org/news/4135815/hsmai-announces-2026-top-25-extraordinary-minds-in-hospitality-sales-marketing-revenue-optimization-and-distribution",
+      "source": "Hospitality Net",
       "region": "Global",
-      "pubDate": "2026-11-30T18:47:05.000Z",
-      "snippet": "IHG has reached 1,000 open hotels in Greater China, a major milestone in its leading growth engine. Its 1,000th property is the InterContinental Shenzhen ICSZ, which served as a host hotel for the 2026 APEC summit."
+      "pubDate": "2026-12-02T15:05:40.000Z",
+      "snippet": "HSMAI named 25 leaders in hospitality sales, marketing, revenue optimization and distribution, to be honored at a ceremony on March 4, 2027 at Mandalay Bay, Las Vegas."
     },
     {
-      "title": "Strata to invest ₹250 crore in Reserve to expand hospitality, healthcare and commercial real estate portfolio",
-      "link": "https://www.hotelierindia.com/operations/strata-to-invest-%e2%82%b9250-crore-in-reserve-to-expand-hospitality-healthcare-and-commercial-real-estate-portfolio",
+      "title": "Travelers seek ‘break from the everyday’ on trips in 2027: report",
+      "link": "https://www.hoteldive.com/news/ihg-report-2027-travel-trends-rest/876121/",
+      "source": "Hotel Dive",
+      "region": "Global",
+      "pubDate": "2026-12-02T14:35:02.000Z",
+      "snippet": "IHG Hotels & Resorts found that Americans want rest and “richer experiences” during their getaways, with some prioritizing local encounters and others splurging on solo travel. Although 72% of Americans say budgets will be tighter in 2027, 76% still want to make travel happen, per the report. Respondents said they plan to take an average of three trips in 2027."
+    },
+    {
+      "title": "Devyani in talks to buy stake in Malaysian KFC, Pizza Hut operator QSR Brands",
+      "link": "https://hospitality.economictimes.indiatimes.com/news/restaurants/devyani-in-talks-to-buy-stake-in-malaysian-kfc-pizza-hut-operator-qsr-brands/136375936",
+      "source": "ET HospitalityWorld",
+      "region": "India",
+      "pubDate": "2026-12-02T13:30:00.000Z",
+      "snippet": "CVC Capital Partners and Malaysia's Employees Provident Fund are negotiating a stake sale in QSR Brands. This transactioncould value QSR Brands at around 4 billion ringgit, as discussions with India's Devyani International proceed. Melati Asia Holdings, jointly owned by CVC and EPF, currently holds a significant stake in QSR Brands."
+    },
+    {
+      "title": "Compass Hotel by Margaritaville Key West to open in January 2027",
+      "link": "https://www.traveldailynews.com/hotels-lodging/compass-hotel-key-west-opening-2027/",
+      "source": "Travel Daily News",
+      "region": "Global",
+      "pubDate": "2026-12-02T12:19:32.000Z",
+      "snippet": "Compass Hotel by Margaritaville Key West will open in January 2027 following a multi-million-dollar transformation by RLJ Lodging Trust . The 106-room hotel will introduce a refreshed island retreat. Guests can enjoy redesigned rooms, live poolside entertainment and an open-air bar and grill. The property will centre its experience around an island-inspired pool oasis."
+    },
+    {
+      "title": "Akasa Air secures fresh capital from global & existing investors to fuel growth",
+      "link": "https://travelbizmonitor.com/top-stories/akasa-air-secures-fresh-capital-from-global-existing-investors-to-fuel-growth/",
+      "source": "TravelBiz Monitor",
+      "region": "India",
+      "pubDate": "2026-12-02T11:46:12.000Z",
+      "snippet": "Akasa Air has signed agreements with two new global investors, Amansa Capital and Massachusetts Institute of Technology Investment Management Company (MITIMCo), as the airline looks to strengthen its financial foundation and support its long-term expansion plans."
+    },
+    {
+      "title": "Taj Hampi Resort and Spa, Karnataka opens its doors",
+      "link": "https://traveltradejournal.com/taj-hampi-resort-and-spa-karnataka-opens-its-doors/",
+      "source": "Travel Trade Journal",
+      "region": "India",
+      "pubDate": "2026-12-02T10:49:21.000Z",
+      "snippet": "Indian Hotels Company (IHCL) has announced the opening of Taj Hampi Resort and Spa in Karnataka, expanding the Taj brand’s presence in India’s heritage tourism destinations. The 90-key resort draws inspiration from the region’s architectural traditions and offers a combination of luxury accommodation, dining, wellness and curated destination experiences."
+    },
+    {
+      "title": "India reclaims top spot in Nepal tourism arrivals",
+      "link": "https://travelbizmonitor.com/top-stories/india-reclaims-top-spot-in-nepal-tourism-arrivals/",
+      "source": "TravelBiz Monitor",
+      "region": "India",
+      "pubDate": "2026-12-02T10:15:23.000Z",
+      "snippet": "India regained its position as Nepal’s largest source market for foreign tourists in November, a month after the United States overtook it for the first time amid a sharp decline in Indian arrivals following the devastating floods in August."
+    },
+    {
+      "title": "Imagicaaworld plans five Hello Park centres in India with ₹9–10 crore investment per centre",
+      "link": "https://www.hotelierindia.com/operations/imagicaaworld-plans-five-hello-park-centres-in-india-with-%e2%82%b99-10-crore-investment-per-centre",
       "source": "Hotelier India",
       "region": "India",
-      "pubDate": "2026-11-30T08:50:36.000Z",
+      "pubDate": "2026-12-02T07:32:05.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Spalba invests over ₹30 crore in Lead Khata, introduces platform to Radisson hotels using its marketplace",
+      "link": "https://www.hotelierindia.com/operations/spalba-invests-over-%e2%82%b930-crore-in-lead-khata-introduces-platform-to-radisson-hotels-using-its-marketplace",
+      "source": "Hotelier India",
+      "region": "India",
+      "pubDate": "2026-12-02T07:23:43.000Z",
       "snippet": ""
     }
   ]
