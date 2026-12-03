@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:17:52.076Z",
+  "generatedAt": "2026-12-03T19:58:18.369Z",
   "sources": [
     {
       "name": "Hotelier India",
@@ -74,11 +74,11 @@
     {
       "id": "hospitalitybiz-india",
       "name": "HospitalityBiz India",
-      "ok": false,
-      "fetched": 0,
-      "kept": 0,
+      "ok": true,
+      "fetched": 10,
+      "kept": 4,
       "dropped": {},
-      "error": "Status code 401"
+      "error": null
     },
     {
       "id": "travelbiz-monitor",
@@ -107,7 +107,7 @@
       "fetched": 10,
       "kept": 4,
       "dropped": {
-        "staff appointment": 1
+        "staff appointment": 3
       },
       "error": null
     },
@@ -117,9 +117,7 @@
       "ok": true,
       "fetched": 100,
       "kept": 4,
-      "dropped": {
-        "award announcement with no real content": 1
-      },
+      "dropped": {},
       "error": null
     },
     {
@@ -128,9 +126,7 @@
       "ok": true,
       "fetched": 20,
       "kept": 4,
-      "dropped": {
-        "award announcement with no real content": 1
-      },
+      "dropped": {},
       "error": null
     },
     {
@@ -158,7 +154,7 @@
       "fetched": 18,
       "kept": 4,
       "dropped": {
-        "non-English": 7
+        "non-English": 5
       },
       "error": null
     },
@@ -169,7 +165,7 @@
       "fetched": 10,
       "kept": 4,
       "dropped": {
-        "too old": 4
+        "too old": 1
       },
       "error": null
     }
@@ -182,135 +178,125 @@
     },
     {
       "source": "Travel Trade Journal",
+      "title": "Slohh by Roach Bengaluru appoints Satpreet Singh as Director of Sales",
+      "reason": "staff appointment"
+    },
+    {
+      "source": "Travel Trade Journal",
+      "title": "The Leela appoints Aayush Kapoor as Director of Sales",
+      "reason": "staff appointment"
+    },
+    {
+      "source": "Travel Trade Journal",
       "title": "The Ritz-Carlton, Bangalore appoints Vidhya Srimathi as Director of Sales",
       "reason": "staff appointment"
     },
     {
-      "source": "Hospitality ON",
-      "title": "Hospitality Awards 2026: Accor, IHG, Hilton and Switzerland among the winners of the 26th edition",
-      "reason": "award announcement with no real content"
-    },
-    {
-      "source": "Hospitality Net",
-      "title": "Host Hotels & Resorts President and CEO Jim Risoleo to Receive the 2027 Arne Sorenson Social Impact Leadership Award",
-      "reason": "award announcement with no real content"
-    },
-    {
       "source": "Business Traveller",
-      "title": "Neue Einreiseregeln weltweit: Das hat sich aktuell geändert",
+      "title": "Ausprobiert: Das Westin Guadalajara – die ideale Basis für Geschäftsreisende gegenüber der Expo",
       "reason": "non-English"
     },
     {
       "source": "Business Traveller",
-      "title": "Qatar Airways erhält Skytrax-Auszeichnung für World’s Best Business Class und Onboard-Wi-Fi",
+      "title": "eat! berlin 2027 – Sterneküche im Knast und auf der Spree",
       "reason": "non-English"
     },
     {
       "source": "Business Traveller",
-      "title": "Wie Sie eine seltene Uhr direkt vom Hersteller erwerben – und Auktionspreise umgehen",
+      "title": "Business Traveller Adventskalender, Tag 3: Gewinnen Sie eine Ninja Luxe Café MINI – die Top-Kaffeemaschine fürs Büro",
       "reason": "non-English"
     },
     {
       "source": "Business Traveller",
-      "title": "Vorteile oder Punkte: Was wünschen sich Reisende wirklich von Hotel-Treueprogrammen?",
+      "title": "Von München über Hongkong in die Welt mit Cathay Pacific",
       "reason": "non-English"
     },
     {
       "source": "Business Traveller",
-      "title": "Business Traveller Advents-Kalender, Tag 2: Gewinnen Sie einen Valigeria Roncato UNO Aluminium Cabin Spinner",
-      "reason": "non-English"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Malaysia Airlines setzt erstmals auf Dreamliner für Langstrecken: Was Passagiere erwarten können",
-      "reason": "non-English"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Fluggastrechte – was sich ab Oktober 2027 ändert",
+      "title": "Ausprobiert: Royal Mansour Casablanca – grandiose Handwerkskunst trifft auf herzlichen Service",
       "reason": "non-English"
     }
   ],
   "items": [
     {
-      "title": "Inside the Guest Experience Strategy Behind MSC World Asia",
-      "link": "https://skift.com/2026/12/02/inside-the-guest-experience-strategy-behind-msc-world-asia/",
-      "source": "Skift",
-      "region": "Global",
-      "pubDate": "2026-12-02T15:15:43.000Z",
-      "snippet": "Skift Take: The test of a cruise ship’s design is how well it lets guests spend the same vacation differently. Flexible dining, adaptable venues, and shared spaces for different age groups give families more control over their day without making it harder to spend time together. This sponsored content was created in collaboration with a Skift partner."
-    },
-    {
-      "title": "HSMAI Announces 2026 Top 25 Extraordinary Minds in Hospitality Sales, Marketing, Revenue Optimization, and Distribution",
-      "link": "https://www.hospitalitynet.org/news/4135815/hsmai-announces-2026-top-25-extraordinary-minds-in-hospitality-sales-marketing-revenue-optimization-and-distribution",
-      "source": "Hospitality Net",
-      "region": "Global",
-      "pubDate": "2026-12-02T15:05:40.000Z",
-      "snippet": "HSMAI named 25 leaders in hospitality sales, marketing, revenue optimization and distribution, to be honored at a ceremony on March 4, 2027 at Mandalay Bay, Las Vegas."
-    },
-    {
-      "title": "Travelers seek ‘break from the everyday’ on trips in 2027: report",
-      "link": "https://www.hoteldive.com/news/ihg-report-2027-travel-trends-rest/876121/",
-      "source": "Hotel Dive",
-      "region": "Global",
-      "pubDate": "2026-12-02T14:35:02.000Z",
-      "snippet": "IHG Hotels & Resorts found that Americans want rest and “richer experiences” during their getaways, with some prioritizing local encounters and others splurging on solo travel. Although 72% of Americans say budgets will be tighter in 2027, 76% still want to make travel happen, per the report. Respondents said they plan to take an average of three trips in 2027."
-    },
-    {
-      "title": "Devyani in talks to buy stake in Malaysian KFC, Pizza Hut operator QSR Brands",
-      "link": "https://hospitality.economictimes.indiatimes.com/news/restaurants/devyani-in-talks-to-buy-stake-in-malaysian-kfc-pizza-hut-operator-qsr-brands/136375936",
-      "source": "ET HospitalityWorld",
+      "title": "IHG Debuts Garner Hotel Kutch, First in India",
+      "link": "https://hospitalitybizindia.com/uncategorized/ihg-debuts-garner-hotel-kutch-first-in-india/",
+      "source": "HospitalityBiz India",
       "region": "India",
-      "pubDate": "2026-12-02T13:30:00.000Z",
-      "snippet": "CVC Capital Partners and Malaysia's Employees Provident Fund are negotiating a stake sale in QSR Brands. This transactioncould value QSR Brands at around 4 billion ringgit, as discussions with India's Devyani International proceed. Melati Asia Holdings, jointly owned by CVC and EPF, currently holds a significant stake in QSR Brands."
+      "pubDate": "2026-12-03T19:24:34.000Z",
+      "snippet": "IHG Hotels & Resorts and United Hospitality Management (UHM) on Thursday announced the opening of the 72-key Garner Hotel Kutch in Gujarat, marking the debut of IHG’s Garner brand in India. ”We’re incredibly excited to open the doors to the first Garner hotel in India. Garner was created around a simple idea: deliver the things that matter most to guests, and do them really well,” it said."
     },
     {
-      "title": "Compass Hotel by Margaritaville Key West to open in January 2027",
-      "link": "https://www.traveldailynews.com/hotels-lodging/compass-hotel-key-west-opening-2027/",
-      "source": "Travel Daily News",
+      "title": "British Airways Will Drive Its Top Flyers Between Planes at London Heathrow",
+      "link": "https://www.businesstraveller.com/news/british-airways-gold-guest-list-car-transfers-heathrow-2027/",
+      "source": "Business Traveller",
       "region": "Global",
-      "pubDate": "2026-12-02T12:19:32.000Z",
-      "snippet": "Compass Hotel by Margaritaville Key West will open in January 2027 following a multi-million-dollar transformation by RLJ Lodging Trust . The 106-room hotel will introduce a refreshed island retreat. Guests can enjoy redesigned rooms, live poolside entertainment and an open-air bar and grill. The property will centre its experience around an island-inspired pool oasis."
+      "pubDate": "2026-12-03T19:17:24.000Z",
+      "snippet": "British Airways is introducing chauffeured Heathrow transfers for Gold Guest List members as Silver and Gold qualification requirements rise, raising questions about what ordinary elite flyers receive for their loyalty."
     },
     {
-      "title": "Akasa Air secures fresh capital from global & existing investors to fuel growth",
-      "link": "https://travelbizmonitor.com/top-stories/akasa-air-secures-fresh-capital-from-global-existing-investors-to-fuel-growth/",
-      "source": "TravelBiz Monitor",
-      "region": "India",
-      "pubDate": "2026-12-02T11:46:12.000Z",
-      "snippet": "Akasa Air has signed agreements with two new global investors, Amansa Capital and Massachusetts Institute of Technology Investment Management Company (MITIMCo), as the airline looks to strengthen its financial foundation and support its long-term expansion plans."
-    },
-    {
-      "title": "Taj Hampi Resort and Spa, Karnataka opens its doors",
-      "link": "https://traveltradejournal.com/taj-hampi-resort-and-spa-karnataka-opens-its-doors/",
+      "title": "Evolve Back reintroduces ‘Hampi by Balloon’ experience",
+      "link": "https://traveltradejournal.com/evolve-back-reintroduces-hampi-by-balloon-experience/",
       "source": "Travel Trade Journal",
       "region": "India",
-      "pubDate": "2026-12-02T10:49:21.000Z",
-      "snippet": "Indian Hotels Company (IHCL) has announced the opening of Taj Hampi Resort and Spa in Karnataka, expanding the Taj brand’s presence in India’s heritage tourism destinations. The 90-key resort draws inspiration from the region’s architectural traditions and offers a combination of luxury accommodation, dining, wellness and curated destination experiences."
+      "pubDate": "2026-12-03T19:07:09.000Z",
+      "snippet": "Indian luxury resort chain Evolve Back has reintroduced ‘Hampi by Balloon’, a hot air ballooning experience over the historic destination of Hampi in Karnataka, in association with Sky Waltz. The experience will be available until February 28, 2027."
     },
     {
-      "title": "India reclaims top spot in Nepal tourism arrivals",
-      "link": "https://travelbizmonitor.com/top-stories/india-reclaims-top-spot-in-nepal-tourism-arrivals/",
+      "title": "Novotel opens 144-room resort in Bhilwara with 1 lakh sq ft event space",
+      "link": "https://hospitalitybizindia.com/news-track/novotel-opens-144-room-resort-in-bhilwara-with-1-lakh-sq-ft-event-space/",
+      "source": "HospitalityBiz India",
+      "region": "India",
+      "pubDate": "2026-12-03T17:04:11.000Z",
+      "snippet": "Accor has expanded its presence in Rajasthan with the opening of Novotel Bhilwara Resort & Spa, a 144-room property developed in partnership with Yash Real mart Pvt. Ltd. and managed by NILE Hospitality."
+    },
+    {
+      "title": "Studio Moren Acquires Aros Architects",
+      "link": "https://www.hospitalitynet.org/news/4135851/studio-moren-acquires-aros-architects",
+      "source": "Hospitality Net",
+      "region": "Global",
+      "pubDate": "2026-12-03T15:56:55.000Z",
+      "snippet": "Studio Moren acquires Aros Architects via new subsidiary Studio Aros Associates, combining hospitality architecture expertise with Aros' residential, commercial and regeneration strengths."
+    },
+    {
+      "title": "Air France-KLM Sheds Corporate Name After 22 Years, Unveils Aravel Group",
+      "link": "https://skift.com/2026/12/03/air-france-klm-sheds-corporate-name-after-22-years-unveils-aravel-group/",
+      "source": "Skift",
+      "region": "Global",
+      "pubDate": "2026-12-03T15:32:13.000Z",
+      "snippet": "Skift Take: Air France-KLM had already outgrown its name with Transavia, but the impending arrival of SAS makes the case for a new corporate identity even stronger. After 22 years, one of the biggest names in European aviation is being retired — at least at a corporate level. Air France-KLM on Thursday unveiled Aravel Group, a new corporate identity for the parent company behind the French and Dutch flag carriers."
+    },
+    {
+      "title": "Executive travelers are rethinking traditional tailoring for long-haul business trips",
+      "link": "https://www.traveldailynews.com/column/featured-articles/executive-travelers-are-rethinking-traditional-tailoring-for-long-haul-business-trips/",
+      "source": "Travel Daily News",
+      "region": "Global",
+      "pubDate": "2026-12-03T15:15:35.000Z",
+      "snippet": "From all-day conference schedules to red-eye flights, business travelers are turning to tailored wardrobe staples that balance sharp presentation with lasting comfort. You know the feeling of stepping off a 7-hour flight or an overnight train and heading straight into a boardroom, gala, or client dinner. Tight waistbands and rumpled trousers drain your energy long before you shake your first hand."
+    },
+    {
+      "title": "VFS Global hosts travel trade engagement in Guwahati",
+      "link": "https://travelbizmonitor.com/top-stories/vfs-global-hosts-travel-trade-engagement-in-gu-wahati/",
       "source": "TravelBiz Monitor",
       "region": "India",
-      "pubDate": "2026-12-02T10:15:23.000Z",
-      "snippet": "India regained its position as Nepal’s largest source market for foreign tourists in November, a month after the United States overtook it for the first time amid a sharp decline in Indian arrivals following the devastating floods in August."
+      "pubDate": "2026-12-03T11:41:51.000Z",
+      "snippet": "VFS Global recently hosted a travel trade engagement session at its newly operational Visa Application Centre (VAC) in Guwahati, Assam, bringing together around 40 representatives from the travel and tourism fraternity, including members of Skål International, a global network of travel and tourism professionals and leading travel trade partners from Assam and neighbouring North-Eastern states."
     },
     {
-      "title": "Imagicaaworld plans five Hello Park centres in India with ₹9–10 crore investment per centre",
-      "link": "https://www.hotelierindia.com/operations/imagicaaworld-plans-five-hello-park-centres-in-india-with-%e2%82%b99-10-crore-investment-per-centre",
+      "title": "India’s midscale hospitality sector enters a new phase of growth",
+      "link": "https://www.hotelierindia.com/operations/indias-midscale-hospitality-sector-enters-a-new-phase-of-growth",
       "source": "Hotelier India",
       "region": "India",
-      "pubDate": "2026-12-02T07:32:05.000Z",
+      "pubDate": "2026-12-03T11:06:04.000Z",
       "snippet": ""
     },
     {
-      "title": "Spalba invests over ₹30 crore in Lead Khata, introduces platform to Radisson hotels using its marketplace",
-      "link": "https://www.hotelierindia.com/operations/spalba-invests-over-%e2%82%b930-crore-in-lead-khata-introduces-platform-to-radisson-hotels-using-its-marketplace",
-      "source": "Hotelier India",
+      "title": "NRAI Mumbai Chapter announces new Core Committee",
+      "link": "https://hospitality.economictimes.indiatimes.com/news/restaurants/nrai-mumbai-chapter-announces-new-core-committee/136376518",
+      "source": "ET HospitalityWorld",
       "region": "India",
-      "pubDate": "2026-12-02T07:23:43.000Z",
-      "snippet": ""
+      "pubDate": "2026-12-02T15:30:00.000Z",
+      "snippet": "The newly announced committee brings together a diverse group of established hospitality entrepreneurs, business leaders and industry professionals, representing varied segments of the food, beverage and hospitality ecosystem."
     }
   ]
 }
