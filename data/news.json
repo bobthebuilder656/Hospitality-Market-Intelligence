@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T19:58:18.369Z",
+  "generatedAt": "2026-12-05T01:20:59.869Z",
   "sources": [
     {
       "name": "Hotelier India",
@@ -57,9 +57,7 @@
       "ok": true,
       "fetched": 60,
       "kept": 4,
-      "dropped": {
-        "award announcement with no real content": 1
-      },
+      "dropped": {},
       "error": null
     },
     {
@@ -94,9 +92,9 @@
       "name": "Hotelivate",
       "ok": true,
       "fetched": 10,
-      "kept": 1,
+      "kept": 0,
       "dropped": {
-        "too old": 9
+        "too old": 10
       },
       "error": null
     },
@@ -135,7 +133,9 @@
       "ok": true,
       "fetched": 10,
       "kept": 4,
-      "dropped": {},
+      "dropped": {
+        "no usable body text": 2
+      },
       "error": null
     },
     {
@@ -154,7 +154,8 @@
       "fetched": 18,
       "kept": 4,
       "dropped": {
-        "non-English": 5
+        "non-English": 5,
+        "sponsored": 1
       },
       "error": null
     },
@@ -165,17 +166,12 @@
       "fetched": 10,
       "kept": 4,
       "dropped": {
-        "too old": 1
+        "roundup/digest (title)": 1
       },
       "error": null
     }
   ],
   "droppedItems": [
-    {
-      "source": "Hotelier India",
-      "title": "Conrad Maldives Rangali Island wins four honours at World Travel Awards 2026",
-      "reason": "award announcement with no real content"
-    },
     {
       "source": "Travel Trade Journal",
       "title": "Slohh by Roach Bengaluru appoints Satpreet Singh as Director of Sales",
@@ -192,6 +188,36 @@
       "reason": "staff appointment"
     },
     {
+      "source": "Skift",
+      "title": "Radisson Wants 500 Hotels in India by 2030. Here’s Why.",
+      "reason": "no usable body text"
+    },
+    {
+      "source": "Skift",
+      "title": "Luxury Escapes CEO on Building a Travel Brand Beyond OTAs",
+      "reason": "no usable body text"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Business Traveller Adventskalender, Tag 5: Gewinnen Sie die neue Aekvator Automatik Uhr von Jacob Jensen",
+      "reason": "non-English"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Live und in Farbe: Modedesigner Paul Smith über seine Inspirationen und kreativen Kooperationen",
+      "reason": "non-English"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Meet the Venue Doing More for Business Events: Suntec Singapore",
+      "reason": "sponsored"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Business Traveller Adventskalender, Tag 4: Gewinnen Sie eine VIVE Eagle KI-Brille von HTC",
+      "reason": "non-English"
+    },
+    {
       "source": "Business Traveller",
       "title": "Ausprobiert: Das Westin Guadalajara – die ideale Basis für Geschäftsreisende gegenüber der Expo",
       "reason": "non-English"
@@ -202,101 +228,91 @@
       "reason": "non-English"
     },
     {
-      "source": "Business Traveller",
-      "title": "Business Traveller Adventskalender, Tag 3: Gewinnen Sie eine Ninja Luxe Café MINI – die Top-Kaffeemaschine fürs Büro",
-      "reason": "non-English"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Von München über Hongkong in die Welt mit Cathay Pacific",
-      "reason": "non-English"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Ausprobiert: Royal Mansour Casablanca – grandiose Handwerkskunst trifft auf herzlichen Service",
-      "reason": "non-English"
+      "source": "Hotel Dive",
+      "title": "Lodging Lowdown: Hilton wraps $80M renovation on New Orleans hotel, G6 takes control of Canadian franchises",
+      "reason": "roundup/digest (title)"
     }
   ],
   "items": [
     {
-      "title": "IHG Debuts Garner Hotel Kutch, First in India",
-      "link": "https://hospitalitybizindia.com/uncategorized/ihg-debuts-garner-hotel-kutch-first-in-india/",
-      "source": "HospitalityBiz India",
-      "region": "India",
-      "pubDate": "2026-12-03T19:24:34.000Z",
-      "snippet": "IHG Hotels & Resorts and United Hospitality Management (UHM) on Thursday announced the opening of the 72-key Garner Hotel Kutch in Gujarat, marking the debut of IHG’s Garner brand in India. ”We’re incredibly excited to open the doors to the first Garner hotel in India. Garner was created around a simple idea: deliver the things that matter most to guests, and do them really well,” it said."
-    },
-    {
-      "title": "British Airways Will Drive Its Top Flyers Between Planes at London Heathrow",
-      "link": "https://www.businesstraveller.com/news/british-airways-gold-guest-list-car-transfers-heathrow-2027/",
-      "source": "Business Traveller",
-      "region": "Global",
-      "pubDate": "2026-12-03T19:17:24.000Z",
-      "snippet": "British Airways is introducing chauffeured Heathrow transfers for Gold Guest List members as Silver and Gold qualification requirements rise, raising questions about what ordinary elite flyers receive for their loyalty."
-    },
-    {
-      "title": "Evolve Back reintroduces ‘Hampi by Balloon’ experience",
-      "link": "https://traveltradejournal.com/evolve-back-reintroduces-hampi-by-balloon-experience/",
-      "source": "Travel Trade Journal",
-      "region": "India",
-      "pubDate": "2026-12-03T19:07:09.000Z",
-      "snippet": "Indian luxury resort chain Evolve Back has reintroduced ‘Hampi by Balloon’, a hot air ballooning experience over the historic destination of Hampi in Karnataka, in association with Sky Waltz. The experience will be available until February 28, 2027."
-    },
-    {
-      "title": "Novotel opens 144-room resort in Bhilwara with 1 lakh sq ft event space",
-      "link": "https://hospitalitybizindia.com/news-track/novotel-opens-144-room-resort-in-bhilwara-with-1-lakh-sq-ft-event-space/",
-      "source": "HospitalityBiz India",
-      "region": "India",
-      "pubDate": "2026-12-03T17:04:11.000Z",
-      "snippet": "Accor has expanded its presence in Rajasthan with the opening of Novotel Bhilwara Resort & Spa, a 144-room property developed in partnership with Yash Real mart Pvt. Ltd. and managed by NILE Hospitality."
-    },
-    {
-      "title": "Studio Moren Acquires Aros Architects",
-      "link": "https://www.hospitalitynet.org/news/4135851/studio-moren-acquires-aros-architects",
-      "source": "Hospitality Net",
-      "region": "Global",
-      "pubDate": "2026-12-03T15:56:55.000Z",
-      "snippet": "Studio Moren acquires Aros Architects via new subsidiary Studio Aros Associates, combining hospitality architecture expertise with Aros' residential, commercial and regeneration strengths."
-    },
-    {
-      "title": "Air France-KLM Sheds Corporate Name After 22 Years, Unveils Aravel Group",
-      "link": "https://skift.com/2026/12/03/air-france-klm-sheds-corporate-name-after-22-years-unveils-aravel-group/",
+      "title": "Airline Price-Fixing Lawsuits: What to Know About ATPCO and Fares",
+      "link": "https://skift.com/2026/12/04/atpco-airlines-class-action-lawsuits-explained/",
       "source": "Skift",
       "region": "Global",
-      "pubDate": "2026-12-03T15:32:13.000Z",
-      "snippet": "Skift Take: Air France-KLM had already outgrown its name with Transavia, but the impending arrival of SAS makes the case for a new corporate identity even stronger. After 22 years, one of the biggest names in European aviation is being retired — at least at a corporate level. Air France-KLM on Thursday unveiled Aravel Group, a new corporate identity for the parent company behind the French and Dutch flag carriers."
+      "pubDate": "2026-12-04T21:46:43.000Z",
+      "snippet": "Skift Take: Class action lawsuits filed in three states accuse airlines and ATPCO of rebuilding a fare-sharing arrangement that was curbed by the government in the 1990s. Airline passengers have filed class action lawsuits against seven U.S. airlines, accusing them of sharing confidential pricing data to inflate domestic airfares."
     },
     {
-      "title": "Executive travelers are rethinking traditional tailoring for long-haul business trips",
-      "link": "https://www.traveldailynews.com/column/featured-articles/executive-travelers-are-rethinking-traditional-tailoring-for-long-haul-business-trips/",
-      "source": "Travel Daily News",
+      "title": "I’d try to book my own hotel before paying for more traffic",
+      "link": "https://www.hospitalitynet.org/opinion/4135867/id-try-to-book-my-own-hotel-before-paying-for-more-traffic",
+      "source": "Hospitality Net",
       "region": "Global",
-      "pubDate": "2026-12-03T15:15:35.000Z",
-      "snippet": "From all-day conference schedules to red-eye flights, business travelers are turning to tailored wardrobe staples that balance sharp presentation with lasting comfort. You know the feeling of stepping off a 7-hour flight or an overnight train and heading straight into a boardroom, gala, or client dinner. Tight waistbands and rumpled trousers drain your energy long before you shake your first hand."
+      "pubDate": "2026-12-04T19:19:51.000Z",
+      "snippet": "The author argues hoteliers should audit their own booking pages for clarity and conversion before spending more on paid traffic, using AI search behavior as a prompt."
     },
     {
-      "title": "VFS Global hosts travel trade engagement in Guwahati",
-      "link": "https://travelbizmonitor.com/top-stories/vfs-global-hosts-travel-trade-engagement-in-gu-wahati/",
-      "source": "TravelBiz Monitor",
+      "title": "The Price of Loyalty: Why Earn Airline Status When You Can Buy the Perks?",
+      "link": "https://www.businesstraveller.com/insights/airline-loyalty-status-paid-priority-boarding-business-travel/",
+      "source": "Business Traveller",
+      "region": "Global",
+      "pubDate": "2026-12-04T16:40:19.000Z",
+      "snippet": "Airline loyalty once rewarded years of flying, but today travelers can purchase many elite perks. Greeley Koch explores the changing value of status, convenience and allegiance in modern business travel."
+    },
+    {
+      "title": "Spain: after the elections, what a change of majority could change for tourist accommodation",
+      "link": "https://hospitality-on.com/en/hospitality/spain-after-elections-what-change-majority-could-change-tourist-accommodation",
+      "source": "Hospitality ON",
+      "region": "Global",
+      "pubDate": "2026-12-04T16:28:06.000Z",
+      "snippet": "Having come first in the general elections of 29 November, the PP could reverse several measures of Pedro Sánchez's government related to tourist accommodation. The sector's organisations are already setting out their demands, but a large share of the rules falls to the regions and municipalities."
+    },
+    {
+      "title": "Godrej launches Instacool",
+      "link": "https://hospitalitybizindia.com/news-track/godrej-launches-instacool/",
+      "source": "HospitalityBiz India",
       "region": "India",
-      "pubDate": "2026-12-03T11:41:51.000Z",
-      "snippet": "VFS Global recently hosted a travel trade engagement session at its newly operational Visa Application Centre (VAC) in Guwahati, Assam, bringing together around 40 representatives from the travel and tourism fraternity, including members of Skål International, a global network of travel and tourism professionals and leading travel trade partners from Assam and neighbouring North-Eastern states."
+      "pubDate": "2026-12-04T11:26:11.000Z",
+      "snippet": "The Appliances Business of Godrej Enterprises Group has introduced Godrej Instacool, a first-of-its-kind , innovative instant beverage cooling solution that brings a new level of speed and efficiency to beverage cooling and hospitality . The appliance which cools beverages in as little as one to four minutes , completely eliminat ing the need to prechill drinks."
     },
     {
-      "title": "India’s midscale hospitality sector enters a new phase of growth",
-      "link": "https://www.hotelierindia.com/operations/indias-midscale-hospitality-sector-enters-a-new-phase-of-growth",
+      "title": "The Leela Mumbai appoints Aayush Kapoor as Director of Sales",
+      "link": "https://www.hotelierindia.com/appointments/the-leela-mumbai-appoints-aayush-kapoor-as-director-of-sales",
       "source": "Hotelier India",
       "region": "India",
-      "pubDate": "2026-12-03T11:06:04.000Z",
+      "pubDate": "2026-12-04T10:56:32.000Z",
       "snippet": ""
     },
     {
-      "title": "NRAI Mumbai Chapter announces new Core Committee",
-      "link": "https://hospitality.economictimes.indiatimes.com/news/restaurants/nrai-mumbai-chapter-announces-new-core-committee/136376518",
+      "title": "‘Queensland Confident of Strong Long-Term Growth in the Indian Market’",
+      "link": "https://travelbizmonitor.com/top-stories/queensland-confident-of-strong-long-term-growth-in-the-indian-market/",
+      "source": "TravelBiz Monitor",
+      "region": "India",
+      "pubDate": "2026-12-04T10:48:26.000Z",
+      "snippet": "Tourism and Events Queensland is strengthening its presence in India through strategic industry partnerships, enhanced air connectivity and focused investments in business and incentive travel, positioning Queensland as a leading destination for Indian leisure travellers and business groups, says Craig Davidson, CEO, Tourism & Events Queensland, in a conversation with Prasenjit Chakraborty. Q."
+    },
+    {
+      "title": "Cashmir Vodka wins Grand Gold Medal and ‘Vodka Revelation’ title at 2026 international spirits competition",
+      "link": "https://www.hotelierindia.com/fb/cashmir-vodka-wins-grand-gold-medal-and-vodka-revelation-title-at-2026-international-spirits-competition",
+      "source": "Hotelier India",
+      "region": "India",
+      "pubDate": "2026-12-04T10:46:25.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "SpiceJet grounds all flights amid cash crunch as operational crisis deepens",
+      "link": "https://hospitality.economictimes.indiatimes.com/news/travel/spicejet-grounds-all-flights-amid-cash-crunch-as-operational-crisis-deepens/136437165",
       "source": "ET HospitalityWorld",
       "region": "India",
-      "pubDate": "2026-12-02T15:30:00.000Z",
-      "snippet": "The newly announced committee brings together a diverse group of established hospitality entrepreneurs, business leaders and industry professionals, representing varied segments of the food, beverage and hospitality ecosystem."
+      "pubDate": "2026-12-04T04:30:00.000Z",
+      "snippet": "Low-cost carrier SpiceJet's operational crisis deepened on Thursday as the airline operated zero flights during the day after exhausting funds needed to make payments to vendors, oil marketing companies, and airport operators."
+    },
+    {
+      "title": "Tamara Leisure Experiences unveils The Tamara Marina Alleppey, an ultra-luxury resort in Kerala",
+      "link": "https://traveltradejournal.com/tamara-leisure-experiences-unveils-the-tamara-marina-alleppey-an-ultra-luxury-resort-in-kerala/",
+      "source": "Travel Trade Journal",
+      "region": "India",
+      "pubDate": "2026-12-03T21:15:51.000Z",
+      "snippet": "Tamara Leisure Experiences (TLE) has unveiled The Tamara Marina Alleppey, a land-and-water resort on Kerala’s Vembanad Lake, marking its entry into the ultra-luxury hospitality segment. To be developed in phases, the resort will feature 24 luxury boat villas and 10 land villas around a private lagoon, introducing what the company describes as India’s first fleet of battery-powered luxury boat villas."
     }
   ]
 }
