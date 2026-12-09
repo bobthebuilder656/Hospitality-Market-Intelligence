@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T01:20:59.869Z",
+  "generatedAt": "2026-12-09T03:56:01.129Z",
   "sources": [
     {
       "name": "Hotelier India",
@@ -105,7 +105,8 @@
       "fetched": 10,
       "kept": 4,
       "dropped": {
-        "staff appointment": 3
+        "staff appointment": 2,
+        "too old": 2
       },
       "error": null
     },
@@ -115,7 +116,9 @@
       "ok": true,
       "fetched": 100,
       "kept": 4,
-      "dropped": {},
+      "dropped": {
+        "too old": 3
+      },
       "error": null
     },
     {
@@ -124,7 +127,10 @@
       "ok": true,
       "fetched": 20,
       "kept": 4,
-      "dropped": {},
+      "dropped": {
+        "award announcement with no real content": 1,
+        "several headlines in one title": 1
+      },
       "error": null
     },
     {
@@ -133,9 +139,7 @@
       "ok": true,
       "fetched": 10,
       "kept": 4,
-      "dropped": {
-        "no usable body text": 2
-      },
+      "dropped": {},
       "error": null
     },
     {
@@ -154,8 +158,9 @@
       "fetched": 18,
       "kept": 4,
       "dropped": {
-        "non-English": 5,
-        "sponsored": 1
+        "non-English": 6,
+        "sponsored": 1,
+        "several headlines in one title": 1
       },
       "error": null
     },
@@ -183,48 +188,53 @@
       "reason": "staff appointment"
     },
     {
-      "source": "Travel Trade Journal",
-      "title": "The Ritz-Carlton, Bangalore appoints Vidhya Srimathi as Director of Sales",
-      "reason": "staff appointment"
+      "source": "Hospitality Net",
+      "title": "Tech vs. Touch: Key Takeaways from the GREAT Awards Panel Sessions in London",
+      "reason": "award announcement with no real content"
     },
     {
-      "source": "Skift",
-      "title": "Radisson Wants 500 Hotels in India by 2030. Here’s Why.",
-      "reason": "no usable body text"
-    },
-    {
-      "source": "Skift",
-      "title": "Luxury Escapes CEO on Building a Travel Brand Beyond OTAs",
-      "reason": "no usable body text"
+      "source": "Hospitality Net",
+      "title": "Meyer Jabara Hotels and Schahet Hotels Join Forces, Uniting Two Multigenerational, Best-In-Class Management Companies",
+      "reason": "several headlines in one title"
     },
     {
       "source": "Business Traveller",
-      "title": "Business Traveller Adventskalender, Tag 5: Gewinnen Sie die neue Aekvator Automatik Uhr von Jacob Jensen",
+      "title": "Business Traveller Adventskalender, Tag 9: Gewinnen Sie ein Reise-Gadget-Set von Twelve South",
       "reason": "non-English"
     },
     {
       "source": "Business Traveller",
-      "title": "Live und in Farbe: Modedesigner Paul Smith über seine Inspirationen und kreativen Kooperationen",
-      "reason": "non-English"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Meet the Venue Doing More for Business Events: Suntec Singapore",
+      "title": "Perfect Pairings",
       "reason": "sponsored"
     },
     {
       "source": "Business Traveller",
-      "title": "Business Traveller Adventskalender, Tag 4: Gewinnen Sie eine VIVE Eagle KI-Brille von HTC",
+      "title": "Rebranding: Warum sich Air France-KLM in Aravel Group umtauft",
       "reason": "non-English"
     },
     {
       "source": "Business Traveller",
-      "title": "Ausprobiert: Das Westin Guadalajara – die ideale Basis für Geschäftsreisende gegenüber der Expo",
+      "title": "The Business Traveller Advent Calendar, Day 8: Win an Overnight Stay at Montcalm Royal London House, Autograph Collection Hotels",
+      "reason": "several headlines in one title"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Business Traveller Adventskalender, Tag 8: Gewinnen Sie einen kabellosen Over-Ear-Kopfhörer JBL Tour One M3 im Wert von 350 Euro",
       "reason": "non-English"
     },
     {
       "source": "Business Traveller",
-      "title": "eat! berlin 2027 – Sterneküche im Knast und auf der Spree",
+      "title": "Streiks: Wir navigieren Sie durch die geplanten Ausstände",
+      "reason": "non-English"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Ich habe 159 Michael-Caine-Filme gesehen: Alles, was er mir über Business und Reisen beigebracht hat",
+      "reason": "non-English"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Riyadh Air präsentiert A321-Kabinen: Liegesitze, Schiebetüren – eine Premiere für Schmalrumpfflugzeuge im Nahen Osten",
       "reason": "non-English"
     },
     {
@@ -235,84 +245,84 @@
   ],
   "items": [
     {
-      "title": "Airline Price-Fixing Lawsuits: What to Know About ATPCO and Fares",
-      "link": "https://skift.com/2026/12/04/atpco-airlines-class-action-lawsuits-explained/",
+      "title": "Agoda Turns to K-Beauty to Sell Korea Hotel Rooms",
+      "link": "https://skift.com/2026/12/08/agoda-turns-to-k-beauty-to-sell-korea-hotel-rooms/",
       "source": "Skift",
       "region": "Global",
-      "pubDate": "2026-12-04T21:46:43.000Z",
-      "snippet": "Skift Take: Class action lawsuits filed in three states accuse airlines and ATPCO of rebuilding a fare-sharing arrangement that was curbed by the government in the 1990s. Airline passengers have filed class action lawsuits against seven U.S. airlines, accusing them of sharing confidential pricing data to inflate domestic airfares."
+      "pubDate": "2026-12-09T01:00:00.000Z",
+      "snippet": "Skift Take: South Korea’s Olive Young has become a destination in its own right, with international visitors timing trips around its sales. Agoda's coupon deal is a bet that the retailer can help sell Korea hotel stays. Foreign tourists are planning Korea trips around beauty shopping, and Agoda wants a share."
     },
     {
-      "title": "I’d try to book my own hotel before paying for more traffic",
-      "link": "https://www.hospitalitynet.org/opinion/4135867/id-try-to-book-my-own-hotel-before-paying-for-more-traffic",
-      "source": "Hospitality Net",
+      "title": "EU presents first common tourism policy and signs UN Tourism cooperation framework",
+      "link": "https://www.traveldailynews.com/organizations/eu-tourism-policy-un-tourism-framework/",
+      "source": "Travel Daily News",
       "region": "Global",
-      "pubDate": "2026-12-04T19:19:51.000Z",
-      "snippet": "The author argues hoteliers should audit their own booking pages for clarity and conversion before spending more on paid traffic, using AI search behavior as a prompt."
+      "pubDate": "2026-12-08T22:02:39.000Z",
+      "snippet": "ATHENS, GREECE – New priorities for EU tourism policy emerged in Athens on 7 December, when European Commissioner for Sustainable Transport and Tourism Apostolos Tzitzikostas presented the European Commission ’s first common tourism framework. The event also marked the signing of a cooperation agreement between the European Commission and UN Tourism ."
     },
     {
-      "title": "The Price of Loyalty: Why Earn Airline Status When You Can Buy the Perks?",
-      "link": "https://www.businesstraveller.com/insights/airline-loyalty-status-paid-priority-boarding-business-travel/",
-      "source": "Business Traveller",
-      "region": "Global",
-      "pubDate": "2026-12-04T16:40:19.000Z",
-      "snippet": "Airline loyalty once rewarded years of flying, but today travelers can purchase many elite perks. Greeley Koch explores the changing value of status, convenience and allegiance in modern business travel."
-    },
-    {
-      "title": "Spain: after the elections, what a change of majority could change for tourist accommodation",
-      "link": "https://hospitality-on.com/en/hospitality/spain-after-elections-what-change-majority-could-change-tourist-accommodation",
-      "source": "Hospitality ON",
-      "region": "Global",
-      "pubDate": "2026-12-04T16:28:06.000Z",
-      "snippet": "Having come first in the general elections of 29 November, the PP could reverse several measures of Pedro Sánchez's government related to tourist accommodation. The sector's organisations are already setting out their demands, but a large share of the rules falls to the regions and municipalities."
-    },
-    {
-      "title": "Godrej launches Instacool",
-      "link": "https://hospitalitybizindia.com/news-track/godrej-launches-instacool/",
-      "source": "HospitalityBiz India",
-      "region": "India",
-      "pubDate": "2026-12-04T11:26:11.000Z",
-      "snippet": "The Appliances Business of Godrej Enterprises Group has introduced Godrej Instacool, a first-of-its-kind , innovative instant beverage cooling solution that brings a new level of speed and efficiency to beverage cooling and hospitality . The appliance which cools beverages in as little as one to four minutes , completely eliminat ing the need to prechill drinks."
-    },
-    {
-      "title": "The Leela Mumbai appoints Aayush Kapoor as Director of Sales",
-      "link": "https://www.hotelierindia.com/appointments/the-leela-mumbai-appoints-aayush-kapoor-as-director-of-sales",
-      "source": "Hotelier India",
-      "region": "India",
-      "pubDate": "2026-12-04T10:56:32.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "‘Queensland Confident of Strong Long-Term Growth in the Indian Market’",
-      "link": "https://travelbizmonitor.com/top-stories/queensland-confident-of-strong-long-term-growth-in-the-indian-market/",
-      "source": "TravelBiz Monitor",
-      "region": "India",
-      "pubDate": "2026-12-04T10:48:26.000Z",
-      "snippet": "Tourism and Events Queensland is strengthening its presence in India through strategic industry partnerships, enhanced air connectivity and focused investments in business and incentive travel, positioning Queensland as a leading destination for Indian leisure travellers and business groups, says Craig Davidson, CEO, Tourism & Events Queensland, in a conversation with Prasenjit Chakraborty. Q."
-    },
-    {
-      "title": "Cashmir Vodka wins Grand Gold Medal and ‘Vodka Revelation’ title at 2026 international spirits competition",
-      "link": "https://www.hotelierindia.com/fb/cashmir-vodka-wins-grand-gold-medal-and-vodka-revelation-title-at-2026-international-spirits-competition",
-      "source": "Hotelier India",
-      "region": "India",
-      "pubDate": "2026-12-04T10:46:25.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "SpiceJet grounds all flights amid cash crunch as operational crisis deepens",
-      "link": "https://hospitality.economictimes.indiatimes.com/news/travel/spicejet-grounds-all-flights-amid-cash-crunch-as-operational-crisis-deepens/136437165",
-      "source": "ET HospitalityWorld",
-      "region": "India",
-      "pubDate": "2026-12-04T04:30:00.000Z",
-      "snippet": "Low-cost carrier SpiceJet's operational crisis deepened on Thursday as the airline operated zero flights during the day after exhausting funds needed to make payments to vendors, oil marketing companies, and airport operators."
-    },
-    {
-      "title": "Tamara Leisure Experiences unveils The Tamara Marina Alleppey, an ultra-luxury resort in Kerala",
-      "link": "https://traveltradejournal.com/tamara-leisure-experiences-unveils-the-tamara-marina-alleppey-an-ultra-luxury-resort-in-kerala/",
+      "title": "Apeejay Surrendra Park Hotels to develop five-star hotel in Shillong, Meghalaya",
+      "link": "https://traveltradejournal.com/apeejay-surrendra-park-hotels-to-develop-five-star-hotel-in-shillong-meghalaya/",
       "source": "Travel Trade Journal",
       "region": "India",
-      "pubDate": "2026-12-03T21:15:51.000Z",
-      "snippet": "Tamara Leisure Experiences (TLE) has unveiled The Tamara Marina Alleppey, a land-and-water resort on Kerala’s Vembanad Lake, marking its entry into the ultra-luxury hospitality segment. To be developed in phases, the resort will feature 24 luxury boat villas and 10 land villas around a private lagoon, introducing what the company describes as India’s first fleet of battery-powered luxury boat villas."
+      "pubDate": "2026-12-08T21:10:05.000Z",
+      "snippet": "Apeejay Surrendra Park Hotels Limited (ASPHL) has received a Letter of Award (LoA) from the Directorate of Tourism, Government of Meghalaya, for the development of a five-star hotel at Umsawli in New Shillong Township. The project will be developed under a Design, Build, Finance, Operate and Transfer (DBFOT) model through a Public-Private Partnership (PPP) framework."
+    },
+    {
+      "title": "Peregrine Hospitality makes executive leadership changes",
+      "link": "https://www.hoteldive.com/news/peregrine-hospitality-adds-to-exec-leadership-team/876746/",
+      "source": "Hotel Dive",
+      "region": "Global",
+      "pubDate": "2026-12-08T21:02:09.000Z",
+      "snippet": "General Counsel Emily Barbara will succeed Chief Legal Officer Catherine Hance to oversee the company’s legal and risk function. Peregrine Hospitality has appointed General Counsel Emily Barbara to its executive leadership team to oversee the hospitality operating partner’s legal and risk function, according to a news release shared with Hotel Dive. In her expanded role, effective Jan."
+    },
+    {
+      "title": "How 2 California Hotels Tracked Housekeeping Labor Room by Room With Dextr AI",
+      "link": "https://www.hospitalitynet.org/casestudy/4135932/how-2-california-hotels-tracked-housekeeping-labor-room-by-room-with-dextr-ai",
+      "source": "Hospitality Net",
+      "region": "Global",
+      "pubDate": "2026-12-08T20:55:57.000Z",
+      "snippet": "Dextr AI's Manny agent tracked housekeeping labor room-by-room at two California hotels via messaging, logging break times, room assignments, and turnaround times against a 25-minute budget."
+    },
+    {
+      "title": "Delhi’s new excise policy may push up liquor prices from April 2027",
+      "link": "https://hospitalitybizindia.com/news-track/delhis-new-excise-policy-may-push-up-liquor-prices-from-april-2027/",
+      "source": "HospitalityBiz India",
+      "region": "India",
+      "pubDate": "2026-12-08T13:11:37.000Z",
+      "snippet": "Proposed 20-25% increase in excise duty, revised licence fees and retail restructuring could raise consumer prices Liquor prices in Delhi could rise from April 1, 2027, with the state government proposing a 20-25% increase in excise duty under its new excise policy."
+    },
+    {
+      "title": "Apeejay Surrendra Park Hotels to develop 120-room hotel in Meghalaya",
+      "link": "https://hospitalitybizindia.com/news-track/apeejay-surrendra-park-hotels-to-develop-120-room-hotel-in-meghalaya/",
+      "source": "HospitalityBiz India",
+      "region": "India",
+      "pubDate": "2026-12-08T11:57:27.000Z",
+      "snippet": "Apeejay Surrendra Park Hotels Limited (ASPHL) has secured a Letter of Award (LoA) from the Directorate of Tourism, Government of Meghalaya, to develop a 120-room five-star hotel at Umsawli in New Shillong Township. The project will be undertaken under a Public-Private Partnership (PPP) model through a Design, Build, Finance, Operate and Transfer (DBFOT) framework."
+    },
+    {
+      "title": "Akasa Air sees 53% surge in departures from Kolkata with 95 weekly flights",
+      "link": "https://travelbizmonitor.com/uncategorized/akasa-air-sees-53-surge-in-departures-from-kolkata-with-95-weekly-flights/",
+      "source": "TravelBiz Monitor",
+      "region": "India",
+      "pubDate": "2026-12-08T11:45:35.000Z",
+      "snippet": "Akasa Air has significantly strengthened its presence in Kolkata, recording a 53% year-on-year increase in departures from the city and crossing 95 weekly departures in October 2026. With non-stop flights connecting Kolkata to eight destinations across the country, Akasa Air continues to enhance travel options for customers while reinforcing the city’s strategic importance in its growing network."
+    },
+    {
+      "title": "IHCL signs 51-key Tree of Life resort in Satpura National Park, Madhya Pradesh",
+      "link": "https://www.hotelierindia.com/development/ihcl-signs-51-key-tree-of-life-resort-in-satpura-national-park-madhya-pradesh",
+      "source": "Hotelier India",
+      "region": "India",
+      "pubDate": "2026-12-08T10:14:25.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "SpiceJet seeks investor infusion of Rs 250 crore fresh capital to revive operations",
+      "link": "https://hospitality.economictimes.indiatimes.com/news/travel/spicejet-seeks-investor-infusion-of-rs-250-crore-fresh-capital-to-revive-operations/136547447",
+      "source": "ET HospitalityWorld",
+      "region": "India",
+      "pubDate": "2026-12-08T05:30:00.000Z",
+      "snippet": "With substantial losses and the resignation of auditors due to questionable transactions, the airline currently faces deferred employee and lessor payments, alongside escalating liabilities."
     }
   ]
 }
