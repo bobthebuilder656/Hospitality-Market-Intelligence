@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:56:01.129Z",
+  "generatedAt": "2026-12-10T07:54:11.966Z",
   "sources": [
     {
       "name": "Hotelier India",
@@ -106,7 +106,7 @@
       "kept": 4,
       "dropped": {
         "staff appointment": 2,
-        "too old": 2
+        "too old": 3
       },
       "error": null
     },
@@ -116,9 +116,7 @@
       "ok": true,
       "fetched": 100,
       "kept": 4,
-      "dropped": {
-        "too old": 3
-      },
+      "dropped": {},
       "error": null
     },
     {
@@ -127,10 +125,7 @@
       "ok": true,
       "fetched": 20,
       "kept": 4,
-      "dropped": {
-        "award announcement with no real content": 1,
-        "several headlines in one title": 1
-      },
+      "dropped": {},
       "error": null
     },
     {
@@ -158,9 +153,8 @@
       "fetched": 18,
       "kept": 4,
       "dropped": {
-        "non-English": 6,
-        "sponsored": 1,
-        "several headlines in one title": 1
+        "non-English": 5,
+        "sponsored": 1
       },
       "error": null
     },
@@ -188,14 +182,19 @@
       "reason": "staff appointment"
     },
     {
-      "source": "Hospitality Net",
-      "title": "Tech vs. Touch: Key Takeaways from the GREAT Awards Panel Sessions in London",
-      "reason": "award announcement with no real content"
+      "source": "Business Traveller",
+      "title": "Business Traveller Adventskalender, Tag 10: Gewinnen Sie eine SANDISK Portable SSD im Wert von 196 Euro!",
+      "reason": "non-English"
     },
     {
-      "source": "Hospitality Net",
-      "title": "Meyer Jabara Hotels and Schahet Hotels Join Forces, Uniting Two Multigenerational, Best-In-Class Management Companies",
-      "reason": "several headlines in one title"
+      "source": "Business Traveller",
+      "title": "Startrampe für Unternehmensziele: Warum Kick-off-Meetings tonangebend für das Geschäftsjahr sind",
+      "reason": "non-English"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Das Abendessen im Glas: Wie Cocktailbars sich von bekannten Gerichten inspirieren lassen",
+      "reason": "non-English"
     },
     {
       "source": "Business Traveller",
@@ -213,31 +212,6 @@
       "reason": "non-English"
     },
     {
-      "source": "Business Traveller",
-      "title": "The Business Traveller Advent Calendar, Day 8: Win an Overnight Stay at Montcalm Royal London House, Autograph Collection Hotels",
-      "reason": "several headlines in one title"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Business Traveller Adventskalender, Tag 8: Gewinnen Sie einen kabellosen Over-Ear-Kopfhörer JBL Tour One M3 im Wert von 350 Euro",
-      "reason": "non-English"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Streiks: Wir navigieren Sie durch die geplanten Ausstände",
-      "reason": "non-English"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Ich habe 159 Michael-Caine-Filme gesehen: Alles, was er mir über Business und Reisen beigebracht hat",
-      "reason": "non-English"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Riyadh Air präsentiert A321-Kabinen: Liegesitze, Schiebetüren – eine Premiere für Schmalrumpfflugzeuge im Nahen Osten",
-      "reason": "non-English"
-    },
-    {
       "source": "Hotel Dive",
       "title": "Lodging Lowdown: Hilton wraps $80M renovation on New Orleans hotel, G6 takes control of Canadian franchises",
       "reason": "roundup/digest (title)"
@@ -245,20 +219,76 @@
   ],
   "items": [
     {
-      "title": "Agoda Turns to K-Beauty to Sell Korea Hotel Rooms",
-      "link": "https://skift.com/2026/12/08/agoda-turns-to-k-beauty-to-sell-korea-hotel-rooms/",
-      "source": "Skift",
-      "region": "Global",
-      "pubDate": "2026-12-09T01:00:00.000Z",
-      "snippet": "Skift Take: South Korea’s Olive Young has become a destination in its own right, with international visitors timing trips around its sales. Agoda's coupon deal is a bet that the retailer can help sell Korea hotel stays. Foreign tourists are planning Korea trips around beauty shopping, and Agoda wants a share."
+      "title": "Sofitel Mumbai BKC appoints Varun Joseph as Front Office Manager",
+      "link": "https://www.hotelierindia.com/appointments/sofitel-mumbai-bkc-appoints-varun-joseph-as-front-office-manager",
+      "source": "Hotelier India",
+      "region": "India",
+      "pubDate": "2026-12-10T07:50:53.000Z",
+      "snippet": ""
     },
     {
-      "title": "EU presents first common tourism policy and signs UN Tourism cooperation framework",
-      "link": "https://www.traveldailynews.com/organizations/eu-tourism-policy-un-tourism-framework/",
+      "title": "Why prime London homeowners are turning to luxury short-term rentals",
+      "link": "https://www.traveldailynews.com/column/articles/luxury-short-term-rentals-london-homeowners/",
       "source": "Travel Daily News",
       "region": "Global",
-      "pubDate": "2026-12-08T22:02:39.000Z",
-      "snippet": "ATHENS, GREECE – New priorities for EU tourism policy emerged in Athens on 7 December, when European Commissioner for Sustainable Transport and Tourism Apostolos Tzitzikostas presented the European Commission ’s first common tourism framework. The event also marked the signing of a cooperation agreement between the European Commission and UN Tourism ."
+      "pubDate": "2026-12-10T07:48:46.000Z",
+      "snippet": "A prime London pied-à-terre sitting empty eight months of the year used to be the cost of keeping a foothold in the city. Increasingly, owners are asking why that space shouldn’t be working for them instead."
+    },
+    {
+      "title": "Rove launches first Oman residences in Muscat",
+      "link": "https://www.businesstraveller.com/news/rove-launches-first-oman-residences-in-muscat/",
+      "source": "Business Traveller",
+      "region": "Global",
+      "pubDate": "2026-12-10T07:18:39.000Z",
+      "snippet": "Dubai-born Rove teams up with LEO Development on a 205-unit project as its regional portfolio tops 10,000 keys. The development is also the first project under a long-term partnership between Rove and LEO Development, an international development and construction group working across residential, hospitality and mixed-use projects ."
+    },
+    {
+      "title": "Divestment of Novotel Khapoli a strategic step towards sharpening focus on core entertainment biz: Dhimani Bakshi, CEO, Imagicaaworld Entertainment",
+      "link": "https://travelbizmonitor.com/top-stories/divestment-of-novotel-khapoli-a-strategic-step-towards-sharpening-focus-on-core-entertainment-biz-dhimani-bakshi-ceo-imagicaaworld-entertainment/",
+      "source": "TravelBiz Monitor",
+      "region": "India",
+      "pubDate": "2026-12-10T06:15:11.000Z",
+      "snippet": "Divestment of Novotel Khapoli a strategic step towards sharpening focus on core entertainment biz: Dhimani Bakshi, CEO, Imagicaaworld Entertainment The Rs 248-crore transaction with Juniper Hotels is expected to unlock capital for expanding the company’s entertainment portfolio, upgrading attractions and exploring new formats and markets."
+    },
+    {
+      "title": "IndiGo and Ministry of Tourism showcase India’s destinations through Hello 6E magazine",
+      "link": "https://www.hotelierindia.com/operations/indigo-and-ministry-of-tourism-showcase-indias-destinations-through-hello-6e-magazine",
+      "source": "Hotelier India",
+      "region": "India",
+      "pubDate": "2026-12-10T06:05:57.000Z",
+      "snippet": "IndiGo has released the latest edition of its inflight magazine, Hello 6E, dedicated to showcasing India’s diverse tourism landscape. The publication features lesser-known stories, hidden destinations and insights from across the country, encouraging travellers to explore beyond familiar attractions."
+    },
+    {
+      "title": "As SpiceJet Stalls, Akasa Air Moves to Cement Third Place in India’s Skies",
+      "link": "https://skift.com/2026/12/09/as-spicejet-stalls-akasa-air-moves-to-cement-third-place-in-indias-skies/",
+      "source": "Skift",
+      "region": "Global",
+      "pubDate": "2026-12-10T04:56:47.000Z",
+      "snippet": "Skift Take: Akasa has taken third place after SpiceJet’s slide, but that doesn't yet make it a third force. With 6.7% of the market against IndiGo's 66.2%, its influence depends on how long its investors keep funding the climb. Photo Caption: An Akasa Air Boeing 737-8 taking off."
+    },
+    {
+      "title": "Alix Boulnois named Deputy CEO of Accor, in charge of commercial, digital, and tech",
+      "link": "https://hospitality-on.com/en/hospitality/alix-boulnois-named-deputy-ceo-accor-charge-commercial-digital-and-tech",
+      "source": "Hospitality ON",
+      "region": "Global",
+      "pubDate": "2026-12-10T03:29:36.000Z",
+      "snippet": "The only one of the three executives promoted to this rank to keep her remit, Alix Boulnois will remain in charge of distribution, sales, the ALL Accor loyalty program, and hotel IT. A look back at the career of an HEC graduate who went through McKinsey and then Amazon, from the United States to Europe, who launched Accor's Digital Factory and has sat on its executive committee since 2021."
+    },
+    {
+      "title": "Lemon Tree Hotels introduces Aurika Naldehra, Shimla",
+      "link": "https://hospitalitybizindia.com/news-track/lemon-tree-hotels-introduces-aurika-naldehra-shimla/",
+      "source": "HospitalityBiz India",
+      "region": "India",
+      "pubDate": "2026-12-09T19:23:12.000Z",
+      "snippet": "Lemon Tree Hotels Limited has launched Aurika Naldehra, Shimla – the newest property under Aurika Hotels & Resorts, the Company’s lifestyle luxury brand. Each Aurika hotel is shaped by the character of its destination, drawing on its local heritage, landscape and culture to create a distinctive sense of place."
+    },
+    {
+      "title": "Govt gives SpiceJet time to revamp operations, Civil Aviation Ministry to set up special cell for passengers: Aviation minister",
+      "link": "https://hospitality.economictimes.indiatimes.com/news/travel/govt-gives-spicejet-time-to-revamp-operations-civil-aviation-ministry-to-set-up-special-cell-for-passengers-aviation-minister/136590690",
+      "source": "ET HospitalityWorld",
+      "region": "India",
+      "pubDate": "2026-12-09T15:30:00.000Z",
+      "snippet": "The Civil Aviation ministry has given SpiceJet until December 10 to reorganise operations amid mounting financial stress, with passenger protection prioritised. A special cell will address cancellations, refunds and capacity restoration. The airline reported an FY26 net loss of Rs 1,842.77 crore, while auditors flagged significant doubts over its ability to continue as a going concern."
     },
     {
       "title": "Apeejay Surrendra Park Hotels to develop five-star hotel in Shillong, Meghalaya",
@@ -267,62 +297,6 @@
       "region": "India",
       "pubDate": "2026-12-08T21:10:05.000Z",
       "snippet": "Apeejay Surrendra Park Hotels Limited (ASPHL) has received a Letter of Award (LoA) from the Directorate of Tourism, Government of Meghalaya, for the development of a five-star hotel at Umsawli in New Shillong Township. The project will be developed under a Design, Build, Finance, Operate and Transfer (DBFOT) model through a Public-Private Partnership (PPP) framework."
-    },
-    {
-      "title": "Peregrine Hospitality makes executive leadership changes",
-      "link": "https://www.hoteldive.com/news/peregrine-hospitality-adds-to-exec-leadership-team/876746/",
-      "source": "Hotel Dive",
-      "region": "Global",
-      "pubDate": "2026-12-08T21:02:09.000Z",
-      "snippet": "General Counsel Emily Barbara will succeed Chief Legal Officer Catherine Hance to oversee the company’s legal and risk function. Peregrine Hospitality has appointed General Counsel Emily Barbara to its executive leadership team to oversee the hospitality operating partner’s legal and risk function, according to a news release shared with Hotel Dive. In her expanded role, effective Jan."
-    },
-    {
-      "title": "How 2 California Hotels Tracked Housekeeping Labor Room by Room With Dextr AI",
-      "link": "https://www.hospitalitynet.org/casestudy/4135932/how-2-california-hotels-tracked-housekeeping-labor-room-by-room-with-dextr-ai",
-      "source": "Hospitality Net",
-      "region": "Global",
-      "pubDate": "2026-12-08T20:55:57.000Z",
-      "snippet": "Dextr AI's Manny agent tracked housekeeping labor room-by-room at two California hotels via messaging, logging break times, room assignments, and turnaround times against a 25-minute budget."
-    },
-    {
-      "title": "Delhi’s new excise policy may push up liquor prices from April 2027",
-      "link": "https://hospitalitybizindia.com/news-track/delhis-new-excise-policy-may-push-up-liquor-prices-from-april-2027/",
-      "source": "HospitalityBiz India",
-      "region": "India",
-      "pubDate": "2026-12-08T13:11:37.000Z",
-      "snippet": "Proposed 20-25% increase in excise duty, revised licence fees and retail restructuring could raise consumer prices Liquor prices in Delhi could rise from April 1, 2027, with the state government proposing a 20-25% increase in excise duty under its new excise policy."
-    },
-    {
-      "title": "Apeejay Surrendra Park Hotels to develop 120-room hotel in Meghalaya",
-      "link": "https://hospitalitybizindia.com/news-track/apeejay-surrendra-park-hotels-to-develop-120-room-hotel-in-meghalaya/",
-      "source": "HospitalityBiz India",
-      "region": "India",
-      "pubDate": "2026-12-08T11:57:27.000Z",
-      "snippet": "Apeejay Surrendra Park Hotels Limited (ASPHL) has secured a Letter of Award (LoA) from the Directorate of Tourism, Government of Meghalaya, to develop a 120-room five-star hotel at Umsawli in New Shillong Township. The project will be undertaken under a Public-Private Partnership (PPP) model through a Design, Build, Finance, Operate and Transfer (DBFOT) framework."
-    },
-    {
-      "title": "Akasa Air sees 53% surge in departures from Kolkata with 95 weekly flights",
-      "link": "https://travelbizmonitor.com/uncategorized/akasa-air-sees-53-surge-in-departures-from-kolkata-with-95-weekly-flights/",
-      "source": "TravelBiz Monitor",
-      "region": "India",
-      "pubDate": "2026-12-08T11:45:35.000Z",
-      "snippet": "Akasa Air has significantly strengthened its presence in Kolkata, recording a 53% year-on-year increase in departures from the city and crossing 95 weekly departures in October 2026. With non-stop flights connecting Kolkata to eight destinations across the country, Akasa Air continues to enhance travel options for customers while reinforcing the city’s strategic importance in its growing network."
-    },
-    {
-      "title": "IHCL signs 51-key Tree of Life resort in Satpura National Park, Madhya Pradesh",
-      "link": "https://www.hotelierindia.com/development/ihcl-signs-51-key-tree-of-life-resort-in-satpura-national-park-madhya-pradesh",
-      "source": "Hotelier India",
-      "region": "India",
-      "pubDate": "2026-12-08T10:14:25.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "SpiceJet seeks investor infusion of Rs 250 crore fresh capital to revive operations",
-      "link": "https://hospitality.economictimes.indiatimes.com/news/travel/spicejet-seeks-investor-infusion-of-rs-250-crore-fresh-capital-to-revive-operations/136547447",
-      "source": "ET HospitalityWorld",
-      "region": "India",
-      "pubDate": "2026-12-08T05:30:00.000Z",
-      "snippet": "With substantial losses and the resignation of auditors due to questionable transactions, the airline currently faces deferred employee and lessor payments, alongside escalating liabilities."
     }
   ]
 }
