@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T07:54:11.966Z",
+  "generatedAt": "2026-12-11T09:25:48.729Z",
   "sources": [
     {
       "name": "Hotelier India",
@@ -103,10 +103,10 @@
       "name": "Travel Trade Journal",
       "ok": true,
       "fetched": 10,
-      "kept": 4,
+      "kept": 3,
       "dropped": {
         "staff appointment": 2,
-        "too old": 3
+        "too old": 5
       },
       "error": null
     },
@@ -116,7 +116,9 @@
       "ok": true,
       "fetched": 100,
       "kept": 4,
-      "dropped": {},
+      "dropped": {
+        "too old": 2
+      },
       "error": null
     },
     {
@@ -154,7 +156,7 @@
       "kept": 4,
       "dropped": {
         "non-English": 5,
-        "sponsored": 1
+        "no usable body text": 1
       },
       "error": null
     },
@@ -164,139 +166,132 @@
       "ok": true,
       "fetched": 10,
       "kept": 4,
-      "dropped": {
-        "roundup/digest (title)": 1
-      },
+      "dropped": {},
       "error": null
     }
   ],
   "droppedItems": [
     {
       "source": "Travel Trade Journal",
-      "title": "Slohh by Roach Bengaluru appoints Satpreet Singh as Director of Sales",
+      "title": "Palazzo Versace Dubai appoints THRS as exclusive PR and Sales Representative in India",
       "reason": "staff appointment"
     },
     {
       "source": "Travel Trade Journal",
-      "title": "The Leela appoints Aayush Kapoor as Director of Sales",
+      "title": "THRS appoints Ashstad Kollah as Associate Director – Global Sales",
       "reason": "staff appointment"
     },
     {
       "source": "Business Traveller",
-      "title": "Business Traveller Adventskalender, Tag 10: Gewinnen Sie eine SANDISK Portable SSD im Wert von 196 Euro!",
+      "title": "Streiks: Wir navigieren Sie durch die geplanten Ausstände",
       "reason": "non-English"
     },
     {
       "source": "Business Traveller",
-      "title": "Startrampe für Unternehmensziele: Warum Kick-off-Meetings tonangebend für das Geschäftsjahr sind",
+      "title": "Business Traveller Adventskalender, Tag 11: Gewinnen Sie ein professionelles Darts-Set von Winmau und Red Dragon!",
       "reason": "non-English"
     },
     {
       "source": "Business Traveller",
-      "title": "Das Abendessen im Glas: Wie Cocktailbars sich von bekannten Gerichten inspirieren lassen",
+      "title": "Serviced Apartments: Kürzer wohnen, mehr zahlen – fast wie im Hotel",
       "reason": "non-English"
     },
     {
       "source": "Business Traveller",
-      "title": "Business Traveller Adventskalender, Tag 9: Gewinnen Sie ein Reise-Gadget-Set von Twelve South",
+      "title": "Hotel Review: The Cape — One of Cabo’s Most Striking Oceanfront Resorts",
       "reason": "non-English"
     },
     {
       "source": "Business Traveller",
-      "title": "Perfect Pairings",
-      "reason": "sponsored"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Rebranding: Warum sich Air France-KLM in Aravel Group umtauft",
+      "title": "Das sind die Messe-Highlights 2027 in Deutschland",
       "reason": "non-English"
     },
     {
-      "source": "Hotel Dive",
-      "title": "Lodging Lowdown: Hilton wraps $80M renovation on New Orleans hotel, G6 takes control of Canadian franchises",
-      "reason": "roundup/digest (title)"
+      "source": "Business Traveller",
+      "title": "The Best New Hotels Around the World – December 2026",
+      "reason": "no usable body text"
     }
   ],
   "items": [
     {
-      "title": "Sofitel Mumbai BKC appoints Varun Joseph as Front Office Manager",
-      "link": "https://www.hotelierindia.com/appointments/sofitel-mumbai-bkc-appoints-varun-joseph-as-front-office-manager",
+      "title": "Fraport traffic figures: Frankfurt Airport passenger numbers fall 5.4% in November",
+      "link": "https://www.traveldailynews.com/aviation/fraport-traffic-figures-november-2026/",
+      "source": "Travel Daily News",
+      "region": "Global",
+      "pubDate": "2026-12-11T09:17:27.000Z",
+      "snippet": "Fraport traffic figures for November 2026 show a 5.4% decline in passenger numbers at Frankfurt Airport . Around 4.6 million passengers travelled through the German hub during the month. Reduced flight capacity on European routes contributed to the decline, particularly in German domestic traffic. Domestic passenger numbers fell by 15.2% year-on-year."
+    },
+    {
+      "title": "VeNavigate empowers businesses with AI-driven corporate travel solutions",
+      "link": "https://travelbizmonitor.com/top-stories/venavigate-empowers-businesses-with-ai-driven-corporate-travel-solutions/",
+      "source": "TravelBiz Monitor",
+      "region": "India",
+      "pubDate": "2026-12-11T09:00:05.000Z",
+      "snippet": "In today’s dynamic business environment, managing corporate travel and expenses requires more than a conventional booking tool. Organisations need intelligent automation, cost optimisation, policy compliance and complete visibility. VeNavigate, a Corporate Booking Tool (CBT) and Expense Management solution from Vernost Tech Ventures, brings these capabilities together on one intelligent, AI-powered platform."
+    },
+    {
+      "title": "The Business Traveller Advent Calendar, Day 11: Win a Sojourner Travel Agency Digital Voucher",
+      "link": "https://www.businesstraveller.com/competitions/advent-calendar-2026-sojourner/",
+      "source": "Business Traveller",
+      "region": "Global",
+      "pubDate": "2026-12-11T09:00:00.000Z",
+      "snippet": "Business Traveller has partnered with Sojourner, the luxury arm of EU Holidays, to offer one reader digital vouchers to put towards a bespoke trip."
+    },
+    {
+      "title": "The Rise of Experiential Campaigns: Why Hotels are Marketing Moments More Intentionally",
+      "link": "https://www.hospitalitynet.org/opinion/4135883/the-rise-of-experiential-campaigns-why-hotels-are-marketing-moments-more-intentionally",
+      "source": "Hospitality Net",
+      "region": "Global",
+      "pubDate": "2026-12-11T08:00:00.000Z",
+      "snippet": "Hotels are shifting marketing focus from rooms to experiences, using events, cultural partnerships, and creator-driven content to drive differentiation, emotional connection, and organic storytelling."
+    },
+    {
+      "title": "Galle has the history and the beaches, good hotels & cricket: Indika Gamake of Jetwing Hotels",
+      "link": "https://travelbizmonitor.com/top-stories/galle-has-the-history-and-the-beaches-good-hotels-cricket-indika-gamake-of-jetwing-hotels/",
+      "source": "TravelBiz Monitor",
+      "region": "India",
+      "pubDate": "2026-12-11T07:30:57.000Z",
+      "snippet": "With its colonial heritage, scenic coastline, premium hospitality offerings and cricketing legacy, Galle is drawing international visitors beyond Colombo, says Jetwing’s Indika Gamake."
+    },
+    {
+      "title": "Spalba launches pay-per-enquiry platform for hotels, venues; onboards 300 subscribers",
+      "link": "https://hospitalitybizindia.com/news-track/spalba-launches-pay-per-enquiry-platform-for-hotels-venues-onboards-300-subscribers/",
+      "source": "HospitalityBiz India",
+      "region": "India",
+      "pubDate": "2026-12-11T05:19:19.000Z",
+      "snippet": "Spalba, an event sourcing marketplace, has launched Lead Khata, a pay-per-enquiry platform for hotels, banquet halls and independent event venues, as it seeks to improve the quality of event-related business leads. The platform has onboarded more than 300 paying subscribers during its pilot phase."
+    },
+    {
+      "title": "Restaurants must earn customer visits as dining habits shift: TNI report",
+      "link": "https://hospitalitybizindia.com/news-track/restaurants-must-earn-customer-visits-as-dining-habits-shift-tni-report/",
+      "source": "HospitalityBiz India",
+      "region": "India",
+      "pubDate": "2026-12-11T03:35:05.000Z",
+      "snippet": "The global restaurant industry is facing a shift in consumer behaviour, with diners becoming more selective about eating out and increasingly demanding value, distinctive experiences and personalised service, according to The Next Idea Group’s (TNI) 2027 Global Restaurant & Food Intelligence Report."
+    },
+    {
+      "title": "Southwest CEO Says First Class and Long-Haul Flights Are Years Away",
+      "link": "https://skift.com/2026/12/10/southwest-ceo-says-first-class-and-long-haul-flights-are-years-away/",
+      "source": "Skift",
+      "region": "Global",
+      "pubDate": "2026-12-10T22:13:20.000Z",
+      "snippet": "Skift Take: Despite speculation that first class seats and flights to Europe could be coming soon, Southwest CEO Bob Jordan says such changes would mostly likely be years away as the carrier focuses on improving its margins."
+    },
+    {
+      "title": "The Bansa brings an intimate, forest-led wildlife stay to Bandhavgarh",
+      "link": "https://www.hotelierindia.com/development/the-bansa-brings-an-intimate-forest-led-wildlife-stay-to-bandhavgarh",
       "source": "Hotelier India",
       "region": "India",
-      "pubDate": "2026-12-10T07:50:53.000Z",
+      "pubDate": "2026-12-10T12:30:00.000Z",
       "snippet": ""
     },
     {
-      "title": "Why prime London homeowners are turning to luxury short-term rentals",
-      "link": "https://www.traveldailynews.com/column/articles/luxury-short-term-rentals-london-homeowners/",
-      "source": "Travel Daily News",
-      "region": "Global",
-      "pubDate": "2026-12-10T07:48:46.000Z",
-      "snippet": "A prime London pied-à-terre sitting empty eight months of the year used to be the cost of keeping a foothold in the city. Increasingly, owners are asking why that space shouldn’t be working for them instead."
-    },
-    {
-      "title": "Rove launches first Oman residences in Muscat",
-      "link": "https://www.businesstraveller.com/news/rove-launches-first-oman-residences-in-muscat/",
-      "source": "Business Traveller",
-      "region": "Global",
-      "pubDate": "2026-12-10T07:18:39.000Z",
-      "snippet": "Dubai-born Rove teams up with LEO Development on a 205-unit project as its regional portfolio tops 10,000 keys. The development is also the first project under a long-term partnership between Rove and LEO Development, an international development and construction group working across residential, hospitality and mixed-use projects ."
-    },
-    {
-      "title": "Divestment of Novotel Khapoli a strategic step towards sharpening focus on core entertainment biz: Dhimani Bakshi, CEO, Imagicaaworld Entertainment",
-      "link": "https://travelbizmonitor.com/top-stories/divestment-of-novotel-khapoli-a-strategic-step-towards-sharpening-focus-on-core-entertainment-biz-dhimani-bakshi-ceo-imagicaaworld-entertainment/",
-      "source": "TravelBiz Monitor",
-      "region": "India",
-      "pubDate": "2026-12-10T06:15:11.000Z",
-      "snippet": "Divestment of Novotel Khapoli a strategic step towards sharpening focus on core entertainment biz: Dhimani Bakshi, CEO, Imagicaaworld Entertainment The Rs 248-crore transaction with Juniper Hotels is expected to unlock capital for expanding the company’s entertainment portfolio, upgrading attractions and exploring new formats and markets."
-    },
-    {
-      "title": "IndiGo and Ministry of Tourism showcase India’s destinations through Hello 6E magazine",
-      "link": "https://www.hotelierindia.com/operations/indigo-and-ministry-of-tourism-showcase-indias-destinations-through-hello-6e-magazine",
-      "source": "Hotelier India",
-      "region": "India",
-      "pubDate": "2026-12-10T06:05:57.000Z",
-      "snippet": "IndiGo has released the latest edition of its inflight magazine, Hello 6E, dedicated to showcasing India’s diverse tourism landscape. The publication features lesser-known stories, hidden destinations and insights from across the country, encouraging travellers to explore beyond familiar attractions."
-    },
-    {
-      "title": "As SpiceJet Stalls, Akasa Air Moves to Cement Third Place in India’s Skies",
-      "link": "https://skift.com/2026/12/09/as-spicejet-stalls-akasa-air-moves-to-cement-third-place-in-indias-skies/",
-      "source": "Skift",
-      "region": "Global",
-      "pubDate": "2026-12-10T04:56:47.000Z",
-      "snippet": "Skift Take: Akasa has taken third place after SpiceJet’s slide, but that doesn't yet make it a third force. With 6.7% of the market against IndiGo's 66.2%, its influence depends on how long its investors keep funding the climb. Photo Caption: An Akasa Air Boeing 737-8 taking off."
-    },
-    {
-      "title": "Alix Boulnois named Deputy CEO of Accor, in charge of commercial, digital, and tech",
-      "link": "https://hospitality-on.com/en/hospitality/alix-boulnois-named-deputy-ceo-accor-charge-commercial-digital-and-tech",
-      "source": "Hospitality ON",
-      "region": "Global",
-      "pubDate": "2026-12-10T03:29:36.000Z",
-      "snippet": "The only one of the three executives promoted to this rank to keep her remit, Alix Boulnois will remain in charge of distribution, sales, the ALL Accor loyalty program, and hotel IT. A look back at the career of an HEC graduate who went through McKinsey and then Amazon, from the United States to Europe, who launched Accor's Digital Factory and has sat on its executive committee since 2021."
-    },
-    {
-      "title": "Lemon Tree Hotels introduces Aurika Naldehra, Shimla",
-      "link": "https://hospitalitybizindia.com/news-track/lemon-tree-hotels-introduces-aurika-naldehra-shimla/",
-      "source": "HospitalityBiz India",
-      "region": "India",
-      "pubDate": "2026-12-09T19:23:12.000Z",
-      "snippet": "Lemon Tree Hotels Limited has launched Aurika Naldehra, Shimla – the newest property under Aurika Hotels & Resorts, the Company’s lifestyle luxury brand. Each Aurika hotel is shaped by the character of its destination, drawing on its local heritage, landscape and culture to create a distinctive sense of place."
-    },
-    {
-      "title": "Govt gives SpiceJet time to revamp operations, Civil Aviation Ministry to set up special cell for passengers: Aviation minister",
-      "link": "https://hospitality.economictimes.indiatimes.com/news/travel/govt-gives-spicejet-time-to-revamp-operations-civil-aviation-ministry-to-set-up-special-cell-for-passengers-aviation-minister/136590690",
+      "title": "From Varanasi to wellness retreats, Ventive broadens its hospitality play",
+      "link": "https://hospitality.economictimes.indiatimes.com/news/hotels/from-varanasi-to-wellness-retreats-ventive-broadens-its-hospitality-play/136608064",
       "source": "ET HospitalityWorld",
       "region": "India",
-      "pubDate": "2026-12-09T15:30:00.000Z",
-      "snippet": "The Civil Aviation ministry has given SpiceJet until December 10 to reorganise operations amid mounting financial stress, with passenger protection prioritised. A special cell will address cancellations, refunds and capacity restoration. The airline reported an FY26 net loss of Rs 1,842.77 crore, while auditors flagged significant doubts over its ability to continue as a going concern."
-    },
-    {
-      "title": "Apeejay Surrendra Park Hotels to develop five-star hotel in Shillong, Meghalaya",
-      "link": "https://traveltradejournal.com/apeejay-surrendra-park-hotels-to-develop-five-star-hotel-in-shillong-meghalaya/",
-      "source": "Travel Trade Journal",
-      "region": "India",
-      "pubDate": "2026-12-08T21:10:05.000Z",
-      "snippet": "Apeejay Surrendra Park Hotels Limited (ASPHL) has received a Letter of Award (LoA) from the Directorate of Tourism, Government of Meghalaya, for the development of a five-star hotel at Umsawli in New Shillong Township. The project will be developed under a Design, Build, Finance, Operate and Transfer (DBFOT) model through a Public-Private Partnership (PPP) framework."
+      "pubDate": "2026-12-10T06:30:00.000Z",
+      "snippet": "Ventive's portfolio of operating hotels and pipeline projects rests on six pillars. The Ritz-Carlton Reserve retreats in the Sahyadri Hills and Pottuvil lead its wellness offering, and its resorts in the Maldives cover pure leisure. Ritz-Carlton-serviced villas in the Sahyadri Hills bring branded luxury residences into the portfolio."
     }
   ]
 }
