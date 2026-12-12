@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T09:25:48.729Z",
+  "generatedAt": "2026-12-12T09:54:48.760Z",
   "sources": [
     {
       "name": "Hotelier India",
@@ -101,14 +101,11 @@
     {
       "id": "travel-trade-journal",
       "name": "Travel Trade Journal",
-      "ok": true,
-      "fetched": 10,
-      "kept": 3,
-      "dropped": {
-        "staff appointment": 2,
-        "too old": 5
-      },
-      "error": null
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "dropped": {},
+      "error": "Status code 500"
     },
     {
       "id": "hospitality-on",
@@ -117,7 +114,7 @@
       "fetched": 100,
       "kept": 4,
       "dropped": {
-        "too old": 2
+        "too old": 3
       },
       "error": null
     },
@@ -127,7 +124,9 @@
       "ok": true,
       "fetched": 20,
       "kept": 4,
-      "dropped": {},
+      "dropped": {
+        "award announcement with no real content": 1
+      },
       "error": null
     },
     {
@@ -156,7 +155,7 @@
       "kept": 4,
       "dropped": {
         "non-English": 5,
-        "no usable body text": 1
+        "sponsored": 1
       },
       "error": null
     },
@@ -166,20 +165,32 @@
       "ok": true,
       "fetched": 10,
       "kept": 4,
-      "dropped": {},
+      "dropped": {
+        "roundup/digest (title)": 1
+      },
       "error": null
     }
   ],
   "droppedItems": [
     {
-      "source": "Travel Trade Journal",
-      "title": "Palazzo Versace Dubai appoints THRS as exclusive PR and Sales Representative in India",
-      "reason": "staff appointment"
+      "source": "Hospitality Net",
+      "title": "Nominations Open for the 2027 Rising Star Award CALA to be presented at ALIS CALA",
+      "reason": "award announcement with no real content"
     },
     {
-      "source": "Travel Trade Journal",
-      "title": "THRS appoints Ashstad Kollah as Associate Director – Global Sales",
-      "reason": "staff appointment"
+      "source": "Business Traveller",
+      "title": "Business Traveller Adventskalender, Tag 12: Gewinnen Sie zwei Nächte im Shanti-Som Algarve Hotel",
+      "reason": "non-English"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "O’Two Hotels: A New Perspective on Luxury in Cape Town",
+      "reason": "sponsored"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Vergessen Sie die Macht des Reisepasses: Welche Länder heißen Sie willkommen – und wo ist Papierkram gefragt?",
+      "reason": "non-English"
     },
     {
       "source": "Business Traveller",
@@ -197,61 +208,83 @@
       "reason": "non-English"
     },
     {
-      "source": "Business Traveller",
-      "title": "Hotel Review: The Cape — One of Cabo’s Most Striking Oceanfront Resorts",
-      "reason": "non-English"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Das sind die Messe-Highlights 2027 in Deutschland",
-      "reason": "non-English"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "The Best New Hotels Around the World – December 2026",
-      "reason": "no usable body text"
+      "source": "Hotel Dive",
+      "title": "Lodging Lowdown: Signia Hilton Indianapolis opens, Palladium Hotel Group brings Only YOU brand to US",
+      "reason": "roundup/digest (title)"
     }
   ],
   "items": [
     {
-      "title": "Fraport traffic figures: Frankfurt Airport passenger numbers fall 5.4% in November",
-      "link": "https://www.traveldailynews.com/aviation/fraport-traffic-figures-november-2026/",
-      "source": "Travel Daily News",
-      "region": "Global",
-      "pubDate": "2026-12-11T09:17:27.000Z",
-      "snippet": "Fraport traffic figures for November 2026 show a 5.4% decline in passenger numbers at Frankfurt Airport . Around 4.6 million passengers travelled through the German hub during the month. Reduced flight capacity on European routes contributed to the decline, particularly in German domestic traffic. Domestic passenger numbers fell by 15.2% year-on-year."
-    },
-    {
-      "title": "VeNavigate empowers businesses with AI-driven corporate travel solutions",
-      "link": "https://travelbizmonitor.com/top-stories/venavigate-empowers-businesses-with-ai-driven-corporate-travel-solutions/",
-      "source": "TravelBiz Monitor",
+      "title": "$6 Royal Stag whisky outsells every Scotch. It's now caught in India-UK tariff dispute",
+      "link": "https://hospitality.economictimes.indiatimes.com/news/operations/food-and-beverages/6-royal-stag-whisky-outsells-every-scotch-its-now-caught-in-india-uk-tariff-dispute/136672545",
+      "source": "ET HospitalityWorld",
       "region": "India",
-      "pubDate": "2026-12-11T09:00:05.000Z",
-      "snippet": "In today’s dynamic business environment, managing corporate travel and expenses requires more than a conventional booking tool. Organisations need intelligent automation, cost optimisation, policy compliance and complete visibility. VeNavigate, a Corporate Booking Tool (CBT) and Expense Management solution from Vernost Tech Ventures, brings these capabilities together on one intelligent, AI-powered platform."
+      "pubDate": "2026-12-12T09:30:00.000Z",
+      "snippet": "Royal Stag, Pernod Ricard's Indian whisky brand, sold 400 mn bottles in 2025, making it the world's best-selling whisky by volume. Priced at around Rs 570 for a 750 ml bottle, it is popular among middle-class consumers. However, the brand faces a supply challenge amid an India-UK trade dispute over tariffs on bulk Scotch concentrate, a key ingredient in Indian-made whiskies."
     },
     {
-      "title": "The Business Traveller Advent Calendar, Day 11: Win a Sojourner Travel Agency Digital Voucher",
-      "link": "https://www.businesstraveller.com/competitions/advent-calendar-2026-sojourner/",
+      "title": "The Business Traveller Advent Calendar, Day 12: Win a Stay at the Grosvenor House Hotel in London",
+      "link": "https://www.businesstraveller.com/competitions/win-a-stay-at-the-grosvenor-house-hotel-in-london/",
       "source": "Business Traveller",
       "region": "Global",
-      "pubDate": "2026-12-11T09:00:00.000Z",
-      "snippet": "Business Traveller has partnered with Sojourner, the luxury arm of EU Holidays, to offer one reader digital vouchers to put towards a bespoke trip."
+      "pubDate": "2026-12-12T09:00:00.000Z",
+      "snippet": "On Day 12 of the Business Traveller Advent Calendar, win a one-night stay for two in an Executive room, including breakfast, at Park Lane's first hotel."
     },
     {
-      "title": "The Rise of Experiential Campaigns: Why Hotels are Marketing Moments More Intentionally",
-      "link": "https://www.hospitalitynet.org/opinion/4135883/the-rise-of-experiential-campaigns-why-hotels-are-marketing-moments-more-intentionally",
+      "title": "'Tainted by mala fides': Gauri Khan eatery knocks on Bombay HC door over FDA move",
+      "link": "https://hospitality.economictimes.indiatimes.com/news/restaurants/tainted-by-mala-fides-gauri-khan-eatery-knocks-on-bombay-hc-door-over-fda-move/136672482",
+      "source": "ET HospitalityWorld",
+      "region": "India",
+      "pubDate": "2026-12-12T08:30:00.000Z",
+      "snippet": "Torii in Khar has approached the Bombay High Court, challenging Maharashtra FDA’s suspension of its licence. Its inspection score was 90 out of 108, and an officer recommended an improvement notice after finding no unsafe food. However, the licence was suspended the following day without that notice."
+    },
+    {
+      "title": "Tour Operators Scramble as International Groups Lose Break on $100 Park Fee",
+      "link": "https://skift.com/2026/12/11/tour-operators-react-national-park-fee-change-international-groups/",
+      "source": "Skift",
+      "region": "Global",
+      "pubDate": "2026-12-11T22:12:54.000Z",
+      "snippet": "Skift Take: The Department of the Interior says international visitors will pay the new park fees. Trade groups say tour contracts signed months in advance mean U.S. operators could absorb much of the cost in 2027. International business was unusually slow for Ruby’s Inn this summer."
+    },
+    {
+      "title": "JK Place Unifies Guest Payments Across Its Luxury Portfolio With Canary's Digital Authorizations",
+      "link": "https://www.hospitalitynet.org/casestudy/4135992/jk-place-unifies-guest-payments-across-its-luxury-portfolio-with-canarys-digital-authorizations",
       "source": "Hospitality Net",
       "region": "Global",
-      "pubDate": "2026-12-11T08:00:00.000Z",
-      "snippet": "Hotels are shifting marketing focus from rooms to experiences, using events, cultural partnerships, and creator-driven content to drive differentiation, emotional connection, and organic storytelling."
+      "pubDate": "2026-12-11T19:00:00.000Z",
+      "snippet": "JK Place's cluster reservations manager describes how Canary's Digital Authorizations replaced manual phone-based payment collection across properties in Capri, Rome and Paris with a PCI Level 1-compliant workflow."
     },
     {
-      "title": "Galle has the history and the beaches, good hotels & cricket: Indika Gamake of Jetwing Hotels",
-      "link": "https://travelbizmonitor.com/top-stories/galle-has-the-history-and-the-beaches-good-hotels-cricket-indika-gamake-of-jetwing-hotels/",
+      "title": "Malaysia Airlines deploys A330neo on Delhi-Kuala Lumpur route",
+      "link": "https://travelbizmonitor.com/top-stories/malaysia-airlines-deploys-a330neo-on-delhi-kuala-lumpur-route/",
       "source": "TravelBiz Monitor",
       "region": "India",
-      "pubDate": "2026-12-11T07:30:57.000Z",
-      "snippet": "With its colonial heritage, scenic coastline, premium hospitality offerings and cricketing legacy, Galle is drawing international visitors beyond Colombo, says Jetwing’s Indika Gamake."
+      "pubDate": "2026-12-11T14:45:28.000Z",
+      "snippet": "Malaysia Airlines will introduce its Airbus A330neo aircraft on selected Delhi–Kuala Lumpur services from January 15, 2027, as part of its efforts to strengthen its presence in India and enhance the passenger experience through fleet and network investments. The A330neo features contemporary cabin interiors, an upgraded in-flight entertainment system and Business Class suites equipped with privacy doors."
+    },
+    {
+      "title": "Air India Express activates winter fog preparedness plan",
+      "link": "https://travelbizmonitor.com/top-stories/air-india-express-activates-winter-fog-preparedness-plan/",
+      "source": "TravelBiz Monitor",
+      "region": "India",
+      "pubDate": "2026-12-11T14:30:52.000Z",
+      "snippet": "Air India Express has activated a comprehensive winter fog preparedness plan to minimise flight disruptions caused by low visibility and support passengers travelling during the season."
+    },
+    {
+      "title": "Rio de Janeiro lawmakers approve tourist fee",
+      "link": "https://www.traveldailynews.com/destinations/rio-tourist-fee/",
+      "source": "Travel Daily News",
+      "region": "Global",
+      "pubDate": "2026-12-11T13:19:23.000Z",
+      "snippet": "Visitors staying in Rio de Janeiro could face a new daily charge from 2027, following approval of a Rio tourist fee by the city council. The measure sets a levy of up to 20 Brazilian reais (approximately US$3.49) per person, per night. However, the proposal still requires approval from Mayor Eduardo Cavaliere before it becomes law."
+    },
+    {
+      "title": "Jaali River Sanctuary opens on the Talpona River in South Goa",
+      "link": "https://www.hotelierindia.com/operations/jaali-river-sanctuary-opens-on-the-talpona-river-in-south-goa",
+      "source": "Hotelier India",
+      "region": "India",
+      "pubDate": "2026-12-11T12:37:54.000Z",
+      "snippet": ""
     },
     {
       "title": "Spalba launches pay-per-enquiry platform for hotels, venues; onboards 300 subscribers",
@@ -260,38 +293,6 @@
       "region": "India",
       "pubDate": "2026-12-11T05:19:19.000Z",
       "snippet": "Spalba, an event sourcing marketplace, has launched Lead Khata, a pay-per-enquiry platform for hotels, banquet halls and independent event venues, as it seeks to improve the quality of event-related business leads. The platform has onboarded more than 300 paying subscribers during its pilot phase."
-    },
-    {
-      "title": "Restaurants must earn customer visits as dining habits shift: TNI report",
-      "link": "https://hospitalitybizindia.com/news-track/restaurants-must-earn-customer-visits-as-dining-habits-shift-tni-report/",
-      "source": "HospitalityBiz India",
-      "region": "India",
-      "pubDate": "2026-12-11T03:35:05.000Z",
-      "snippet": "The global restaurant industry is facing a shift in consumer behaviour, with diners becoming more selective about eating out and increasingly demanding value, distinctive experiences and personalised service, according to The Next Idea Group’s (TNI) 2027 Global Restaurant & Food Intelligence Report."
-    },
-    {
-      "title": "Southwest CEO Says First Class and Long-Haul Flights Are Years Away",
-      "link": "https://skift.com/2026/12/10/southwest-ceo-says-first-class-and-long-haul-flights-are-years-away/",
-      "source": "Skift",
-      "region": "Global",
-      "pubDate": "2026-12-10T22:13:20.000Z",
-      "snippet": "Skift Take: Despite speculation that first class seats and flights to Europe could be coming soon, Southwest CEO Bob Jordan says such changes would mostly likely be years away as the carrier focuses on improving its margins."
-    },
-    {
-      "title": "The Bansa brings an intimate, forest-led wildlife stay to Bandhavgarh",
-      "link": "https://www.hotelierindia.com/development/the-bansa-brings-an-intimate-forest-led-wildlife-stay-to-bandhavgarh",
-      "source": "Hotelier India",
-      "region": "India",
-      "pubDate": "2026-12-10T12:30:00.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "From Varanasi to wellness retreats, Ventive broadens its hospitality play",
-      "link": "https://hospitality.economictimes.indiatimes.com/news/hotels/from-varanasi-to-wellness-retreats-ventive-broadens-its-hospitality-play/136608064",
-      "source": "ET HospitalityWorld",
-      "region": "India",
-      "pubDate": "2026-12-10T06:30:00.000Z",
-      "snippet": "Ventive's portfolio of operating hotels and pipeline projects rests on six pillars. The Ritz-Carlton Reserve retreats in the Sahyadri Hills and Pottuvil lead its wellness offering, and its resorts in the Maldives cover pure leisure. Ritz-Carlton-serviced villas in the Sahyadri Hills bring branded luxury residences into the portfolio."
     }
   ]
 }
