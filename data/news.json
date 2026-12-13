@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T09:54:48.760Z",
+  "generatedAt": "2026-12-13T07:43:49.962Z",
   "sources": [
     {
       "name": "Hotelier India",
@@ -101,11 +101,14 @@
     {
       "id": "travel-trade-journal",
       "name": "Travel Trade Journal",
-      "ok": false,
-      "fetched": 0,
-      "kept": 0,
-      "dropped": {},
-      "error": "Status code 500"
+      "ok": true,
+      "fetched": 10,
+      "kept": 3,
+      "dropped": {
+        "staff appointment": 2,
+        "too old": 5
+      },
+      "error": null
     },
     {
       "id": "hospitality-on",
@@ -114,7 +117,7 @@
       "fetched": 100,
       "kept": 4,
       "dropped": {
-        "too old": 3
+        "too old": 2
       },
       "error": null
     },
@@ -154,7 +157,7 @@
       "fetched": 18,
       "kept": 4,
       "dropped": {
-        "non-English": 5,
+        "non-English": 6,
         "sponsored": 1
       },
       "error": null
@@ -173,9 +176,24 @@
   ],
   "droppedItems": [
     {
+      "source": "Travel Trade Journal",
+      "title": "Palazzo Versace Dubai appoints THRS as exclusive PR and Sales Representative in India",
+      "reason": "staff appointment"
+    },
+    {
+      "source": "Travel Trade Journal",
+      "title": "THRS appoints Ashstad Kollah as Associate Director – Global Sales",
+      "reason": "staff appointment"
+    },
+    {
       "source": "Hospitality Net",
       "title": "Nominations Open for the 2027 Rising Star Award CALA to be presented at ALIS CALA",
       "reason": "award announcement with no real content"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Business Traveller Adventskalender, Tag 13: Gewinnen Sie ein Paar der wetterfesten Sneaker Offlite Evo GTX aus der Palladium x Gore-Tex-Kollaboration.",
+      "reason": "non-English"
     },
     {
       "source": "Business Traveller",
@@ -215,12 +233,44 @@
   ],
   "items": [
     {
-      "title": "$6 Royal Stag whisky outsells every Scotch. It's now caught in India-UK tariff dispute",
-      "link": "https://hospitality.economictimes.indiatimes.com/news/operations/food-and-beverages/6-royal-stag-whisky-outsells-every-scotch-its-now-caught-in-india-uk-tariff-dispute/136672545",
+      "title": "Aspect Global Ventures and Hitesh Keswani announce strategic investment vision to build premier hospitality enterprise",
+      "link": "https://hospitality.economictimes.indiatimes.com/news/restaurants/aspect-global-ventures-and-hitesh-keswani-announce-strategic-investment-vision-to-build-premier-hospitality-enterprise/136694598",
       "source": "ET HospitalityWorld",
       "region": "India",
-      "pubDate": "2026-12-12T09:30:00.000Z",
-      "snippet": "Royal Stag, Pernod Ricard's Indian whisky brand, sold 400 mn bottles in 2025, making it the world's best-selling whisky by volume. Priced at around Rs 570 for a 750 ml bottle, it is popular among middle-class consumers. However, the brand faces a supply challenge amid an India-UK trade dispute over tariffs on bulk Scotch concentrate, a key ingredient in Indian-made whiskies."
+      "pubDate": "2026-12-13T06:30:00.000Z",
+      "snippet": "With fresh investment and a leadership partnership, Aspect Global Ventures is bringing its hospitality arm back to market as HK Hospitality. Hitesh Keswani will lead the venture as managing director and CEO, while Aspect remains a strategic investor."
+    },
+    {
+      "title": "Marriott invests in OYO parent PRISM’s IPO according to sources",
+      "link": "https://hospitality.economictimes.indiatimes.com/news/hotels/marriott-invests-in-oyo-parent-prisms-ipo-according-to-sources/136694557",
+      "source": "ET HospitalityWorld",
+      "region": "India",
+      "pubDate": "2026-12-13T05:19:58.000Z",
+      "snippet": "US hospitality major Marriott International has invested around Rs 50 crore in the IPO of PRISM, the parent of OYO, according to people familiar with the deal. Sources say Marriott was drawn by PRISM's India-built hospitality technology platform, its mature international operations, and its push into midscale and upscale hotels through the Sunday brand in Europe and North America."
+    },
+    {
+      "title": "Crestmont Hotels and Resorts signs Crestmont Tiger Claw, its second property in Jim Corbett",
+      "link": "https://traveltradejournal.com/crestmont-hotels-and-resorts-signs-crestmont-tiger-claw-its-second-property-in-jim-corbett/",
+      "source": "Travel Trade Journal",
+      "region": "India",
+      "pubDate": "2026-12-12T18:53:22.000Z",
+      "snippet": "The signing of its second property in Jim Corbett, under a management contract, marks another step in Crestmont’s growing presence in Uttarakhand. Crestmont Hotels and Resorts has signed Crestmont Tiger Claw, located in Dhela, Jim Corbett, marking its second property in the popular wildlife and leisure destination."
+    },
+    {
+      "title": "2026: Changing Landscape",
+      "link": "https://hospitalitybizindia.com/exclusive-news/2026-changing-landscape/",
+      "source": "HospitalityBiz India",
+      "region": "India",
+      "pubDate": "2026-12-12T13:36:52.000Z",
+      "snippet": "Indian hospitality companies are deploying fresh capital, accelerating inventory expansion and overhauling product offerings to capture sustained demand across leisure, corporate travel, MICE and destination weddings in 2027."
+    },
+    {
+      "title": "Dholavira earns global recognition for sustainable tourism",
+      "link": "https://travelbizmonitor.com/top-stories/dholavira-earns-global-recognition-for-sustainable-tourism/",
+      "source": "TravelBiz Monitor",
+      "region": "India",
+      "pubDate": "2026-12-12T13:26:42.000Z",
+      "snippet": "Dholavira in Gujarat has been recognised among 49 destinations selected by UN Tourism under its Best Tourism Villages initiative. The announcement was made at the sixth edition of the programme in Buenos Aires, Argentina, acknowledging destinations for their cultural and natural assets, community-based values and commitment to sustainable tourism development."
     },
     {
       "title": "The Business Traveller Advent Calendar, Day 12: Win a Stay at the Grosvenor House Hotel in London",
@@ -229,14 +279,6 @@
       "region": "Global",
       "pubDate": "2026-12-12T09:00:00.000Z",
       "snippet": "On Day 12 of the Business Traveller Advent Calendar, win a one-night stay for two in an Executive room, including breakfast, at Park Lane's first hotel."
-    },
-    {
-      "title": "'Tainted by mala fides': Gauri Khan eatery knocks on Bombay HC door over FDA move",
-      "link": "https://hospitality.economictimes.indiatimes.com/news/restaurants/tainted-by-mala-fides-gauri-khan-eatery-knocks-on-bombay-hc-door-over-fda-move/136672482",
-      "source": "ET HospitalityWorld",
-      "region": "India",
-      "pubDate": "2026-12-12T08:30:00.000Z",
-      "snippet": "Torii in Khar has approached the Bombay High Court, challenging Maharashtra FDA’s suspension of its licence. Its inspection score was 90 out of 108, and an officer recommended an improvement notice after finding no unsafe food. However, the licence was suspended the following day without that notice."
     },
     {
       "title": "Tour Operators Scramble as International Groups Lose Break on $100 Park Fee",
@@ -255,22 +297,6 @@
       "snippet": "JK Place's cluster reservations manager describes how Canary's Digital Authorizations replaced manual phone-based payment collection across properties in Capri, Rome and Paris with a PCI Level 1-compliant workflow."
     },
     {
-      "title": "Malaysia Airlines deploys A330neo on Delhi-Kuala Lumpur route",
-      "link": "https://travelbizmonitor.com/top-stories/malaysia-airlines-deploys-a330neo-on-delhi-kuala-lumpur-route/",
-      "source": "TravelBiz Monitor",
-      "region": "India",
-      "pubDate": "2026-12-11T14:45:28.000Z",
-      "snippet": "Malaysia Airlines will introduce its Airbus A330neo aircraft on selected Delhi–Kuala Lumpur services from January 15, 2027, as part of its efforts to strengthen its presence in India and enhance the passenger experience through fleet and network investments. The A330neo features contemporary cabin interiors, an upgraded in-flight entertainment system and Business Class suites equipped with privacy doors."
-    },
-    {
-      "title": "Air India Express activates winter fog preparedness plan",
-      "link": "https://travelbizmonitor.com/top-stories/air-india-express-activates-winter-fog-preparedness-plan/",
-      "source": "TravelBiz Monitor",
-      "region": "India",
-      "pubDate": "2026-12-11T14:30:52.000Z",
-      "snippet": "Air India Express has activated a comprehensive winter fog preparedness plan to minimise flight disruptions caused by low visibility and support passengers travelling during the season."
-    },
-    {
       "title": "Rio de Janeiro lawmakers approve tourist fee",
       "link": "https://www.traveldailynews.com/destinations/rio-tourist-fee/",
       "source": "Travel Daily News",
@@ -285,14 +311,6 @@
       "region": "India",
       "pubDate": "2026-12-11T12:37:54.000Z",
       "snippet": ""
-    },
-    {
-      "title": "Spalba launches pay-per-enquiry platform for hotels, venues; onboards 300 subscribers",
-      "link": "https://hospitalitybizindia.com/news-track/spalba-launches-pay-per-enquiry-platform-for-hotels-venues-onboards-300-subscribers/",
-      "source": "HospitalityBiz India",
-      "region": "India",
-      "pubDate": "2026-12-11T05:19:19.000Z",
-      "snippet": "Spalba, an event sourcing marketplace, has launched Lead Khata, a pay-per-enquiry platform for hotels, banquet halls and independent event venues, as it seeks to improve the quality of event-related business leads. The platform has onboarded more than 300 paying subscribers during its pilot phase."
     }
   ]
 }
