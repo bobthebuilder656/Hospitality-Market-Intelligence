@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T07:43:49.962Z",
+  "generatedAt": "2026-12-14T08:16:13.135Z",
   "sources": [
     {
       "name": "Hotelier India",
@@ -192,6 +192,16 @@
     },
     {
       "source": "Business Traveller",
+      "title": "Business Traveller Adventskalender, Tag 14: Gewinnen Sie einen SIXT Mietgutschein im Wert von 300 Euro für eine Anmietung in Deutschland",
+      "reason": "non-English"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Lufthansa führt KI-gestützte Flugsuche ein – mit einem kleinen Manko",
+      "reason": "non-English"
+    },
+    {
+      "source": "Business Traveller",
       "title": "Business Traveller Adventskalender, Tag 13: Gewinnen Sie ein Paar der wetterfesten Sneaker Offlite Evo GTX aus der Palladium x Gore-Tex-Kollaboration.",
       "reason": "non-English"
     },
@@ -216,16 +226,6 @@
       "reason": "non-English"
     },
     {
-      "source": "Business Traveller",
-      "title": "Business Traveller Adventskalender, Tag 11: Gewinnen Sie ein professionelles Darts-Set von Winmau und Red Dragon!",
-      "reason": "non-English"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Serviced Apartments: Kürzer wohnen, mehr zahlen – fast wie im Hotel",
-      "reason": "non-English"
-    },
-    {
       "source": "Hotel Dive",
       "title": "Lodging Lowdown: Signia Hilton Indianapolis opens, Palladium Hotel Group brings Only YOU brand to US",
       "reason": "roundup/digest (title)"
@@ -233,20 +233,76 @@
   ],
   "items": [
     {
-      "title": "Aspect Global Ventures and Hitesh Keswani announce strategic investment vision to build premier hospitality enterprise",
-      "link": "https://hospitality.economictimes.indiatimes.com/news/restaurants/aspect-global-ventures-and-hitesh-keswani-announce-strategic-investment-vision-to-build-premier-hospitality-enterprise/136694598",
-      "source": "ET HospitalityWorld",
+      "title": "India Sweet House opens its 60th store in Hyderabad, marking expansion beyond Karnataka",
+      "link": "https://www.hotelierindia.com/operations/india-sweet-house-opens-its-60th-store-in-hyderabad-marking-expansion-beyond-karnataka",
+      "source": "Hotelier India",
       "region": "India",
-      "pubDate": "2026-12-13T06:30:00.000Z",
-      "snippet": "With fresh investment and a leadership partnership, Aspect Global Ventures is bringing its hospitality arm back to market as HK Hospitality. Hitesh Keswani will lead the venture as managing director and CEO, while Aspect remains a strategic investor."
+      "pubDate": "2026-12-14T08:05:03.000Z",
+      "snippet": ""
     },
     {
-      "title": "Marriott invests in OYO parent PRISM’s IPO according to sources",
-      "link": "https://hospitality.economictimes.indiatimes.com/news/hotels/marriott-invests-in-oyo-parent-prisms-ipo-according-to-sources/136694557",
+      "title": "Akasa Air and IndianOil sign MoU to advance sustainable aviation fuel adoption in India",
+      "link": "https://www.hotelierindia.com/operations/akasa-air-and-indianoil-sign-mou-to-advance-sustainable-aviation-fuel-adoption-in-india",
+      "source": "Hotelier India",
+      "region": "India",
+      "pubDate": "2026-12-14T08:04:23.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Connecting the Dots Across All Departments with Bridgeton’s Center of Excellence",
+      "link": "https://www.hospitalitynet.org/opinion/4135417/connecting-the-dots-across-all-departments-with-bridgetons-center-of-excellence",
+      "source": "Hospitality Net",
+      "region": "Global",
+      "pubDate": "2026-12-14T08:00:00.000Z",
+      "snippet": "Bridgeton's Center of Excellence integrates branding, design, operations, and guest programming across its 60+ property portfolio to create scalable, cross-functional alignment while preserving each hotel's local identity."
+    },
+    {
+      "title": "TravelCoop and Blue Bay Travel extend partnership with new five-year agreement",
+      "link": "https://www.traveldailynews.com/tour-operators/travelcoop-blue-bay-partnership/",
+      "source": "Travel Daily News",
+      "region": "Global",
+      "pubDate": "2026-12-14T07:46:27.000Z",
+      "snippet": "A new five-year agreement between TravelCoop and Blue Bay Travel will support the long-haul specialist’s expansion across the UK travel trade. The agreement extends a commercial relationship dating back to 2012. It also introduces Blue Bay’s exclusive holiday packages to the wider travel trade for the first time."
+    },
+    {
+      "title": "MBD Group-Radisson partnership to gain ground across India over next two years: Sonica Malhotra Kandhari",
+      "link": "https://hospitalitybizindia.com/news-track/mbd-group-radisson-partnership-to-gain-ground-across-india-over-next-two-years-sonica-malhotra-kandhari/",
+      "source": "HospitalityBiz India",
+      "region": "India",
+      "pubDate": "2026-12-14T06:49:16.000Z",
+      "snippet": "With three greenfield Radisson RED MBD hotels already signed and more agreements in the pipeline, MBD Group expects the impact of its master franchise agreement with Radisson Hotel Group to become increasingly visible across the country in the coming two years."
+    },
+    {
+      "title": "‘Patients make up 5.5% of all foreign tourist arrivals to India’",
+      "link": "https://travelbizmonitor.com/top-stories/patients-make-up-5-5-of-all-foreign-tourist-arrivals-to-india/",
+      "source": "TravelBiz Monitor",
+      "region": "India",
+      "pubDate": "2026-12-14T06:30:31.000Z",
+      "snippet": "With India having created its place in the medical tourism space, Vaidam Health is looking to bridge the demand supply gap to make medical facilities seamless. Pankaj Chandna , Co-Founder, Vaidam Health spoke to Disha Shah Ghosh, about the sector, its growth prospects and the role played by Vaidam Health in the sector. 1."
+    },
+    {
+      "title": "Carlsberg India sets IPO price band, seeks valuation of up to $2.65 billion",
+      "link": "https://hospitality.economictimes.indiatimes.com/news/operations/food-and-beverages/carlsberg-india-sets-ipo-price-band-seeks-valuation-of-up-to-2-65-billion/136715290",
       "source": "ET HospitalityWorld",
       "region": "India",
-      "pubDate": "2026-12-13T05:19:58.000Z",
-      "snippet": "US hospitality major Marriott International has invested around Rs 50 crore in the IPO of PRISM, the parent of OYO, according to people familiar with the deal. Sources say Marriott was drawn by PRISM's India-built hospitality technology platform, its mature international operations, and its push into midscale and upscale hotels through the Sunday brand in Europe and North America."
+      "pubDate": "2026-12-14T05:30:00.000Z",
+      "snippet": "The owner of Tuborg and Carlsberg beer brands set a price band of Rs 404-425 per share, a filing showed on Monday. The three-day share sale opens on December 17, while anchor investors can place bids on December 16. The IPO will raise up to Rs 3,673 crore at the top of the price range for Danish parent Carlsberg Group, which is offloading a 15 percent stake."
+    },
+    {
+      "title": "Why Indonesians Are Searching for Thailand but Not Booking",
+      "link": "https://skift.com/2026/12/13/why-indonesians-are-searching-for-thailand-but-not-booking/",
+      "source": "Skift",
+      "region": "Global",
+      "pubDate": "2026-12-14T01:15:00.000Z",
+      "snippet": "Skift Take: More Indonesians than ever are searching for Thailand, but a weaker rupiah and patchy halal options are keeping them from booking. Thailand has made Indonesia a priority market. To win it, it needs to match the Muslim-friendly basics that Malaysia already offers."
+    },
+    {
+      "title": "The Business Traveller Advent Calendar, Day 13: Win a Stay at The Terrace Rooms & Wine on the Isle of Wight",
+      "link": "https://www.businesstraveller.com/competitions/win-a-stay-at-the-terrace-rooms-wine-on-the-isle-of-wight/",
+      "source": "Business Traveller",
+      "region": "Global",
+      "pubDate": "2026-12-13T09:00:00.000Z",
+      "snippet": "Win a two-night stay at a boutique wine hotel for day 13 of the Business Traveller Advent Calendar."
     },
     {
       "title": "Crestmont Hotels and Resorts signs Crestmont Tiger Claw, its second property in Jim Corbett",
@@ -254,63 +310,7 @@
       "source": "Travel Trade Journal",
       "region": "India",
       "pubDate": "2026-12-12T18:53:22.000Z",
-      "snippet": "The signing of its second property in Jim Corbett, under a management contract, marks another step in Crestmont’s growing presence in Uttarakhand. Crestmont Hotels and Resorts has signed Crestmont Tiger Claw, located in Dhela, Jim Corbett, marking its second property in the popular wildlife and leisure destination."
-    },
-    {
-      "title": "2026: Changing Landscape",
-      "link": "https://hospitalitybizindia.com/exclusive-news/2026-changing-landscape/",
-      "source": "HospitalityBiz India",
-      "region": "India",
-      "pubDate": "2026-12-12T13:36:52.000Z",
-      "snippet": "Indian hospitality companies are deploying fresh capital, accelerating inventory expansion and overhauling product offerings to capture sustained demand across leisure, corporate travel, MICE and destination weddings in 2027."
-    },
-    {
-      "title": "Dholavira earns global recognition for sustainable tourism",
-      "link": "https://travelbizmonitor.com/top-stories/dholavira-earns-global-recognition-for-sustainable-tourism/",
-      "source": "TravelBiz Monitor",
-      "region": "India",
-      "pubDate": "2026-12-12T13:26:42.000Z",
-      "snippet": "Dholavira in Gujarat has been recognised among 49 destinations selected by UN Tourism under its Best Tourism Villages initiative. The announcement was made at the sixth edition of the programme in Buenos Aires, Argentina, acknowledging destinations for their cultural and natural assets, community-based values and commitment to sustainable tourism development."
-    },
-    {
-      "title": "The Business Traveller Advent Calendar, Day 12: Win a Stay at the Grosvenor House Hotel in London",
-      "link": "https://www.businesstraveller.com/competitions/win-a-stay-at-the-grosvenor-house-hotel-in-london/",
-      "source": "Business Traveller",
-      "region": "Global",
-      "pubDate": "2026-12-12T09:00:00.000Z",
-      "snippet": "On Day 12 of the Business Traveller Advent Calendar, win a one-night stay for two in an Executive room, including breakfast, at Park Lane's first hotel."
-    },
-    {
-      "title": "Tour Operators Scramble as International Groups Lose Break on $100 Park Fee",
-      "link": "https://skift.com/2026/12/11/tour-operators-react-national-park-fee-change-international-groups/",
-      "source": "Skift",
-      "region": "Global",
-      "pubDate": "2026-12-11T22:12:54.000Z",
-      "snippet": "Skift Take: The Department of the Interior says international visitors will pay the new park fees. Trade groups say tour contracts signed months in advance mean U.S. operators could absorb much of the cost in 2027. International business was unusually slow for Ruby’s Inn this summer."
-    },
-    {
-      "title": "JK Place Unifies Guest Payments Across Its Luxury Portfolio With Canary's Digital Authorizations",
-      "link": "https://www.hospitalitynet.org/casestudy/4135992/jk-place-unifies-guest-payments-across-its-luxury-portfolio-with-canarys-digital-authorizations",
-      "source": "Hospitality Net",
-      "region": "Global",
-      "pubDate": "2026-12-11T19:00:00.000Z",
-      "snippet": "JK Place's cluster reservations manager describes how Canary's Digital Authorizations replaced manual phone-based payment collection across properties in Capri, Rome and Paris with a PCI Level 1-compliant workflow."
-    },
-    {
-      "title": "Rio de Janeiro lawmakers approve tourist fee",
-      "link": "https://www.traveldailynews.com/destinations/rio-tourist-fee/",
-      "source": "Travel Daily News",
-      "region": "Global",
-      "pubDate": "2026-12-11T13:19:23.000Z",
-      "snippet": "Visitors staying in Rio de Janeiro could face a new daily charge from 2027, following approval of a Rio tourist fee by the city council. The measure sets a levy of up to 20 Brazilian reais (approximately US$3.49) per person, per night. However, the proposal still requires approval from Mayor Eduardo Cavaliere before it becomes law."
-    },
-    {
-      "title": "Jaali River Sanctuary opens on the Talpona River in South Goa",
-      "link": "https://www.hotelierindia.com/operations/jaali-river-sanctuary-opens-on-the-talpona-river-in-south-goa",
-      "source": "Hotelier India",
-      "region": "India",
-      "pubDate": "2026-12-11T12:37:54.000Z",
-      "snippet": ""
+      "snippet": "Crestmont Hotels and Resorts has signed Crestmont Tiger Claw, located in Dhela, Jim Corbett, marking its second property in the popular wildlife and leisure destination. The property has been signed under a management contract, further strengthening Crestmont’s management-led expansion strategy and reinforcing its commitment to building a growing portfolio across key leisure destinations."
     }
   ]
 }
