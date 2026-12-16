@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T08:16:13.135Z",
+  "generatedAt": "2026-12-16T08:48:58.742Z",
   "sources": [
     {
       "name": "Hotelier India",
@@ -57,7 +57,9 @@
       "ok": true,
       "fetched": 60,
       "kept": 4,
-      "dropped": {},
+      "dropped": {
+        "award announcement with no real content": 1
+      },
       "error": null
     },
     {
@@ -103,10 +105,10 @@
       "name": "Travel Trade Journal",
       "ok": true,
       "fetched": 10,
-      "kept": 3,
+      "kept": 4,
       "dropped": {
-        "staff appointment": 2,
-        "too old": 5
+        "staff appointment": 3,
+        "too old": 2
       },
       "error": null
     },
@@ -116,9 +118,7 @@
       "ok": true,
       "fetched": 100,
       "kept": 4,
-      "dropped": {
-        "too old": 2
-      },
+      "dropped": {},
       "error": null
     },
     {
@@ -127,9 +127,7 @@
       "ok": true,
       "fetched": 20,
       "kept": 4,
-      "dropped": {
-        "award announcement with no real content": 1
-      },
+      "dropped": {},
       "error": null
     },
     {
@@ -138,7 +136,9 @@
       "ok": true,
       "fetched": 10,
       "kept": 4,
-      "dropped": {},
+      "dropped": {
+        "no usable body text": 1
+      },
       "error": null
     },
     {
@@ -157,8 +157,8 @@
       "fetched": 18,
       "kept": 4,
       "dropped": {
-        "non-English": 6,
-        "sponsored": 1
+        "sponsored": 2,
+        "non-English": 5
       },
       "error": null
     },
@@ -176,6 +176,16 @@
   ],
   "droppedItems": [
     {
+      "source": "Hotelier India",
+      "title": "The Postcard Hotel wins three titles at World Travel Awards 2026 Grand Final",
+      "reason": "award announcement with no real content"
+    },
+    {
+      "source": "Travel Trade Journal",
+      "title": "Grand Resort Lagonissi appoints AVIAREPS India as Trade and PR representative",
+      "reason": "staff appointment"
+    },
+    {
       "source": "Travel Trade Journal",
       "title": "Palazzo Versace Dubai appoints THRS as exclusive PR and Sales Representative in India",
       "reason": "staff appointment"
@@ -186,43 +196,43 @@
       "reason": "staff appointment"
     },
     {
-      "source": "Hospitality Net",
-      "title": "Nominations Open for the 2027 Rising Star Award CALA to be presented at ALIS CALA",
-      "reason": "award announcement with no real content"
+      "source": "Skift",
+      "title": "Prism’s IPO Draws a Bid Tied to Motel 6’s Biggest Franchisee",
+      "reason": "no usable body text"
     },
     {
       "source": "Business Traveller",
-      "title": "Business Traveller Adventskalender, Tag 14: Gewinnen Sie einen SIXT Mietgutschein im Wert von 300 Euro für eine Anmietung in Deutschland",
-      "reason": "non-English"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Lufthansa führt KI-gestützte Flugsuche ein – mit einem kleinen Manko",
-      "reason": "non-English"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Business Traveller Adventskalender, Tag 13: Gewinnen Sie ein Paar der wetterfesten Sneaker Offlite Evo GTX aus der Palladium x Gore-Tex-Kollaboration.",
-      "reason": "non-English"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Business Traveller Adventskalender, Tag 12: Gewinnen Sie zwei Nächte im Shanti-Som Algarve Hotel",
-      "reason": "non-English"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "O’Two Hotels: A New Perspective on Luxury in Cape Town",
+      "title": "Ras Al Khaimah’s Hospitality Ambitions Take Shape as Rixos Al Mairid Ras Al Khaimah Enters a New Chapter",
       "reason": "sponsored"
     },
     {
       "source": "Business Traveller",
-      "title": "Vergessen Sie die Macht des Reisepasses: Welche Länder heißen Sie willkommen – und wo ist Papierkram gefragt?",
+      "title": "Geschäftsreisende bleiben auch 2027 optimistisch",
       "reason": "non-English"
     },
     {
       "source": "Business Traveller",
-      "title": "Streiks: Wir navigieren Sie durch die geplanten Ausstände",
+      "title": "„Detty Destinations“: Afrikas Festivalsaison",
+      "reason": "non-English"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "The African Luxury Jewellery Brand that Belongs on your Wish List this Festive Season",
+      "reason": "sponsored"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Die besten neuen Hotels weltweit – Dezember 2026",
+      "reason": "non-English"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Bettensteuer: Keine Ausnahmen mehr für Geschäftsreisen",
+      "reason": "non-English"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Business Traveller Adventskalender, Tag 15: Gewinnen Sie ein gemütliches Winterschuh-Set von Palladium für die kalte Jahreszeit im Wert von 170 Euro.",
       "reason": "non-English"
     },
     {
@@ -233,84 +243,84 @@
   ],
   "items": [
     {
-      "title": "India Sweet House opens its 60th store in Hyderabad, marking expansion beyond Karnataka",
-      "link": "https://www.hotelierindia.com/operations/india-sweet-house-opens-its-60th-store-in-hyderabad-marking-expansion-beyond-karnataka",
-      "source": "Hotelier India",
-      "region": "India",
-      "pubDate": "2026-12-14T08:05:03.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "Akasa Air and IndianOil sign MoU to advance sustainable aviation fuel adoption in India",
-      "link": "https://www.hotelierindia.com/operations/akasa-air-and-indianoil-sign-mou-to-advance-sustainable-aviation-fuel-adoption-in-india",
-      "source": "Hotelier India",
-      "region": "India",
-      "pubDate": "2026-12-14T08:04:23.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "Connecting the Dots Across All Departments with Bridgeton’s Center of Excellence",
-      "link": "https://www.hospitalitynet.org/opinion/4135417/connecting-the-dots-across-all-departments-with-bridgetons-center-of-excellence",
-      "source": "Hospitality Net",
-      "region": "Global",
-      "pubDate": "2026-12-14T08:00:00.000Z",
-      "snippet": "Bridgeton's Center of Excellence integrates branding, design, operations, and guest programming across its 60+ property portfolio to create scalable, cross-functional alignment while preserving each hotel's local identity."
-    },
-    {
-      "title": "TravelCoop and Blue Bay Travel extend partnership with new five-year agreement",
-      "link": "https://www.traveldailynews.com/tour-operators/travelcoop-blue-bay-partnership/",
+      "title": "Adventure travel demand fuels opportunities for multi-day tour operators",
+      "link": "https://www.traveldailynews.com/special-interest-travel/adventure-travel-demand-multi-day-tour-operators/",
       "source": "Travel Daily News",
       "region": "Global",
-      "pubDate": "2026-12-14T07:46:27.000Z",
-      "snippet": "A new five-year agreement between TravelCoop and Blue Bay Travel will support the long-haul specialist’s expansion across the UK travel trade. The agreement extends a commercial relationship dating back to 2012. It also introduces Blue Bay’s exclusive holiday packages to the wider travel trade for the first time."
+      "pubDate": "2026-12-16T08:47:50.000Z",
+      "snippet": "Growing interest in adventure travel creates new opportunities for multi-day tour operators. However, businesses need efficient technology to manage products and reach more customers. According to Adalte , digital infrastructure will play an increasingly important role in this expanding market. Recent industry research highlights a significant gap between traveller interest and actual participation."
     },
     {
-      "title": "MBD Group-Radisson partnership to gain ground across India over next two years: Sonica Malhotra Kandhari",
-      "link": "https://hospitalitybizindia.com/news-track/mbd-group-radisson-partnership-to-gain-ground-across-india-over-next-two-years-sonica-malhotra-kandhari/",
-      "source": "HospitalityBiz India",
-      "region": "India",
-      "pubDate": "2026-12-14T06:49:16.000Z",
-      "snippet": "With three greenfield Radisson RED MBD hotels already signed and more agreements in the pipeline, MBD Group expects the impact of its master franchise agreement with Radisson Hotel Group to become increasingly visible across the country in the coming two years."
-    },
-    {
-      "title": "‘Patients make up 5.5% of all foreign tourist arrivals to India’",
-      "link": "https://travelbizmonitor.com/top-stories/patients-make-up-5-5-of-all-foreign-tourist-arrivals-to-india/",
+      "title": "Philippines Airlines returns to India with non-stop flights from Delhi & Mumbai",
+      "link": "https://travelbizmonitor.com/top-stories/philippines-airlines-returns-to-india-with-non-stop-flights-from-delhi-mumbai/",
       "source": "TravelBiz Monitor",
       "region": "India",
-      "pubDate": "2026-12-14T06:30:31.000Z",
-      "snippet": "With India having created its place in the medical tourism space, Vaidam Health is looking to bridge the demand supply gap to make medical facilities seamless. Pankaj Chandna , Co-Founder, Vaidam Health spoke to Disha Shah Ghosh, about the sector, its growth prospects and the role played by Vaidam Health in the sector. 1."
+      "pubDate": "2026-12-16T08:12:42.000Z",
+      "snippet": "Philippine Airlines (PAL), the flag carrier of the Philippines, marked its return to India with the arrival of its inaugural flight from Manila in Delhi on December 15, 2026, followed by the inauguration of its first-ever nonstop service to Mumbai on December 16, 2026."
     },
     {
-      "title": "Carlsberg India sets IPO price band, seeks valuation of up to $2.65 billion",
-      "link": "https://hospitality.economictimes.indiatimes.com/news/operations/food-and-beverages/carlsberg-india-sets-ipo-price-band-seeks-valuation-of-up-to-2-65-billion/136715290",
-      "source": "ET HospitalityWorld",
-      "region": "India",
-      "pubDate": "2026-12-14T05:30:00.000Z",
-      "snippet": "The owner of Tuborg and Carlsberg beer brands set a price band of Rs 404-425 per share, a filing showed on Monday. The three-day share sale opens on December 17, while anchor investors can place bids on December 16. The IPO will raise up to Rs 3,673 crore at the top of the price range for Danish parent Carlsberg Group, which is offloading a 15 percent stake."
-    },
-    {
-      "title": "Why Indonesians Are Searching for Thailand but Not Booking",
-      "link": "https://skift.com/2026/12/13/why-indonesians-are-searching-for-thailand-but-not-booking/",
-      "source": "Skift",
-      "region": "Global",
-      "pubDate": "2026-12-14T01:15:00.000Z",
-      "snippet": "Skift Take: More Indonesians than ever are searching for Thailand, but a weaker rupiah and patchy halal options are keeping them from booking. Thailand has made Indonesia a priority market. To win it, it needs to match the Muslim-friendly basics that Malaysia already offers."
-    },
-    {
-      "title": "The Business Traveller Advent Calendar, Day 13: Win a Stay at The Terrace Rooms & Wine on the Isle of Wight",
-      "link": "https://www.businesstraveller.com/competitions/win-a-stay-at-the-terrace-rooms-wine-on-the-isle-of-wight/",
-      "source": "Business Traveller",
-      "region": "Global",
-      "pubDate": "2026-12-13T09:00:00.000Z",
-      "snippet": "Win a two-night stay at a boutique wine hotel for day 13 of the Business Traveller Advent Calendar."
-    },
-    {
-      "title": "Crestmont Hotels and Resorts signs Crestmont Tiger Claw, its second property in Jim Corbett",
-      "link": "https://traveltradejournal.com/crestmont-hotels-and-resorts-signs-crestmont-tiger-claw-its-second-property-in-jim-corbett/",
+      "title": "Hyatt strengthens leadership team in India and Southwest Asia with two senior appointments",
+      "link": "https://traveltradejournal.com/hyatt-announces-two-senior-leadership-appointments-for-india-and-southwest-asia/",
       "source": "Travel Trade Journal",
       "region": "India",
-      "pubDate": "2026-12-12T18:53:22.000Z",
-      "snippet": "Crestmont Hotels and Resorts has signed Crestmont Tiger Claw, located in Dhela, Jim Corbett, marking its second property in the popular wildlife and leisure destination. The property has been signed under a management contract, further strengthening Crestmont’s management-led expansion strategy and reinforcing its commitment to building a growing portfolio across key leisure destinations."
+      "pubDate": "2026-12-16T08:01:58.000Z",
+      "snippet": "Hyatt Hotels Corporation has announced two senior leadership appointments in India and Southwest Asia as the hospitality group continues to expand its presence across the region."
+    },
+    {
+      "title": "One Rep Global expands partnership with COMO Hotels and Resorts, adds COMO Uma Ubud to India portfolio",
+      "link": "https://traveltradejournal.com/one-rep-global-expands-partnership-with-como-hotels-and-resorts-adds-como-uma-ubud-to-india-portfolio/",
+      "source": "Travel Trade Journal",
+      "region": "India",
+      "pubDate": "2026-12-16T07:50:05.000Z",
+      "snippet": "One Rep Global has expanded its partnership with COMO Hotels and Resorts with the addition of COMO Uma Ubud in Bali to its India representation portfolio. The development follows the company’s appointment in May 2026 as the India Sales & Marketing Representative for COMO Uma Paro and COMO Uma Punakha in Bhutan."
+    },
+    {
+      "title": "Seychelles Wants to Diversify Beyond Gulf Hubs, but Airlines Hold the Key",
+      "link": "https://skift.com/2026/12/16/seychelles-wants-to-diversify-beyond-gulf-hubs-but-airlines-hold-the-key/",
+      "source": "Skift",
+      "region": "Global",
+      "pubDate": "2026-12-16T07:39:03.000Z",
+      "snippet": "Skift Take: The war showed Seychelles how much it depends on Gulf airlines to bring visitors in. India is the obvious alternative, visa-free and five hours away, but the island nation can only pitch for flights. IndiGo will decide whether the route pays."
+    },
+    {
+      "title": "IndiGo, Air India and Akasa get additional SpiceJet slots on Dubai route",
+      "link": "https://hospitality.economictimes.indiatimes.com/news/travel/indigo-air-india-and-akasa-get-additional-spicejet-slots-on-dubai-route/136777848",
+      "source": "ET HospitalityWorld",
+      "region": "India",
+      "pubDate": "2026-12-16T06:30:00.000Z",
+      "snippet": "India reassigned SpiceJet’s unused Dubai flight rights to IndiGo, Air India and Akasa, expanding capacity. IndiGo received 6,500 seats weekly, the Air India group more than 2,000, and Akasa 5,500."
+    },
+    {
+      "title": "Oyo parent PRISM’s USD363 million IPO fully subscribed on final day",
+      "link": "https://hospitalitybizindia.com/news-track/oyo-parent-prisms-usd363-million-ipo-fully-subscribed-on-final-day/",
+      "source": "HospitalityBiz India",
+      "region": "India",
+      "pubDate": "2026-12-16T05:03:21.000Z",
+      "snippet": "PRISM, the parent company of hospitality platform Oyo, closed its INR 3,350-crore (approximately USD 363 million) initial public offering (IPO) with full subscription on December 15, after receiving bids for 1.57 billion shares against 1.54 billion shares on offer."
+    },
+    {
+      "title": "GCSTIMES Announces Verification of Carbon Footprint for Three Hotel Key Card Collections",
+      "link": "https://www.hospitalitynet.org/news/4136100/gcstimes-announces-verification-of-carbon-footprint-for-three-hotel-key-card-collections",
+      "source": "Hospitality Net",
+      "region": "Global",
+      "pubDate": "2026-12-16T01:49:00.000Z",
+      "snippet": "GCSTIMES has had carbon footprints of its Wooden, PLA, and Plant-Based Leather key cards independently verified by SGS under ISO 14067:2018, with results of 97.5, 107, and 99.7 g CO₂e per card."
+    },
+    {
+      "title": "Business Traveller Adventskalender, Tag 16: Gewinnen Sie einen TITAN ETERNITY S23 Aluminium-Koffer im Wert von 600 Euro!",
+      "link": "https://www.businesstraveller.com/competitions/business-traveller-adventskalender-tag-16-gewinnen-sie-einen-titan-eternity-s23-aluminium-koffer-im-wert-von-600-euro/",
+      "source": "Business Traveller",
+      "region": "Global",
+      "pubDate": "2026-12-15T23:00:00.000Z",
+      "snippet": "Sechzehnter Tag, sechzehnte Gewinnchance im Business Traveller-Adventskalender: Heute haben Sie die Möglichkeit, den in Deutschland handgefertigten Kabinentrolley TITAN ETERNITY S23 in elegantem Black zu gewinnen – für kompromisslosen Schutz und stilvolles Auftreten auf jeder Geschäftsreise."
+    },
+    {
+      "title": "Hilton appoints Deepak Kumar as General Manager of Hilton Embassy GolfLinks, Bengaluru",
+      "link": "https://www.hotelierindia.com/appointments/hilton-appoints-deepak-kumar-as-general-manager-of-hilton-embassy-golflinks-bengaluru",
+      "source": "Hotelier India",
+      "region": "India",
+      "pubDate": "2026-12-15T08:39:42.000Z",
+      "snippet": ""
     }
   ]
 }
