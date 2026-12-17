@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:48:58.742Z",
+  "generatedAt": "2026-12-17T00:36:14.581Z",
   "sources": [
     {
       "name": "Hotelier India",
@@ -58,7 +58,7 @@
       "fetched": 60,
       "kept": 4,
       "dropped": {
-        "award announcement with no real content": 1
+        "award announcement with no real content": 2
       },
       "error": null
     },
@@ -103,14 +103,11 @@
     {
       "id": "travel-trade-journal",
       "name": "Travel Trade Journal",
-      "ok": true,
-      "fetched": 10,
-      "kept": 4,
-      "dropped": {
-        "staff appointment": 3,
-        "too old": 2
-      },
-      "error": null
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "dropped": {},
+      "error": "Status code 403"
     },
     {
       "id": "hospitality-on",
@@ -118,7 +115,10 @@
       "ok": true,
       "fetched": 100,
       "kept": 4,
-      "dropped": {},
+      "dropped": {
+        "non-English": 1,
+        "too old": 1
+      },
       "error": null
     },
     {
@@ -136,9 +136,7 @@
       "ok": true,
       "fetched": 10,
       "kept": 4,
-      "dropped": {
-        "no usable body text": 1
-      },
+      "dropped": {},
       "error": null
     },
     {
@@ -157,8 +155,9 @@
       "fetched": 18,
       "kept": 4,
       "dropped": {
-        "sponsored": 2,
-        "non-English": 5
+        "non-English": 5,
+        "no usable body text": 1,
+        "sponsored": 1
       },
       "error": null
     },
@@ -177,28 +176,38 @@
   "droppedItems": [
     {
       "source": "Hotelier India",
+      "title": "Get ready for the biggest awards in hospitality",
+      "reason": "award announcement with no real content"
+    },
+    {
+      "source": "Hotelier India",
       "title": "The Postcard Hotel wins three titles at World Travel Awards 2026 Grand Final",
       "reason": "award announcement with no real content"
     },
     {
-      "source": "Travel Trade Journal",
-      "title": "Grand Resort Lagonissi appoints AVIAREPS India as Trade and PR representative",
-      "reason": "staff appointment"
+      "source": "Hospitality ON",
+      "title": "Barrière brings its historic maisons together under the Héritage Collection, with a new monogram",
+      "reason": "non-English"
     },
     {
-      "source": "Travel Trade Journal",
-      "title": "Palazzo Versace Dubai appoints THRS as exclusive PR and Sales Representative in India",
-      "reason": "staff appointment"
+      "source": "Business Traveller",
+      "title": "Das sind die Highlights des neuen Guggenheim Abu Dhabi: Von Andy Warhol bis Hella Jongerius",
+      "reason": "non-English"
     },
     {
-      "source": "Travel Trade Journal",
-      "title": "THRS appoints Ashstad Kollah as Associate Director – Global Sales",
-      "reason": "staff appointment"
-    },
-    {
-      "source": "Skift",
-      "title": "Prism’s IPO Draws a Bid Tied to Motel 6’s Biggest Franchisee",
+      "source": "Business Traveller",
+      "title": "Asiana Airlines Takes Its Final Flight: What Happens to Passenger Miles and Bookings",
       "reason": "no usable body text"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Hochgeschwindigkeitszüge: Beijing–Shanghai nonstop in vier Stunden und acht Minuten",
+      "reason": "non-English"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Fünf stilvolle Reise-Geschenke für Vielreisende, die schon alles haben",
+      "reason": "non-English"
     },
     {
       "source": "Business Traveller",
@@ -216,26 +225,6 @@
       "reason": "non-English"
     },
     {
-      "source": "Business Traveller",
-      "title": "The African Luxury Jewellery Brand that Belongs on your Wish List this Festive Season",
-      "reason": "sponsored"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Die besten neuen Hotels weltweit – Dezember 2026",
-      "reason": "non-English"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Bettensteuer: Keine Ausnahmen mehr für Geschäftsreisen",
-      "reason": "non-English"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Business Traveller Adventskalender, Tag 15: Gewinnen Sie ein gemütliches Winterschuh-Set von Palladium für die kalte Jahreszeit im Wert von 170 Euro.",
-      "reason": "non-English"
-    },
-    {
       "source": "Hotel Dive",
       "title": "Lodging Lowdown: Signia Hilton Indianapolis opens, Palladium Hotel Group brings Only YOU brand to US",
       "reason": "roundup/digest (title)"
@@ -243,83 +232,83 @@
   ],
   "items": [
     {
-      "title": "Adventure travel demand fuels opportunities for multi-day tour operators",
-      "link": "https://www.traveldailynews.com/special-interest-travel/adventure-travel-demand-multi-day-tour-operators/",
-      "source": "Travel Daily News",
-      "region": "Global",
-      "pubDate": "2026-12-16T08:47:50.000Z",
-      "snippet": "Growing interest in adventure travel creates new opportunities for multi-day tour operators. However, businesses need efficient technology to manage products and reach more customers. According to Adalte , digital infrastructure will play an increasingly important role in this expanding market. Recent industry research highlights a significant gap between traveller interest and actual participation."
-    },
-    {
-      "title": "Philippines Airlines returns to India with non-stop flights from Delhi & Mumbai",
-      "link": "https://travelbizmonitor.com/top-stories/philippines-airlines-returns-to-india-with-non-stop-flights-from-delhi-mumbai/",
-      "source": "TravelBiz Monitor",
-      "region": "India",
-      "pubDate": "2026-12-16T08:12:42.000Z",
-      "snippet": "Philippine Airlines (PAL), the flag carrier of the Philippines, marked its return to India with the arrival of its inaugural flight from Manila in Delhi on December 15, 2026, followed by the inauguration of its first-ever nonstop service to Mumbai on December 16, 2026."
-    },
-    {
-      "title": "Hyatt strengthens leadership team in India and Southwest Asia with two senior appointments",
-      "link": "https://traveltradejournal.com/hyatt-announces-two-senior-leadership-appointments-for-india-and-southwest-asia/",
-      "source": "Travel Trade Journal",
-      "region": "India",
-      "pubDate": "2026-12-16T08:01:58.000Z",
-      "snippet": "Hyatt Hotels Corporation has announced two senior leadership appointments in India and Southwest Asia as the hospitality group continues to expand its presence across the region."
-    },
-    {
-      "title": "One Rep Global expands partnership with COMO Hotels and Resorts, adds COMO Uma Ubud to India portfolio",
-      "link": "https://traveltradejournal.com/one-rep-global-expands-partnership-with-como-hotels-and-resorts-adds-como-uma-ubud-to-india-portfolio/",
-      "source": "Travel Trade Journal",
-      "region": "India",
-      "pubDate": "2026-12-16T07:50:05.000Z",
-      "snippet": "One Rep Global has expanded its partnership with COMO Hotels and Resorts with the addition of COMO Uma Ubud in Bali to its India representation portfolio. The development follows the company’s appointment in May 2026 as the India Sales & Marketing Representative for COMO Uma Paro and COMO Uma Punakha in Bhutan."
-    },
-    {
-      "title": "Seychelles Wants to Diversify Beyond Gulf Hubs, but Airlines Hold the Key",
-      "link": "https://skift.com/2026/12/16/seychelles-wants-to-diversify-beyond-gulf-hubs-but-airlines-hold-the-key/",
+      "title": "Royal Caribbean’s Four-Ship Bet Is About More Than Cruising",
+      "link": "https://skift.com/2026/12/16/royal-caribbeans-four-ship-bet-is-about-more-than-cruising/",
       "source": "Skift",
       "region": "Global",
-      "pubDate": "2026-12-16T07:39:03.000Z",
-      "snippet": "Skift Take: The war showed Seychelles how much it depends on Gulf airlines to bring visitors in. India is the obvious alternative, visa-free and five hours away, but the island nation can only pitch for flights. IndiGo will decide whether the route pays."
+      "pubDate": "2026-12-16T20:36:31.000Z",
+      "snippet": "Skift Take: Royal Caribbean is using its cruise business to capture a bigger share of its existing customers’ total vacation spending. Skift Global Forum in New York City, September 17, 2025. Royal Caribbean Group has announced agreements for four new ocean cruise ships in three days, extending its fleet expansion into 2033 as it builds a vacation business that increasingly stretches beyond cruising."
     },
     {
-      "title": "IndiGo, Air India and Akasa get additional SpiceJet slots on Dubai route",
-      "link": "https://hospitality.economictimes.indiatimes.com/news/travel/indigo-air-india-and-akasa-get-additional-spicejet-slots-on-dubai-route/136777848",
-      "source": "ET HospitalityWorld",
-      "region": "India",
-      "pubDate": "2026-12-16T06:30:00.000Z",
-      "snippet": "India reassigned SpiceJet’s unused Dubai flight rights to IndiGo, Air India and Akasa, expanding capacity. IndiGo received 6,500 seats weekly, the Air India group more than 2,000, and Akasa 5,500."
+      "title": "Marriott taps execs to lead restructured tech, commercial operations",
+      "link": "https://www.hoteldive.com/news/marriott-restructures-technology-commercial-operations-appoints-executives/886082/",
+      "source": "Hotel Dive",
+      "region": "Global",
+      "pubDate": "2026-12-16T19:18:00.000Z",
+      "snippet": "With Drew Pinto set to retire, Marriott has appointed Naveen Manga to lead its global technology organization and Lucy Werner to head commercial. Marriott International is restructuring its executive leadership team , establishing separate technology and commercial organizations, in line with the retirement of EVP and Chief Revenue and Technology Officer Drew Pinto, the company announced Wednesday."
     },
     {
-      "title": "Oyo parent PRISM’s USD363 million IPO fully subscribed on final day",
-      "link": "https://hospitalitybizindia.com/news-track/oyo-parent-prisms-usd363-million-ipo-fully-subscribed-on-final-day/",
-      "source": "HospitalityBiz India",
-      "region": "India",
-      "pubDate": "2026-12-16T05:03:21.000Z",
-      "snippet": "PRISM, the parent company of hospitality platform Oyo, closed its INR 3,350-crore (approximately USD 363 million) initial public offering (IPO) with full subscription on December 15, after receiving bids for 1.57 billion shares against 1.54 billion shares on offer."
-    },
-    {
-      "title": "GCSTIMES Announces Verification of Carbon Footprint for Three Hotel Key Card Collections",
-      "link": "https://www.hospitalitynet.org/news/4136100/gcstimes-announces-verification-of-carbon-footprint-for-three-hotel-key-card-collections",
+      "title": "Canary Powers a Luxury Experience at Hotel le Pashmina",
+      "link": "https://www.hospitalitynet.org/casestudy/4135996/canary-powers-a-luxury-experience-at-hotel-le-pashmina",
       "source": "Hospitality Net",
       "region": "Global",
-      "pubDate": "2026-12-16T01:49:00.000Z",
-      "snippet": "GCSTIMES has had carbon footprints of its Wooden, PLA, and Plant-Based Leather key cards independently verified by SGS under ISO 14067:2018, with results of 97.5, 107, and 99.7 g CO₂e per card."
+      "pubDate": "2026-12-16T19:00:00.000Z",
+      "snippet": "Hotel le Pashmina adopted Canary's mobile check-in, tablet registration, dynamic upsells, guest messaging and smart checkout to blend digital efficiency with its hallmark personal hospitality."
     },
     {
-      "title": "Business Traveller Adventskalender, Tag 16: Gewinnen Sie einen TITAN ETERNITY S23 Aluminium-Koffer im Wert von 600 Euro!",
-      "link": "https://www.businesstraveller.com/competitions/business-traveller-adventskalender-tag-16-gewinnen-sie-einen-titan-eternity-s23-aluminium-koffer-im-wert-von-600-euro/",
-      "source": "Business Traveller",
+      "title": "60% of hotel companies lack a defined framework for AI adoption: Study",
+      "link": "https://hospitalitybizindia.com/news-track/60-of-hotel-companies-lack-a-defined-framework-for-ai-adoption-study/",
+      "source": "HospitalityBiz India",
+      "region": "India",
+      "pubDate": "2026-12-16T18:57:03.000Z",
+      "snippet": "Nearly 60% of hotel companies do not have a defined framework for implementing artificial intelligence (AI), despite growing expectations around its potential to improve workforce productivity and operational efficiency, according to the second edition of the Hotel Innovation Barometer released by ILUNION Hotels and Les Roches."
+    },
+    {
+      "title": "Lemon Tree Hotels signs 64-room property in Chandrapur, Maharashtra",
+      "link": "https://hospitalitybizindia.com/news-track/lemon-tree-hotels-signs-64-room-property-in-chandrapur-maharashtra/",
+      "source": "HospitalityBiz India",
+      "region": "India",
+      "pubDate": "2026-12-16T16:49:22.000Z",
+      "snippet": "Lemon Tree Hotels Limited has signed a 64-room hotel in Chandrapur, Maharashtra, taking its portfolio in the state to 33 properties, including 17 operational hotels and 16 upcoming projects. The upcoming Lemon Tree Hotel, Chandrapur will be managed by Carnation Hotels, a wholly owned subsidiary of the company. The property will feature 64 rooms, a restaurant, lounge, banquet facility and conference room."
+    },
+    {
+      "title": "MOB Hotel gives a makeover to a former fertiliser warehouse in Bordeaux",
+      "link": "https://hospitality-on.com/en/hospitality/mob-hotel-gives-makeover-former-fertiliser-warehouse-bordeaux",
+      "source": "Hospitality ON",
       "region": "Global",
-      "pubDate": "2026-12-15T23:00:00.000Z",
-      "snippet": "Sechzehnter Tag, sechzehnte Gewinnchance im Business Traveller-Adventskalender: Heute haben Sie die Möglichkeit, den in Deutschland handgefertigten Kabinentrolley TITAN ETERNITY S23 in elegantem Black zu gewinnen – für kompromisslosen Schutz und stilvolles Auftreten auf jeder Geschäftsreise."
+      "pubDate": "2026-12-16T16:47:26.000Z",
+      "snippet": "MOB Hotel will open its Bordeaux property in spring 2027 in the Halle Soferti, a former fertiliser warehouse on the Brazza quays. The purpose-driven hotel brand founded by Cyril Aouizerate thereby signs its fourth French address, on the right bank of the Garonne."
     },
     {
-      "title": "Hilton appoints Deepak Kumar as General Manager of Hilton Embassy GolfLinks, Bengaluru",
-      "link": "https://www.hotelierindia.com/appointments/hilton-appoints-deepak-kumar-as-general-manager-of-hilton-embassy-golflinks-bengaluru",
+      "title": "US-based Cow group to bid for SpiceJet",
+      "link": "https://hospitality.economictimes.indiatimes.com/news/travel/us-based-cow-group-to-bid-for-spicejet/136793652",
+      "source": "ET HospitalityWorld",
+      "region": "India",
+      "pubDate": "2026-12-16T15:30:00.000Z",
+      "snippet": "US-based investment firm Cow Group will submit a formal Expression of Interest (EoI) by Friday to acquire a significant stake in crisis-ridden SpiceJet, the group's founder Laxmi Prasad Palaypu said on Wednesday."
+    },
+    {
+      "title": "One Rep Global adds Bali’s COMO Hotels and Resorts to its portfolio",
+      "link": "https://travelbizmonitor.com/top-stories/one-rep-global-adds-balis-como-hotels-and-resorts-to-its-portfolio/",
+      "source": "TravelBiz Monitor",
+      "region": "India",
+      "pubDate": "2026-12-16T15:21:31.000Z",
+      "snippet": "One Rep Global has expanded its partnership with COMO Hotels and Resorts with the addition of COMO Uma Ubud in Bali to its India portfolio. The appointment builds on the company’s association with the hospitality group, following its selection in May 2026 as the India Sales and Marketing Representative for COMO Uma Paro and COMO Uma Punakha in Bhutan."
+    },
+    {
+      "title": "Modi’s Czechia visit opens avenues for tourism cooperation",
+      "link": "https://travelbizmonitor.com/top-stories/modis-czechia-visit-opens-avenues-for-tourism-cooperation/",
+      "source": "TravelBiz Monitor",
+      "region": "India",
+      "pubDate": "2026-12-16T15:17:25.000Z",
+      "snippet": "Prime Minister Narendra Modi’s official visit to Czechia marked a significant moment in bilateral relations, as it was the first visit by an Indian Prime Minister since the country became an independent nation in 1993. Hosted by Czech Prime Minister Andrej Babiš, the visit saw both countries strengthen their ties through a Strategic Partnership."
+    },
+    {
+      "title": "Hilton and Embassy REIT bring Waldorf Astoria to Bengaluru, marking luxury brand’s India debut in 2027",
+      "link": "https://www.hotelierindia.com/development/hilton-and-embassy-reit-bring-waldorf-astoria-to-bengaluru-marking-luxury-brands-india-debut-in-2027",
       "source": "Hotelier India",
       "region": "India",
-      "pubDate": "2026-12-15T08:39:42.000Z",
+      "pubDate": "2026-12-15T12:37:47.000Z",
       "snippet": ""
     }
   ]
