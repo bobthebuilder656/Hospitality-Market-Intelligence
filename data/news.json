@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:28:02.598Z",
+  "generatedAt": "2026-12-18T22:25:38.819Z",
   "sources": [
     {
       "name": "Hotelier India",
@@ -57,9 +57,7 @@
       "ok": true,
       "fetched": 60,
       "kept": 4,
-      "dropped": {
-        "award announcement with no real content": 2
-      },
+      "dropped": {},
       "error": null
     },
     {
@@ -86,7 +84,9 @@
       "ok": true,
       "fetched": 10,
       "kept": 4,
-      "dropped": {},
+      "dropped": {
+        "body reads as a list of headlines": 1
+      },
       "error": null
     },
     {
@@ -107,8 +107,8 @@
       "fetched": 10,
       "kept": 4,
       "dropped": {
-        "staff appointment": 3,
-        "too old": 2
+        "staff appointment": 1,
+        "too old": 3
       },
       "error": null
     },
@@ -119,8 +119,7 @@
       "fetched": 100,
       "kept": 4,
       "dropped": {
-        "non-English": 1,
-        "too old": 1
+        "non-English": 2
       },
       "error": null
     },
@@ -130,9 +129,7 @@
       "ok": true,
       "fetched": 20,
       "kept": 4,
-      "dropped": {
-        "award announcement with no real content": 1
-      },
+      "dropped": {},
       "error": null
     },
     {
@@ -141,7 +138,9 @@
       "ok": true,
       "fetched": 10,
       "kept": 4,
-      "dropped": {},
+      "dropped": {
+        "no usable body text": 1
+      },
       "error": null
     },
     {
@@ -160,8 +159,7 @@
       "fetched": 18,
       "kept": 4,
       "dropped": {
-        "non-English": 4,
-        "no usable body text": 1
+        "non-English": 5
       },
       "error": null
     },
@@ -171,20 +169,17 @@
       "ok": true,
       "fetched": 10,
       "kept": 4,
-      "dropped": {},
+      "dropped": {
+        "roundup/digest (title)": 1
+      },
       "error": null
     }
   ],
   "droppedItems": [
     {
-      "source": "Hotelier India",
-      "title": "ELE|NA’s Heidi Grimwood receives World Digital Detox Day Global Leadership Award for digital wellbeing",
-      "reason": "award announcement with no real content"
-    },
-    {
-      "source": "Hotelier India",
-      "title": "Get ready for the biggest awards in hospitality",
-      "reason": "award announcement with no real content"
+      "source": "TravelBiz Monitor",
+      "title": "Brand USA welcomes 5 new members to its Board",
+      "reason": "body reads as a list of headlines"
     },
     {
       "source": "Travel Trade Journal",
@@ -192,14 +187,9 @@
       "reason": "staff appointment"
     },
     {
-      "source": "Travel Trade Journal",
-      "title": "Palazzo Versace Dubai appoints THRS as exclusive PR and Sales Representative in India",
-      "reason": "staff appointment"
-    },
-    {
-      "source": "Travel Trade Journal",
-      "title": "THRS appoints Ashstad Kollah as Associate Director – Global Sales",
-      "reason": "staff appointment"
+      "source": "Hospitality ON",
+      "title": "Aman announces its first hotel in Rome, its third Italian address",
+      "reason": "non-English"
     },
     {
       "source": "Hospitality ON",
@@ -207,9 +197,29 @@
       "reason": "non-English"
     },
     {
-      "source": "Hospitality Net",
-      "title": "Cogwheel Marketing & Analytics Wins Three Adrian Awards as HSMAI Celebrates 70 Years of Travel Marketing Excellence",
-      "reason": "award announcement with no real content"
+      "source": "Skift",
+      "title": "The 2027 Travel Megatrends: AI, Affordability and What’s Next",
+      "reason": "no usable body text"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "EU kündigt Reise-App zur Grenzentlastung an – leider zu spät für die Feiertage",
+      "reason": "non-English"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Asiana Airlines absolviert ihren letzten Flug: Was passiert mit Passagiermeilen und Buchungen?",
+      "reason": "non-English"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Naher Osten: Airlines setzen Flüge nach Riad weiter aus",
+      "reason": "non-English"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Business Traveller Adventskalender, Tag 18: Gewinnen Sie ein CASO Design WaffleUp Waffeleisen im Wert von 100 Euro!",
+      "reason": "non-English"
     },
     {
       "source": "Business Traveller",
@@ -217,74 +227,75 @@
       "reason": "non-English"
     },
     {
-      "source": "Business Traveller",
-      "title": "Erster Einblick: Der neue First-Class-Check-in im Heathrow-Terminal 3 macht seinem Namen alle Ehre",
-      "reason": "non-English"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Business Traveller Adventskalender, Tag 17: Gewinnen Sie zwei Hin- und Rückflüge von London nach Bozen mit SkyAlps",
-      "reason": "non-English"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Das sind die Highlights des neuen Guggenheim Abu Dhabi: Von Andy Warhol bis Hella Jongerius",
-      "reason": "non-English"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Asiana Airlines Takes Its Final Flight: What Happens to Passenger Miles and Bookings",
-      "reason": "no usable body text"
+      "source": "Hotel Dive",
+      "title": "Lodging Lowdown: Aimbridge promotes Mike Miller to CFO, Driftwood Hospitality Management adds 4 hotels",
+      "reason": "roundup/digest (title)"
     }
   ],
   "items": [
     {
-      "title": "Top MarTech and AI Trends 2027: Key Shifts Reshaping Marketing",
-      "link": "https://www.hospitalitynet.org/news/4136146/top-martech-and-ai-trends-2027-key-shifts-reshaping-marketing",
-      "source": "Hospitality Net",
-      "region": "Global",
-      "pubDate": "2026-12-17T20:27:40.000Z",
-      "snippet": "Milestone Inc. hosts a January 2027 webinar on AI and MarTech trends, covering agentic commerce, GEO visibility, and omnichannel strategy, with guest Scott Brinker."
-    },
-    {
-      "title": "Travel’s Next AI Disruption Will Start at the Front of the Plane",
-      "link": "https://skift.com/2026/12/17/travels-next-ai-disruption-will-start-at-the-front-of-the-plane/",
+      "title": "Carnival’s 2027 Capex Target Jumps 60%, With Most Going Beyond New Ships",
+      "link": "https://skift.com/2026/12/18/carnivals-capex-target-goes-beyond-new-ships/",
       "source": "Skift",
       "region": "Global",
-      "pubDate": "2026-12-17T20:14:12.000Z",
-      "snippet": "Skift Take: The last wave of tech disruption reached budget travelers first. This time, AI agents will begin with high earners. The last big shake-up in travel started in coach, with online agencies selling cheap flights and hotel rooms to younger, price-conscious travelers. The next one, driven by AI agents, will start at the front of the plane."
+      "pubDate": "2026-12-18T20:15:27.000Z",
+      "snippet": "Skift Take: Carnival's capital spending is headed back near pre-pandemic levels in 2027, but more of it will go to the fleet it already has. Carnival Corp. is ramping up renovations in the new year, with leadership betting that upgraded ships, new restaurants, and extra cabins have potential to generate even better returns than pricey new builds."
     },
     {
-      "title": "Opinion: Should Virgin Atlantic Ditch Heathrow and Return to Gatwick?",
-      "link": "https://www.businesstraveller.com/insights/opinion-should-virgin-atlantic-ditch-heathrow-and-return-to-gatwick/",
+      "title": "Reduced Staff Turnover, Improved Guest Service: Digital Tipping at Hyatt Place Durham Southpoint",
+      "link": "https://www.hospitalitynet.org/casestudy/4135998/reduced-staff-turnover-improved-guest-service-digital-tipping-at-hyatt-place-durham-southpoint",
+      "source": "Hospitality Net",
+      "region": "Global",
+      "pubDate": "2026-12-18T19:00:00.000Z",
+      "snippet": "Hyatt Place Durham Southpoint credits Canary's Digital Tipping with reduced housekeeper turnover and a 6-point cleanliness score jump, from 92 to 98."
+    },
+    {
+      "title": "MGallery converts a high-altitude clinic in Davos and signs its first branded residences in Europe",
+      "link": "https://hospitality-on.com/en/hospitality/mgallery-converts-high-altitude-clinic-davos-and-signs-its-first-branded-residences",
+      "source": "Hospitality ON",
+      "region": "Global",
+      "pubDate": "2026-12-18T17:21:53.000Z",
+      "snippet": "MGallery Collection and the Swiss developer LIKA Group AG are transforming a former high-altitude clinic in Davos into a hotel and residential complex. The project, expected for winter 2030, will bring together 104 rooms and 39 residences, MGallery's first branded residences in Europe. It is also the brand's second ski address in the Alps after Valmorel."
+    },
+    {
+      "title": "Bar Review: Blitzen’s, New York — Christmas Cocktails Take Over Omni Hotels",
+      "link": "https://www.businesstraveller.com/tried-tested/bar-review-blitzens-new-york/",
       "source": "Business Traveller",
       "region": "Global",
-      "pubDate": "2026-12-17T19:52:53.000Z",
-      "snippet": "With Heathrow looking to separate Virgin Atlantic from its closest partner, Delta Air Lines, and Gatwick embarking on a £7 billion transformation, is it time for the British carrier to reconsider where its future lies?"
+      "pubDate": "2026-12-18T17:10:58.000Z",
+      "snippet": "At Omni’s Blitzen’s Bar, oversized ornaments, glowing snow globes, crimson sleighs and playful cocktails turn holiday drinking into a festive spectacle, with plenty of Christmas cheer and Manhattan merriment to spare."
     },
     {
-      "title": "Inside Homeground China: How a Local Operations Team Is Rethinking Private China Tours",
-      "link": "https://www.traveldailynews.com/column/featured-articles/homeground-china-private-tours-inbound-tourism/",
-      "source": "Travel Daily News",
-      "region": "Global",
-      "pubDate": "2026-12-17T14:25:00.000Z",
-      "snippet": "As China continues to expand its transit and visa-free entry policies, international interest in travel to China is rising fast. Yet for many travelers from North America, Europe, Australia and Asia, turning that interest into a smooth trip is still harder than it looks."
-    },
-    {
-      "title": "Tomorrowland Thailand generates over 5 bn baht",
-      "link": "https://travelbizmonitor.com/top-stories/tomorrowland-thailand-generates-over-5-bn-baht/",
+      "title": "Eight Continents appoints Ajai Punj as Director of Operations for APAC & Africa",
+      "link": "https://travelbizmonitor.com/top-stories/eight-continents-appoints-ajai-punj-as-director-of-operations-for-apac-africa/",
       "source": "TravelBiz Monitor",
       "region": "India",
-      "pubDate": "2026-12-17T13:50:05.000Z",
-      "snippet": "Tomorrowland Thailand 2026 generated an estimated economic impact of more than 5 billion baht, according to the Tourism Authority of Thailand (TAT), marking a significant contribution to the country’s Festival Economy and its ambition to become a world-class events destination."
+      "pubDate": "2026-12-18T13:17:54.000Z",
+      "snippet": "Eight Continents Hotels & Resorts has appointed Ajai Punj as Director of Operations for APAC and Africa, strengthening its leadership team as it expands across international markets. Announced on December 17, 2026, the appointment will see him oversee hotel operations and growth across the two regions."
     },
     {
-      "title": "IHG brings Crowne Plaza brand back to Nepal with 175-room hotel",
-      "link": "https://hospitalitybizindia.com/news-track/ihg-brings-crowne-plaza-brand-back-to-nepal-with-175-room-hotel/",
+      "title": "India's Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say",
+      "link": "https://hospitality.economictimes.indiatimes.com/news/travel/adani-in-talks-with-indigo-co-founder-gangwal-over-airline-venture-sources-say/136842650",
+      "source": "ET HospitalityWorld",
+      "region": "India",
+      "pubDate": "2026-12-18T10:30:00.000Z",
+      "snippet": "Though the company initially denied any such plans, its chief financial officer said last month it had sought government approval to invest in the airlines sector. Adani is currently restricted from doing so, as it also runs the Mumbai airport. The talks between the coal-to-airports conglomerate and Gangwal are exploratory, two of the people said."
+    },
+    {
+      "title": "Moustache Group Opens Fourth Property in Rishikesh with New Hostel in Tapovan",
+      "link": "https://hospitalitybizindia.com/news/moustache-group-opens-fourth-property-in-rishikesh-with-new-hostel-in-tapovan/",
       "source": "HospitalityBiz India",
       "region": "India",
-      "pubDate": "2026-12-17T13:09:35.000Z",
-      "snippet": "IHG Hotels & Resorts has reintroduced its Crowne Plaza brand in Nepal with the opening of Crowne Plaza Kathmandu Pulchowk, a 175-room hotel in Jhamsikhel, Lalitpur. The opening marks the brand’s return to the country and expands IHG’s presence in the Kathmandu Valley. Located close to the diplomatic enclave and Patan Durbar Square, the hotel is approximately 7 km from Tribhuvan International Airport."
+      "pubDate": "2026-12-18T07:22:09.000Z",
+      "snippet": "Moustache Group of Hotels has launched Moustache Hostel Tapovan, its fourth property in Rishikesh, strengthening the group’s presence in one of Uttarakhand’s busiest leisure and backpacking markets. Located in Tapovan, the new hostel brings Moustache’s community-led format a neighbourhood known for its cafés, yoga centres, adventure operators and easy access to some of Rishikesh’s most popular experiences."
+    },
+    {
+      "title": "IHG Hotels and Resorts marks return of Crowne Plaza to Nepal with Kathmandu Pulchowk opening",
+      "link": "https://traveltradejournal.com/ihg-hotels-and-resorts-marks-return-of-crowne-plaza-to-nepal-with-kathmandu-pulchowk-opening/",
+      "source": "Travel Trade Journal",
+      "region": "India",
+      "pubDate": "2026-12-18T04:07:32.000Z",
+      "snippet": "IHG Hotels and Resorts has announced the opening of Crowne Plaza Kathmandu Pulchowk, marking the return of the Crowne Plaza brand to Nepal. Located in Jhamsikhel, Lalitpur, the hotel strengthens IHG’s presence in the country, catering to business and leisure travellers, corporate events, weddings and social celebrations."
     },
     {
       "title": "Transforming Real Estate Through Hospitality",
@@ -295,28 +306,12 @@
       "snippet": "Transforming Real Estate Through Hospitality by Harinya Sreenivas | Dec 17, 2026 A hotel does not always have to begin with an empty parcel of land. In many cases, the better opportunity may already exist: a historic structure whose original purpose no longer holds true, a stalled or abandoned development, or a defunct office building with limited relevance."
     },
     {
-      "title": "Delhi High Court rejects Red Bull India plea over ‘energy drink’ label",
-      "link": "https://hospitality.economictimes.indiatimes.com/news/operations/food-and-beverages/delhi-high-court-rejects-red-bull-india-plea-over-energy-drink-label/136808572",
-      "source": "ET HospitalityWorld",
-      "region": "India",
-      "pubDate": "2026-12-17T06:30:00.000Z",
-      "snippet": "Justice Amit Mahajan held that the mere fact that the FSSAI was headquartered in Delhi would not confer territorial jurisdiction on the Delhi High Court to entertain the challenge against proceedings initiated by its Mumbai office."
-    },
-    {
-      "title": "Hyatt strengthens India and Southwest Asia leadership with two senior appointments",
-      "link": "https://www.hotelierindia.com/appointments/hyatt-strengthens-india-and-southwest-asia-leadership-with-two-senior-appointments",
+      "title": "ICEHOTEL 37 unveils Arctic artistry as its year-round counterpart marks 10 years in Sweden",
+      "link": "https://www.hotelierindia.com/operations/icehotel-37-unveils-arctic-artistry-as-its-year-round-counterpart-marks-10-years-in-sweden",
       "source": "Hotelier India",
       "region": "India",
-      "pubDate": "2026-12-17T04:41:02.000Z",
+      "pubDate": "2026-12-17T05:49:58.000Z",
       "snippet": ""
-    },
-    {
-      "title": "One Rep Global expands partnership with COMO Hotels and Resorts, adds COMO Uma Ubud to India portfolio",
-      "link": "https://traveltradejournal.com/one-rep-global-expands-partnership-with-como-hotels-and-resorts-adds-como-uma-ubud-to-india-portfolio/",
-      "source": "Travel Trade Journal",
-      "region": "India",
-      "pubDate": "2026-12-16T07:50:05.000Z",
-      "snippet": "One Rep Global has expanded its partnership with COMO Hotels and Resorts with the addition of COMO Uma Ubud in Bali to its India representation portfolio. The development follows the company’s appointment in May 2026 as the India Sales & Marketing Representative for COMO Uma Paro and COMO Uma Punakha in Bhutan."
     }
   ]
 }
