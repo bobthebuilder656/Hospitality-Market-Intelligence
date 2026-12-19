@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T22:25:38.819Z",
+  "generatedAt": "2026-12-19T21:40:20.184Z",
   "sources": [
     {
       "name": "Hotelier India",
@@ -103,14 +103,11 @@
     {
       "id": "travel-trade-journal",
       "name": "Travel Trade Journal",
-      "ok": true,
-      "fetched": 10,
-      "kept": 4,
-      "dropped": {
-        "staff appointment": 1,
-        "too old": 3
-      },
-      "error": null
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "dropped": {},
+      "error": "Status code 403"
     },
     {
       "id": "hospitality-on",
@@ -159,6 +156,7 @@
       "fetched": 18,
       "kept": 4,
       "dropped": {
+        "no usable body text": 1,
         "non-English": 5
       },
       "error": null
@@ -182,11 +180,6 @@
       "reason": "body reads as a list of headlines"
     },
     {
-      "source": "Travel Trade Journal",
-      "title": "Grand Resort Lagonissi appoints AVIAREPS India as Trade and PR representative",
-      "reason": "staff appointment"
-    },
-    {
       "source": "Hospitality ON",
       "title": "Aman announces its first hotel in Rome, its third Italian address",
       "reason": "non-English"
@@ -200,6 +193,16 @@
       "source": "Skift",
       "title": "The 2027 Travel Megatrends: AI, Affordability and What’s Next",
       "reason": "no usable body text"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Pocket Vision: Compact Camera Gadgets for Your Next Travel Vlog",
+      "reason": "no usable body text"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Business Traveller Adventskalender, Tag 19: Gewinnen Sie eine private Mallorca-Bootstour",
+      "reason": "non-English"
     },
     {
       "source": "Business Traveller",
@@ -222,11 +225,6 @@
       "reason": "non-English"
     },
     {
-      "source": "Business Traveller",
-      "title": "Brown Hotels startet mit zehn Hotels in Deutschland, allein drei davon eröffnen in Leipzig",
-      "reason": "non-English"
-    },
-    {
       "source": "Hotel Dive",
       "title": "Lodging Lowdown: Aimbridge promotes Mike Miller to CFO, Driftwood Hospitality Management adds 4 hotels",
       "reason": "roundup/digest (title)"
@@ -234,20 +232,68 @@
   ],
   "items": [
     {
+      "title": "How Hotel Groups Roll Out AI Agents Across a Portfolio: Lessons From Dextr AI's Work With a 50+ Property Chain",
+      "link": "https://www.hospitalitynet.org/whitepaper/4136167/how-hotel-groups-roll-out-ai-agents-across-a-portfolio-lessons-from-dextr-ais-work-with-a-50-property-chain",
+      "source": "Hospitality Net",
+      "region": "Global",
+      "pubDate": "2026-12-19T19:09:44.000Z",
+      "snippet": "Dextr AI outlines a seven-step portfolio rollout framework based on a 50+ property chain deployment that generated $80K incremental revenue per property in two months, with 70%+ call containment."
+    },
+    {
+      "title": "The Business Traveller Advent Calendar, Day 19: Win a Stay at the Sheraton Grand London Park Lane",
+      "link": "https://www.businesstraveller.com/competitions/the-business-traveller-advent-calendar-day-19-win-a-stay-at-the-sheraton-grand-london-park-lane/",
+      "source": "Business Traveller",
+      "region": "Global",
+      "pubDate": "2026-12-19T09:00:00.000Z",
+      "snippet": "One lucky reader and a guest will enjoy a luxury Mayfair stay, including afternoon tea."
+    },
+    {
+      "title": "UK’s oldest Indian restaurant, Veeraswamy, loses court battle with Crown Estate",
+      "link": "https://hospitality.economictimes.indiatimes.com/news/restaurants/uks-oldest-indian-restaurant-veeraswamy-loses-court-battle-with-crown-estate/136868828",
+      "source": "ET HospitalityWorld",
+      "region": "India",
+      "pubDate": "2026-12-19T07:30:00.000Z",
+      "snippet": "Veeraswamy must leave its Regent Street premises after losing its case against landlord Crown Estate. The 1926 restaurant lost its lease after Crown Estate declined renewal to refurbish Victory House. Judge Alan Johns KC said redevelopment would provide offices and maximise rents for public spending."
+    },
+    {
+      "title": "US-based Cow Group submits acquisition offer for SpiceJet",
+      "link": "https://hospitality.economictimes.indiatimes.com/news/travel/us-based-cow-group-submits-acquisition-offer-for-spicejet/136868767",
+      "source": "ET HospitalityWorld",
+      "region": "India",
+      "pubDate": "2026-12-19T06:30:00.000Z",
+      "snippet": "Cow Group has offered to acquire SpiceJet, promising to finance its recovery and support global expansion. Sent to India’s Civil Aviation Ministry and DGCA on December 17, 2026, the proposal comes as the airline faces strain. Scheduled flights are paused through December 31, BSE suspended trading over delayed results, and market share fell to 1% in October 2026 from 6.7% in December 2014."
+    },
+    {
+      "title": "FLY91 offers 5% incentive on ancillary bookings",
+      "link": "https://travelbizmonitor.com/top-stories/fly91-offers-5-incentive-on-ancillary-bookings/",
+      "source": "TravelBiz Monitor",
+      "region": "India",
+      "pubDate": "2026-12-19T05:30:32.000Z",
+      "snippet": "Regional airline FLY91 has introduced a 5% incentive for travel partners on every eligible ancillary service sold through its B2B portal or API interface. The initiative aims to strengthen engagement with trade partners while providing travel agents with an additional revenue opportunity."
+    },
+    {
+      "title": "Abu Dhabi roadshow engages 870 Indian travel professionals",
+      "link": "https://travelbizmonitor.com/top-stories/abu-dhabi-roadshow-engages-870-indian-travel-professionals/",
+      "source": "TravelBiz Monitor",
+      "region": "India",
+      "pubDate": "2026-12-19T04:30:21.000Z",
+      "snippet": "The Department of Culture and Tourism – Abu Dhabi (DCT Abu Dhabi) brought together 29 tourism stakeholders and 870 Indian travel agents, tour operators and industry professionals through its recent Experience Abu Dhabi Roadshow. Held from November 16 to 20 across Delhi, Mumbai and Bengaluru, the initiative aimed to strengthen engagement with the Indian travel trade and expand destination awareness."
+    },
+    {
+      "title": "Sheraton Grand Chennai Resort & Spa to host beachfront Christmas Eve dinner at C Salt",
+      "link": "https://www.hotelierindia.com/operations/sheraton-grand-chennai-resort-spa-to-host-beachfront-christmas-eve-dinner-at-c-salt",
+      "source": "Hotelier India",
+      "region": "India",
+      "pubDate": "2026-12-19T02:30:00.000Z",
+      "snippet": ""
+    },
+    {
       "title": "Carnival’s 2027 Capex Target Jumps 60%, With Most Going Beyond New Ships",
       "link": "https://skift.com/2026/12/18/carnivals-capex-target-goes-beyond-new-ships/",
       "source": "Skift",
       "region": "Global",
       "pubDate": "2026-12-18T20:15:27.000Z",
       "snippet": "Skift Take: Carnival's capital spending is headed back near pre-pandemic levels in 2027, but more of it will go to the fleet it already has. Carnival Corp. is ramping up renovations in the new year, with leadership betting that upgraded ships, new restaurants, and extra cabins have potential to generate even better returns than pricey new builds."
-    },
-    {
-      "title": "Reduced Staff Turnover, Improved Guest Service: Digital Tipping at Hyatt Place Durham Southpoint",
-      "link": "https://www.hospitalitynet.org/casestudy/4135998/reduced-staff-turnover-improved-guest-service-digital-tipping-at-hyatt-place-durham-southpoint",
-      "source": "Hospitality Net",
-      "region": "Global",
-      "pubDate": "2026-12-18T19:00:00.000Z",
-      "snippet": "Hyatt Place Durham Southpoint credits Canary's Digital Tipping with reduced housekeeper turnover and a 6-point cleanliness score jump, from 92 to 98."
     },
     {
       "title": "MGallery converts a high-altitude clinic in Davos and signs its first branded residences in Europe",
@@ -258,60 +304,12 @@
       "snippet": "MGallery Collection and the Swiss developer LIKA Group AG are transforming a former high-altitude clinic in Davos into a hotel and residential complex. The project, expected for winter 2030, will bring together 104 rooms and 39 residences, MGallery's first branded residences in Europe. It is also the brand's second ski address in the Alps after Valmorel."
     },
     {
-      "title": "Bar Review: Blitzen’s, New York — Christmas Cocktails Take Over Omni Hotels",
-      "link": "https://www.businesstraveller.com/tried-tested/bar-review-blitzens-new-york/",
-      "source": "Business Traveller",
-      "region": "Global",
-      "pubDate": "2026-12-18T17:10:58.000Z",
-      "snippet": "At Omni’s Blitzen’s Bar, oversized ornaments, glowing snow globes, crimson sleighs and playful cocktails turn holiday drinking into a festive spectacle, with plenty of Christmas cheer and Manhattan merriment to spare."
-    },
-    {
-      "title": "Eight Continents appoints Ajai Punj as Director of Operations for APAC & Africa",
-      "link": "https://travelbizmonitor.com/top-stories/eight-continents-appoints-ajai-punj-as-director-of-operations-for-apac-africa/",
-      "source": "TravelBiz Monitor",
-      "region": "India",
-      "pubDate": "2026-12-18T13:17:54.000Z",
-      "snippet": "Eight Continents Hotels & Resorts has appointed Ajai Punj as Director of Operations for APAC and Africa, strengthening its leadership team as it expands across international markets. Announced on December 17, 2026, the appointment will see him oversee hotel operations and growth across the two regions."
-    },
-    {
-      "title": "India's Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say",
-      "link": "https://hospitality.economictimes.indiatimes.com/news/travel/adani-in-talks-with-indigo-co-founder-gangwal-over-airline-venture-sources-say/136842650",
-      "source": "ET HospitalityWorld",
-      "region": "India",
-      "pubDate": "2026-12-18T10:30:00.000Z",
-      "snippet": "Though the company initially denied any such plans, its chief financial officer said last month it had sought government approval to invest in the airlines sector. Adani is currently restricted from doing so, as it also runs the Mumbai airport. The talks between the coal-to-airports conglomerate and Gangwal are exploratory, two of the people said."
-    },
-    {
       "title": "Moustache Group Opens Fourth Property in Rishikesh with New Hostel in Tapovan",
       "link": "https://hospitalitybizindia.com/news/moustache-group-opens-fourth-property-in-rishikesh-with-new-hostel-in-tapovan/",
       "source": "HospitalityBiz India",
       "region": "India",
       "pubDate": "2026-12-18T07:22:09.000Z",
       "snippet": "Moustache Group of Hotels has launched Moustache Hostel Tapovan, its fourth property in Rishikesh, strengthening the group’s presence in one of Uttarakhand’s busiest leisure and backpacking markets. Located in Tapovan, the new hostel brings Moustache’s community-led format a neighbourhood known for its cafés, yoga centres, adventure operators and easy access to some of Rishikesh’s most popular experiences."
-    },
-    {
-      "title": "IHG Hotels and Resorts marks return of Crowne Plaza to Nepal with Kathmandu Pulchowk opening",
-      "link": "https://traveltradejournal.com/ihg-hotels-and-resorts-marks-return-of-crowne-plaza-to-nepal-with-kathmandu-pulchowk-opening/",
-      "source": "Travel Trade Journal",
-      "region": "India",
-      "pubDate": "2026-12-18T04:07:32.000Z",
-      "snippet": "IHG Hotels and Resorts has announced the opening of Crowne Plaza Kathmandu Pulchowk, marking the return of the Crowne Plaza brand to Nepal. Located in Jhamsikhel, Lalitpur, the hotel strengthens IHG’s presence in the country, catering to business and leisure travellers, corporate events, weddings and social celebrations."
-    },
-    {
-      "title": "Transforming Real Estate Through Hospitality",
-      "link": "https://www.hotelivate.com/hotel-development/transforming-real-estate-through-hospitality/",
-      "source": "Hotelivate",
-      "region": "India",
-      "pubDate": "2026-12-17T07:47:58.000Z",
-      "snippet": "Transforming Real Estate Through Hospitality by Harinya Sreenivas | Dec 17, 2026 A hotel does not always have to begin with an empty parcel of land. In many cases, the better opportunity may already exist: a historic structure whose original purpose no longer holds true, a stalled or abandoned development, or a defunct office building with limited relevance."
-    },
-    {
-      "title": "ICEHOTEL 37 unveils Arctic artistry as its year-round counterpart marks 10 years in Sweden",
-      "link": "https://www.hotelierindia.com/operations/icehotel-37-unveils-arctic-artistry-as-its-year-round-counterpart-marks-10-years-in-sweden",
-      "source": "Hotelier India",
-      "region": "India",
-      "pubDate": "2026-12-17T05:49:58.000Z",
-      "snippet": ""
     }
   ]
 }
