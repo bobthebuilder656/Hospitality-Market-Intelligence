@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T21:40:20.184Z",
+  "generatedAt": "2026-12-20T21:54:55.631Z",
   "sources": [
     {
       "name": "Hotelier India",
@@ -103,11 +103,14 @@
     {
       "id": "travel-trade-journal",
       "name": "Travel Trade Journal",
-      "ok": false,
-      "fetched": 0,
-      "kept": 0,
-      "dropped": {},
-      "error": "Status code 403"
+      "ok": true,
+      "fetched": 10,
+      "kept": 4,
+      "dropped": {
+        "staff appointment": 1,
+        "too old": 4
+      },
+      "error": null
     },
     {
       "id": "hospitality-on",
@@ -156,8 +159,8 @@
       "fetched": 18,
       "kept": 4,
       "dropped": {
-        "no usable body text": 1,
-        "non-English": 5
+        "non-English": 5,
+        "no usable body text": 1
       },
       "error": null
     },
@@ -180,6 +183,11 @@
       "reason": "body reads as a list of headlines"
     },
     {
+      "source": "Travel Trade Journal",
+      "title": "Grand Resort Lagonissi appoints AVIAREPS India as Trade and PR representative",
+      "reason": "staff appointment"
+    },
+    {
       "source": "Hospitality ON",
       "title": "Aman announces its first hotel in Rome, its third Italian address",
       "reason": "non-English"
@@ -193,6 +201,11 @@
       "source": "Skift",
       "title": "The 2027 Travel Megatrends: AI, Affordability and What’s Next",
       "reason": "no usable body text"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Business Traveller Adventskalender, Tag 20: Gewinnen Sie eine Auszeit im Capovaticano Resort Thalasso Spa",
+      "reason": "non-English"
     },
     {
       "source": "Business Traveller",
@@ -220,11 +233,6 @@
       "reason": "non-English"
     },
     {
-      "source": "Business Traveller",
-      "title": "Business Traveller Adventskalender, Tag 18: Gewinnen Sie ein CASO Design WaffleUp Waffeleisen im Wert von 100 Euro!",
-      "reason": "non-English"
-    },
-    {
       "source": "Hotel Dive",
       "title": "Lodging Lowdown: Aimbridge promotes Mike Miller to CFO, Driftwood Hospitality Management adds 4 hotels",
       "reason": "roundup/digest (title)"
@@ -232,20 +240,68 @@
   ],
   "items": [
     {
+      "title": "The Business Traveller Advent Calendar, Day 20: Win a Stay at Stanwell House Hotel, UK, Including a Three-Course Dinner",
+      "link": "https://www.businesstraveller.com/news/win-a-stay-at-stanwell-house-hotel-including-a-three-course-dinner/",
+      "source": "Business Traveller",
+      "region": "Global",
+      "pubDate": "2026-12-20T09:00:00.000Z",
+      "snippet": "We've teamed up with Stanwell House Hotel to offer a one-night stay for a lucky reader and a guest, with dinner and breakfast included."
+    },
+    {
+      "title": "Onboard the Madaraka Express: A $92 Flat-Bed Safari Train from Nairobi to Mombasa",
+      "link": "https://www.businesstraveller.com/destinations/onboard-the-madaraka-express-a-92-flat-bed-safari-train-from-nairobi-to-mombasa/",
+      "source": "Business Traveller",
+      "region": "Global",
+      "pubDate": "2026-12-20T09:00:00.000Z",
+      "snippet": "Experience Kenya’s savannah scenery during a premium escape on the Madaraka Express."
+    },
+    {
+      "title": "Restaurant Review: Fitzgerald’s, London – an Irish-American Steakhouse in the City",
+      "link": "https://www.businesstraveller.com/tried-tested/restaurant-review-fitzgeralds-london-an-irish-american-steakhouse-in-the-city/",
+      "source": "Business Traveller",
+      "region": "Global",
+      "pubDate": "2026-12-20T09:00:00.000Z",
+      "snippet": "From Kentucky to Kildare via Liverpool Street: our verdict on this sophisticated horse-racing-themed restaurant in the heart of London."
+    },
+    {
+      "title": "Air India revises international check-in deadline Mumbai",
+      "link": "https://travelbizmonitor.com/top-stories/air-india-revises-international-check-in-deadline-mumbai/",
+      "source": "TravelBiz Monitor",
+      "region": "India",
+      "pubDate": "2026-12-20T05:30:33.000Z",
+      "snippet": "Air India has announced that check-in counters for all international flights departing from Mumbai’s Chhatrapati Shivaji Maharaj International Airport will close 75 minutes before scheduled departure, instead of the existing 60-minute deadline. The revised rule will come into effect from December 21, 2026."
+    },
+    {
+      "title": "Cow Group submits acquisition offer for SpiceJet",
+      "link": "https://travelbizmonitor.com/top-stories/cow-group-submits-acquisition-offer-for-spicejet/",
+      "source": "TravelBiz Monitor",
+      "region": "India",
+      "pubDate": "2026-12-20T04:30:59.000Z",
+      "snippet": "US-based Cow Group has submitted an offer for the strategic acquisition of financially troubled SpiceJet, introducing a potential new development in the airline’s ongoing financial crisis. The offer was made on Friday, following communication from the group’s leadership regarding a formal expression of interest (EOI)."
+    },
+    {
+      "title": "Hyatt Regency Gurgaon appoints Narinder Kumar as Executive Sous Chef",
+      "link": "https://www.hotelierindia.com/appointments/hyatt-regency-gurgaon-appoints-narinder-kumar-as-executive-sous-chef",
+      "source": "Hotelier India",
+      "region": "India",
+      "pubDate": "2026-12-20T01:00:00.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "The Fern Hotels adds 55-room Series by Marriott property in Rajkot",
+      "link": "https://www.hotelierindia.com/development/the-fern-hotels-adds-55-room-series-by-marriott-property-in-rajkot",
+      "source": "Hotelier India",
+      "region": "India",
+      "pubDate": "2026-12-19T23:30:00.000Z",
+      "snippet": ""
+    },
+    {
       "title": "How Hotel Groups Roll Out AI Agents Across a Portfolio: Lessons From Dextr AI's Work With a 50+ Property Chain",
       "link": "https://www.hospitalitynet.org/whitepaper/4136167/how-hotel-groups-roll-out-ai-agents-across-a-portfolio-lessons-from-dextr-ais-work-with-a-50-property-chain",
       "source": "Hospitality Net",
       "region": "Global",
       "pubDate": "2026-12-19T19:09:44.000Z",
       "snippet": "Dextr AI outlines a seven-step portfolio rollout framework based on a 50+ property chain deployment that generated $80K incremental revenue per property in two months, with 70%+ call containment."
-    },
-    {
-      "title": "The Business Traveller Advent Calendar, Day 19: Win a Stay at the Sheraton Grand London Park Lane",
-      "link": "https://www.businesstraveller.com/competitions/the-business-traveller-advent-calendar-day-19-win-a-stay-at-the-sheraton-grand-london-park-lane/",
-      "source": "Business Traveller",
-      "region": "Global",
-      "pubDate": "2026-12-19T09:00:00.000Z",
-      "snippet": "One lucky reader and a guest will enjoy a luxury Mayfair stay, including afternoon tea."
     },
     {
       "title": "UK’s oldest Indian restaurant, Veeraswamy, loses court battle with Crown Estate",
@@ -256,60 +312,12 @@
       "snippet": "Veeraswamy must leave its Regent Street premises after losing its case against landlord Crown Estate. The 1926 restaurant lost its lease after Crown Estate declined renewal to refurbish Victory House. Judge Alan Johns KC said redevelopment would provide offices and maximise rents for public spending."
     },
     {
-      "title": "US-based Cow Group submits acquisition offer for SpiceJet",
-      "link": "https://hospitality.economictimes.indiatimes.com/news/travel/us-based-cow-group-submits-acquisition-offer-for-spicejet/136868767",
+      "title": "IndiGo distances itself from Adani-Gangwal airline venture talks",
+      "link": "https://hospitality.economictimes.indiatimes.com/news/travel/indigo-distances-itself-from-adani-gangwal-airline-venture-talks/136868751",
       "source": "ET HospitalityWorld",
       "region": "India",
-      "pubDate": "2026-12-19T06:30:00.000Z",
-      "snippet": "Cow Group has offered to acquire SpiceJet, promising to finance its recovery and support global expansion. Sent to India’s Civil Aviation Ministry and DGCA on December 17, 2026, the proposal comes as the airline faces strain. Scheduled flights are paused through December 31, BSE suspended trading over delayed results, and market share fell to 1% in October 2026 from 6.7% in December 2014."
-    },
-    {
-      "title": "FLY91 offers 5% incentive on ancillary bookings",
-      "link": "https://travelbizmonitor.com/top-stories/fly91-offers-5-incentive-on-ancillary-bookings/",
-      "source": "TravelBiz Monitor",
-      "region": "India",
-      "pubDate": "2026-12-19T05:30:32.000Z",
-      "snippet": "Regional airline FLY91 has introduced a 5% incentive for travel partners on every eligible ancillary service sold through its B2B portal or API interface. The initiative aims to strengthen engagement with trade partners while providing travel agents with an additional revenue opportunity."
-    },
-    {
-      "title": "Abu Dhabi roadshow engages 870 Indian travel professionals",
-      "link": "https://travelbizmonitor.com/top-stories/abu-dhabi-roadshow-engages-870-indian-travel-professionals/",
-      "source": "TravelBiz Monitor",
-      "region": "India",
-      "pubDate": "2026-12-19T04:30:21.000Z",
-      "snippet": "The Department of Culture and Tourism – Abu Dhabi (DCT Abu Dhabi) brought together 29 tourism stakeholders and 870 Indian travel agents, tour operators and industry professionals through its recent Experience Abu Dhabi Roadshow. Held from November 16 to 20 across Delhi, Mumbai and Bengaluru, the initiative aimed to strengthen engagement with the Indian travel trade and expand destination awareness."
-    },
-    {
-      "title": "Sheraton Grand Chennai Resort & Spa to host beachfront Christmas Eve dinner at C Salt",
-      "link": "https://www.hotelierindia.com/operations/sheraton-grand-chennai-resort-spa-to-host-beachfront-christmas-eve-dinner-at-c-salt",
-      "source": "Hotelier India",
-      "region": "India",
-      "pubDate": "2026-12-19T02:30:00.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "Carnival’s 2027 Capex Target Jumps 60%, With Most Going Beyond New Ships",
-      "link": "https://skift.com/2026/12/18/carnivals-capex-target-goes-beyond-new-ships/",
-      "source": "Skift",
-      "region": "Global",
-      "pubDate": "2026-12-18T20:15:27.000Z",
-      "snippet": "Skift Take: Carnival's capital spending is headed back near pre-pandemic levels in 2027, but more of it will go to the fleet it already has. Carnival Corp. is ramping up renovations in the new year, with leadership betting that upgraded ships, new restaurants, and extra cabins have potential to generate even better returns than pricey new builds."
-    },
-    {
-      "title": "MGallery converts a high-altitude clinic in Davos and signs its first branded residences in Europe",
-      "link": "https://hospitality-on.com/en/hospitality/mgallery-converts-high-altitude-clinic-davos-and-signs-its-first-branded-residences",
-      "source": "Hospitality ON",
-      "region": "Global",
-      "pubDate": "2026-12-18T17:21:53.000Z",
-      "snippet": "MGallery Collection and the Swiss developer LIKA Group AG are transforming a former high-altitude clinic in Davos into a hotel and residential complex. The project, expected for winter 2030, will bring together 104 rooms and 39 residences, MGallery's first branded residences in Europe. It is also the brand's second ski address in the Alps after Valmorel."
-    },
-    {
-      "title": "Moustache Group Opens Fourth Property in Rishikesh with New Hostel in Tapovan",
-      "link": "https://hospitalitybizindia.com/news/moustache-group-opens-fourth-property-in-rishikesh-with-new-hostel-in-tapovan/",
-      "source": "HospitalityBiz India",
-      "region": "India",
-      "pubDate": "2026-12-18T07:22:09.000Z",
-      "snippet": "Moustache Group of Hotels has launched Moustache Hostel Tapovan, its fourth property in Rishikesh, strengthening the group’s presence in one of Uttarakhand’s busiest leisure and backpacking markets. Located in Tapovan, the new hostel brings Moustache’s community-led format a neighbourhood known for its cafés, yoga centres, adventure operators and easy access to some of Rishikesh’s most popular experiences."
+      "pubDate": "2026-12-19T05:30:00.000Z",
+      "snippet": "\"At the outset, we would like to state that the said news article pertains to reported talks by Mr. Rakesh Gangwal in his personal capacity as an independent shareholder of the Company and the Company is neither involved in nor a party to any such discussions,\" InterGlobe Aviation said."
     }
   ]
 }
