@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:59:18.955Z",
+  "generatedAt": "2026-12-22T23:31:46.406Z",
   "sources": [
     {
       "name": "Hotelier India",
@@ -106,7 +106,7 @@
       "kept": 4,
       "dropped": {
         "staff appointment": 1,
-        "too old": 5
+        "too old": 4
       },
       "error": null
     },
@@ -117,8 +117,8 @@
       "fetched": 100,
       "kept": 4,
       "dropped": {
-        "non-English": 1,
-        "too old": 3
+        "too old": 6,
+        "non-English": 1
       },
       "error": null
     },
@@ -137,9 +137,7 @@
       "ok": true,
       "fetched": 10,
       "kept": 4,
-      "dropped": {
-        "no usable body text": 1
-      },
+      "dropped": {},
       "error": null
     },
     {
@@ -158,8 +156,8 @@
       "fetched": 18,
       "kept": 4,
       "dropped": {
-        "non-English": 4,
-        "sponsored": 1
+        "non-English": 6,
+        "sponsored": 4
       },
       "error": null
     },
@@ -178,7 +176,7 @@
   "droppedItems": [
     {
       "source": "Travel Trade Journal",
-      "title": "Grand Resort Lagonissi appoints AVIAREPS India as Trade and PR representative",
+      "title": "Hyatt appoints Anshul Sharma as Communications Director for India & Southwest Asia",
       "reason": "staff appointment"
     },
     {
@@ -187,9 +185,29 @@
       "reason": "non-English"
     },
     {
-      "source": "Skift",
-      "title": "The 2027 Travel Megatrends: AI, Affordability and What’s Next",
-      "reason": "no usable body text"
+      "source": "Business Traveller",
+      "title": "Business Traveller Adventskalender, Tag 23: Gewinnen Sie ein privates Yacht-Erlebnis für zwei Personen in Singapur!",
+      "reason": "non-English"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "How Creativity Is Reshaping UK-Africa Relations",
+      "reason": "sponsored"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "So beruhigen Sie Ihre Nerven während des Festtagsstresses",
+      "reason": "non-English"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Neue Regeln: Darauf müssen sich Autofahrer 2027 auf Europas Straßen einstellen",
+      "reason": "non-English"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Umana Bali: Private Villa Living Above Melasti Beach",
+      "reason": "sponsored"
     },
     {
       "source": "Business Traveller",
@@ -208,12 +226,12 @@
     },
     {
       "source": "Business Traveller",
-      "title": "Luxushotels sehen sich immer ähnlicher – diese drei Marken machen es anders",
-      "reason": "non-English"
+      "title": "Celebrate the Holidays by the Coast at InterContinental Ras Al Khaimah Mina Al Arab Resort & Spa",
+      "reason": "sponsored"
     },
     {
       "source": "Business Traveller",
-      "title": "Business Traveller Adventskalender, Tag 21: Gewinnen Sie ein Winter-Set von Karo Kauer im Wert von 178 Euro!",
+      "title": "Luxushotels sehen sich immer ähnlicher – diese drei Marken machen es anders",
       "reason": "non-English"
     },
     {
@@ -224,52 +242,76 @@
   ],
   "items": [
     {
-      "title": "The Year Hotel AI Grows Up: Five Predictions for 2027",
-      "link": "https://www.hospitalitynet.org/opinion/4136192/the-year-hotel-ai-grows-up-five-predictions-for-2027",
+      "title": "A Christmas game for reservations teams: 4 minutes, 10 bookings, 9 rooms",
+      "link": "https://www.hospitalitynet.org/news/4136216/a-christmas-game-for-reservations-teams-4-minutes-10-bookings-9-rooms",
       "source": "Hospitality Net",
       "region": "Global",
-      "pubDate": "2026-12-21T21:13:05.000Z",
-      "snippet": "A Stayntouch executive predicts AI will move from pilot programs to core hotel operations in 2027, with data ownership, cybersecurity and human oversight emerging as the defining challenges."
+      "pubDate": "2026-12-22T21:40:04.000Z",
+      "snippet": "Lobby built a free browser game simulating a nearly full Alpine hotel reservation plan, letting reservations staff experience the puzzle of fitting ten bookings into nine rooms under time pressure."
     },
     {
-      "title": "Airbnb Is Looking to Strike Deals With Ticket Marketplaces",
-      "link": "https://skift.com/2026/12/21/airbnb-is-looking-to-strike-deals-with-ticket-marketplaces/",
+      "title": "The Trouble With Room Nights as a Measure of OTA Momentum",
+      "link": "https://skift.com/2026/12/22/the-trouble-with-room-nights-as-a-measure-of-ota-momentum/",
       "source": "Skift",
       "region": "Global",
-      "pubDate": "2026-12-21T17:47:19.000Z",
-      "snippet": "Skift Take: Airbnb wants to get to travelers before they start looking for somewhere to stay. Ticketing could give it a considerable head start. Two December job postings provide new details of Airbnb’s plans to sell tickets to concerts, sporting events, and festivals."
+      "pubDate": "2026-12-22T20:06:56.000Z",
+      "snippet": "Skift Take: An online travel agency could report record room nights while its consumer businesses are losing competitive relevance. Agentic AI could accelerate a trend that the industry's most closely watched performance metric does little to illuminate. Analysts and investors have for years focused on “room nights” as a key measure of online travel agency momentum."
     },
     {
-      "title": "Pilots' body seeks clearance of SpiceJet staff dues before restart",
-      "link": "https://hospitality.economictimes.indiatimes.com/news/travel/pilots-body-seeks-clearance-of-spicejet-staff-dues-before-restart/136924393",
+      "title": "SpiceJet skips parliamentary panel meet while MPs grill aviation ministry over crisis, shutdown rumours",
+      "link": "https://hospitality.economictimes.indiatimes.com/news/travel/spicejet-skips-parliamentary-panel-meet-while-mps-grill-aviation-ministry-over-crisis-shutdown-rumours/136952376",
       "source": "ET HospitalityWorld",
       "region": "India",
-      "pubDate": "2026-12-21T15:30:00.000Z",
-      "snippet": "In a letter to DGCA director general Vir Vikram Yadav, the Airline Pilots Association of India (ALPA-India) also sought an amendment in pilots' hiring and resignation-related rules that currently require a no-objection certificate from the employer prior to joining another carrier while requesting a written response or a meeting with the regulator to resolve the situation."
+      "pubDate": "2026-12-22T14:30:00.000Z",
+      "snippet": "SpiceJet missed a parliamentary committee meeting amid operational troubles and protests over unpaid salaries. MPs questioned the ministry about the airline’s crisis and response to workers. The ministry requested time to submit documents. Members raised concerns about airline concentration and shutdowns."
     },
     {
-      "title": "Booking.com launches year-end campaign for holidaymakers",
-      "link": "https://travelbizmonitor.com/top-stories/booking-com-launches-year-end-campaign-for-holidaymakers/",
-      "source": "TravelBiz Monitor",
-      "region": "India",
-      "pubDate": "2026-12-21T14:48:20.000Z",
-      "snippet": "Booking.com has launched its year-end campaign, ‘The Annual Unplug’, encouraging Indian travellers to take a break from their busy schedules and recharge before entering the new year. The campaign comes amid the festive season, wedding celebrations and year-end work commitments, positioning travel as an opportunity to disconnect from daily routines and reconnect with family, friends or themselves."
-    },
-    {
-      "title": "Slot reforms could reshape India’s aviation market",
-      "link": "https://travelbizmonitor.com/top-stories/slot-reforms-could-reshape-indias-aviation-market/",
-      "source": "TravelBiz Monitor",
-      "region": "India",
-      "pubDate": "2026-12-21T14:46:49.000Z",
-      "snippet": "The government’s proposal to reserve up to 5 % of take-off and landing slots at busy airports for new airlines could reshape access to limited airport capacity and lower entry barriers in India’s highly concentrated aviation market, according to a report by brokerage firm Jefferies."
-    },
-    {
-      "title": "Gencom acquires Sheraton Grand Chicago Riverwalk",
-      "link": "https://www.hoteldive.com/news/gencom-acquires-sheraton-grand-chicago-riverwalk/886397/",
+      "title": "121.46M Americans expected to travel over year-end holiday period: AAA",
+      "link": "https://www.hoteldive.com/news/aaa-holiday-travel-forecast-2026/886544/",
       "source": "Hotel Dive",
       "region": "Global",
-      "pubDate": "2026-12-21T14:40:00.000Z",
-      "snippet": "” Gencom plans to reimagine Sheraton Grand Chicago Riverwalk “by pairing strategic capital with operating expertise and design vision,” per the release."
+      "pubDate": "2026-12-22T14:11:50.000Z",
+      "snippet": "While the number of domestic year-end holiday travelers is “leveling off” after two record years, the period will remain “steadily busy,” per AAA Travel VP Stacey Barber. The number of Americans traveling this holiday period is expected to be relatively in line with 2024 and 2025, which saw a record 119.7 million travelers and 121.52 million travelers, respectively, per AAA."
+    },
+    {
+      "title": "US Congress passes SAFEGUARDS Act to reinvest passenger security fees in airport infrastructure",
+      "link": "https://www.traveldailynews.com/associations/us-airport-security-fees-safeguards-act/",
+      "source": "Travel Daily News",
+      "region": "Global",
+      "pubDate": "2026-12-22T13:32:41.000Z",
+      "snippet": "WASHINGTON – The US Congress has approved bipartisan legislation to redirect airport security fees towards modernising the country’s aviation security infrastructure. The SAFEGUARDS Act (H.R. 8770) advances a key legislative priority of the U.S. Travel Association . The legislation now awaits President Donald Trump’s signature."
+    },
+    {
+      "title": "TAFI Gujarat’s Stakeholders Showcase Meet records biggest-ever edition",
+      "link": "https://travelbizmonitor.com/top-stories/tafi-gujarats-stakeholders-showcase-meet-records-biggest-ever-edition/",
+      "source": "TravelBiz Monitor",
+      "region": "India",
+      "pubDate": "2026-12-22T10:54:07.000Z",
+      "snippet": "The third edition of the TAFI Gujarat Chapter’s Stakeholders Showcase Meet witnessed its biggest-ever participation, bringing together 110 exhibitors across 150 stalls at Ahmedabad’s YMCA Club. The two-day event recorded an impressive footfall of 1,400 visitors on Day 1, with strong participation continuing on the second day."
+    },
+    {
+      "title": "Mumbai airport’s international flight shift to Navi Mumbai to be fair, transparent, says Civil Aviation Minister",
+      "link": "https://travelbizmonitor.com/top-stories/mumbai-airports-international-flight-shift-to-navi-mumbai-to-be-fair-transparent-says-civil-aviation-minister/",
+      "source": "TravelBiz Monitor",
+      "region": "India",
+      "pubDate": "2026-12-22T10:42:09.000Z",
+      "snippet": "The Minister in a written reply in the Rajya Sabha said 91% of CSMIA’s existing traffic capacity will remain unaffected during Phase-I redevelopment of Terminal 1 and historic airline slots will be protected."
+    },
+    {
+      "title": "Langham Hospitality Group debuts in Thailand with The Langham, Custom House, Bangkok",
+      "link": "https://traveltradejournal.com/langham-hospitality-group-debuts-in-thailand-with-the-langham-custom-house-bangkok/",
+      "source": "Travel Trade Journal",
+      "region": "India",
+      "pubDate": "2026-12-22T04:07:24.000Z",
+      "snippet": "Langham Hospitality Group (LHG) has announced the opening of The Langham, Custom House, Bangkok, marking its debut in Thailand. The 75-room luxury hotel welcomed its first guests on December 20, 2026, following an extensive restoration and conservation programme that transformed one of Bangkok’s historic riverside landmarks into a luxury hospitality destination."
+    },
+    {
+      "title": "Embassy REIT, Hilton to bring India’s first Waldorf Astoria to Bengaluru in 2027",
+      "link": "https://hospitalitybizindia.com/news-track/embassy-reit-hilton-to-bring-indias-first-waldorf-astoria-to-bengaluru-in-2027/",
+      "source": "HospitalityBiz India",
+      "region": "India",
+      "pubDate": "2026-12-22T02:57:04.000Z",
+      "snippet": "Embassy Office Parks REIT and Hilton have signed an agreement to develop India’s first Waldorf Astoria hotel at Embassy ONE on Bellary Road in Bengaluru, with the property expected to open in 2027. The 230-room hotel will mark the debut of Hilton’s luxury brand in the Indian market."
     },
     {
       "title": "Fifty years of setting benchmarks: Anil Chadha on Legacy, Leadership and the Road Ahead",
@@ -278,30 +320,6 @@
       "region": "India",
       "pubDate": "2026-12-21T11:22:34.000Z",
       "snippet": ""
-    },
-    {
-      "title": "Anantara Jewel Bagh Jaipur appoints Rahul Nama as General Manager",
-      "link": "https://www.hotelierindia.com/appointments/anantara-jewel-bagh-jaipur-appoints-rahul-nama-as-general-manager",
-      "source": "Hotelier India",
-      "region": "India",
-      "pubDate": "2026-12-21T11:09:02.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "Celebrate the Holidays by the Coast at InterContinental Ras Al Khaimah Mina Al Arab Resort & Spa",
-      "link": "https://www.businesstraveller.com/news/holiday-by-the-coast-at-intercontinental-ras-al-khaimah/",
-      "source": "Business Traveller",
-      "region": "Global",
-      "pubDate": "2026-12-21T10:41:31.000Z",
-      "snippet": "Beachfront dining, festive takeaways and a New Year’s Eve gala headline the season at InterContinental Ras Al Khaimah Mina Al Arab Resort & Spa."
-    },
-    {
-      "title": "NGT appoints six-member panel to inspect proposed 106-room hotel near Kaziranga",
-      "link": "https://hospitalitybizindia.com/news-track/ngt-appoints-six-member-panel-to-inspect-proposed-106-room-hotel-near-kaziranga/",
-      "source": "HospitalityBiz India",
-      "region": "India",
-      "pubDate": "2026-12-21T08:11:30.000Z",
-      "snippet": "The National Green Tribunal (NGT) has directed a six-member joint committee to inspect a proposed 106-room five-star hotel near Kaziranga National Park and Tiger Reserve in Assam, following allegations of construction without mandatory environmental clearance."
     }
   ]
 }
