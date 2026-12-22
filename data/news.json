@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:54:55.631Z",
+  "generatedAt": "2026-12-22T00:59:18.955Z",
   "sources": [
     {
       "name": "Hotelier India",
@@ -84,9 +84,7 @@
       "ok": true,
       "fetched": 10,
       "kept": 4,
-      "dropped": {
-        "body reads as a list of headlines": 1
-      },
+      "dropped": {},
       "error": null
     },
     {
@@ -108,7 +106,7 @@
       "kept": 4,
       "dropped": {
         "staff appointment": 1,
-        "too old": 4
+        "too old": 5
       },
       "error": null
     },
@@ -119,7 +117,8 @@
       "fetched": 100,
       "kept": 4,
       "dropped": {
-        "non-English": 2
+        "non-English": 1,
+        "too old": 3
       },
       "error": null
     },
@@ -159,8 +158,8 @@
       "fetched": 18,
       "kept": 4,
       "dropped": {
-        "non-English": 5,
-        "no usable body text": 1
+        "non-English": 4,
+        "sponsored": 1
       },
       "error": null
     },
@@ -178,19 +177,9 @@
   ],
   "droppedItems": [
     {
-      "source": "TravelBiz Monitor",
-      "title": "Brand USA welcomes 5 new members to its Board",
-      "reason": "body reads as a list of headlines"
-    },
-    {
       "source": "Travel Trade Journal",
       "title": "Grand Resort Lagonissi appoints AVIAREPS India as Trade and PR representative",
       "reason": "staff appointment"
-    },
-    {
-      "source": "Hospitality ON",
-      "title": "Aman announces its first hotel in Rome, its third Italian address",
-      "reason": "non-English"
     },
     {
       "source": "Hospitality ON",
@@ -204,32 +193,27 @@
     },
     {
       "source": "Business Traveller",
-      "title": "Business Traveller Adventskalender, Tag 20: Gewinnen Sie eine Auszeit im Capovaticano Resort Thalasso Spa",
+      "title": "Business Traveller Adventskalender, Tag 22: Gewinnen Sie ein Reise- und Loungewear-Set von Karo Kauer im Wert von über 198 Euro!",
       "reason": "non-English"
     },
     {
       "source": "Business Traveller",
-      "title": "Pocket Vision: Compact Camera Gadgets for Your Next Travel Vlog",
-      "reason": "no usable body text"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Business Traveller Adventskalender, Tag 19: Gewinnen Sie eine private Mallorca-Bootstour",
+      "title": "Neue Einreiseregeln weltweit: Das hat sich aktuell geändert",
       "reason": "non-English"
     },
     {
       "source": "Business Traveller",
-      "title": "EU kündigt Reise-App zur Grenzentlastung an – leider zu spät für die Feiertage",
+      "title": "Nigeria’s Industrial Powerhouse: Why Investors Are Betting Big On The Lekki Economic Zone",
+      "reason": "sponsored"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Luxushotels sehen sich immer ähnlicher – diese drei Marken machen es anders",
       "reason": "non-English"
     },
     {
       "source": "Business Traveller",
-      "title": "Asiana Airlines absolviert ihren letzten Flug: Was passiert mit Passagiermeilen und Buchungen?",
-      "reason": "non-English"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Naher Osten: Airlines setzen Flüge nach Riad weiter aus",
+      "title": "Business Traveller Adventskalender, Tag 21: Gewinnen Sie ein Winter-Set von Karo Kauer im Wert von 178 Euro!",
       "reason": "non-English"
     },
     {
@@ -240,84 +224,84 @@
   ],
   "items": [
     {
-      "title": "The Business Traveller Advent Calendar, Day 20: Win a Stay at Stanwell House Hotel, UK, Including a Three-Course Dinner",
-      "link": "https://www.businesstraveller.com/news/win-a-stay-at-stanwell-house-hotel-including-a-three-course-dinner/",
-      "source": "Business Traveller",
-      "region": "Global",
-      "pubDate": "2026-12-20T09:00:00.000Z",
-      "snippet": "We've teamed up with Stanwell House Hotel to offer a one-night stay for a lucky reader and a guest, with dinner and breakfast included."
-    },
-    {
-      "title": "Onboard the Madaraka Express: A $92 Flat-Bed Safari Train from Nairobi to Mombasa",
-      "link": "https://www.businesstraveller.com/destinations/onboard-the-madaraka-express-a-92-flat-bed-safari-train-from-nairobi-to-mombasa/",
-      "source": "Business Traveller",
-      "region": "Global",
-      "pubDate": "2026-12-20T09:00:00.000Z",
-      "snippet": "Experience Kenya’s savannah scenery during a premium escape on the Madaraka Express."
-    },
-    {
-      "title": "Restaurant Review: Fitzgerald’s, London – an Irish-American Steakhouse in the City",
-      "link": "https://www.businesstraveller.com/tried-tested/restaurant-review-fitzgeralds-london-an-irish-american-steakhouse-in-the-city/",
-      "source": "Business Traveller",
-      "region": "Global",
-      "pubDate": "2026-12-20T09:00:00.000Z",
-      "snippet": "From Kentucky to Kildare via Liverpool Street: our verdict on this sophisticated horse-racing-themed restaurant in the heart of London."
-    },
-    {
-      "title": "Air India revises international check-in deadline Mumbai",
-      "link": "https://travelbizmonitor.com/top-stories/air-india-revises-international-check-in-deadline-mumbai/",
-      "source": "TravelBiz Monitor",
-      "region": "India",
-      "pubDate": "2026-12-20T05:30:33.000Z",
-      "snippet": "Air India has announced that check-in counters for all international flights departing from Mumbai’s Chhatrapati Shivaji Maharaj International Airport will close 75 minutes before scheduled departure, instead of the existing 60-minute deadline. The revised rule will come into effect from December 21, 2026."
-    },
-    {
-      "title": "Cow Group submits acquisition offer for SpiceJet",
-      "link": "https://travelbizmonitor.com/top-stories/cow-group-submits-acquisition-offer-for-spicejet/",
-      "source": "TravelBiz Monitor",
-      "region": "India",
-      "pubDate": "2026-12-20T04:30:59.000Z",
-      "snippet": "US-based Cow Group has submitted an offer for the strategic acquisition of financially troubled SpiceJet, introducing a potential new development in the airline’s ongoing financial crisis. The offer was made on Friday, following communication from the group’s leadership regarding a formal expression of interest (EOI)."
-    },
-    {
-      "title": "Hyatt Regency Gurgaon appoints Narinder Kumar as Executive Sous Chef",
-      "link": "https://www.hotelierindia.com/appointments/hyatt-regency-gurgaon-appoints-narinder-kumar-as-executive-sous-chef",
-      "source": "Hotelier India",
-      "region": "India",
-      "pubDate": "2026-12-20T01:00:00.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "The Fern Hotels adds 55-room Series by Marriott property in Rajkot",
-      "link": "https://www.hotelierindia.com/development/the-fern-hotels-adds-55-room-series-by-marriott-property-in-rajkot",
-      "source": "Hotelier India",
-      "region": "India",
-      "pubDate": "2026-12-19T23:30:00.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "How Hotel Groups Roll Out AI Agents Across a Portfolio: Lessons From Dextr AI's Work With a 50+ Property Chain",
-      "link": "https://www.hospitalitynet.org/whitepaper/4136167/how-hotel-groups-roll-out-ai-agents-across-a-portfolio-lessons-from-dextr-ais-work-with-a-50-property-chain",
+      "title": "The Year Hotel AI Grows Up: Five Predictions for 2027",
+      "link": "https://www.hospitalitynet.org/opinion/4136192/the-year-hotel-ai-grows-up-five-predictions-for-2027",
       "source": "Hospitality Net",
       "region": "Global",
-      "pubDate": "2026-12-19T19:09:44.000Z",
-      "snippet": "Dextr AI outlines a seven-step portfolio rollout framework based on a 50+ property chain deployment that generated $80K incremental revenue per property in two months, with 70%+ call containment."
+      "pubDate": "2026-12-21T21:13:05.000Z",
+      "snippet": "A Stayntouch executive predicts AI will move from pilot programs to core hotel operations in 2027, with data ownership, cybersecurity and human oversight emerging as the defining challenges."
     },
     {
-      "title": "UK’s oldest Indian restaurant, Veeraswamy, loses court battle with Crown Estate",
-      "link": "https://hospitality.economictimes.indiatimes.com/news/restaurants/uks-oldest-indian-restaurant-veeraswamy-loses-court-battle-with-crown-estate/136868828",
-      "source": "ET HospitalityWorld",
-      "region": "India",
-      "pubDate": "2026-12-19T07:30:00.000Z",
-      "snippet": "Veeraswamy must leave its Regent Street premises after losing its case against landlord Crown Estate. The 1926 restaurant lost its lease after Crown Estate declined renewal to refurbish Victory House. Judge Alan Johns KC said redevelopment would provide offices and maximise rents for public spending."
+      "title": "Airbnb Is Looking to Strike Deals With Ticket Marketplaces",
+      "link": "https://skift.com/2026/12/21/airbnb-is-looking-to-strike-deals-with-ticket-marketplaces/",
+      "source": "Skift",
+      "region": "Global",
+      "pubDate": "2026-12-21T17:47:19.000Z",
+      "snippet": "Skift Take: Airbnb wants to get to travelers before they start looking for somewhere to stay. Ticketing could give it a considerable head start. Two December job postings provide new details of Airbnb’s plans to sell tickets to concerts, sporting events, and festivals."
     },
     {
-      "title": "IndiGo distances itself from Adani-Gangwal airline venture talks",
-      "link": "https://hospitality.economictimes.indiatimes.com/news/travel/indigo-distances-itself-from-adani-gangwal-airline-venture-talks/136868751",
+      "title": "Pilots' body seeks clearance of SpiceJet staff dues before restart",
+      "link": "https://hospitality.economictimes.indiatimes.com/news/travel/pilots-body-seeks-clearance-of-spicejet-staff-dues-before-restart/136924393",
       "source": "ET HospitalityWorld",
       "region": "India",
-      "pubDate": "2026-12-19T05:30:00.000Z",
-      "snippet": "\"At the outset, we would like to state that the said news article pertains to reported talks by Mr. Rakesh Gangwal in his personal capacity as an independent shareholder of the Company and the Company is neither involved in nor a party to any such discussions,\" InterGlobe Aviation said."
+      "pubDate": "2026-12-21T15:30:00.000Z",
+      "snippet": "In a letter to DGCA director general Vir Vikram Yadav, the Airline Pilots Association of India (ALPA-India) also sought an amendment in pilots' hiring and resignation-related rules that currently require a no-objection certificate from the employer prior to joining another carrier while requesting a written response or a meeting with the regulator to resolve the situation."
+    },
+    {
+      "title": "Booking.com launches year-end campaign for holidaymakers",
+      "link": "https://travelbizmonitor.com/top-stories/booking-com-launches-year-end-campaign-for-holidaymakers/",
+      "source": "TravelBiz Monitor",
+      "region": "India",
+      "pubDate": "2026-12-21T14:48:20.000Z",
+      "snippet": "Booking.com has launched its year-end campaign, ‘The Annual Unplug’, encouraging Indian travellers to take a break from their busy schedules and recharge before entering the new year. The campaign comes amid the festive season, wedding celebrations and year-end work commitments, positioning travel as an opportunity to disconnect from daily routines and reconnect with family, friends or themselves."
+    },
+    {
+      "title": "Slot reforms could reshape India’s aviation market",
+      "link": "https://travelbizmonitor.com/top-stories/slot-reforms-could-reshape-indias-aviation-market/",
+      "source": "TravelBiz Monitor",
+      "region": "India",
+      "pubDate": "2026-12-21T14:46:49.000Z",
+      "snippet": "The government’s proposal to reserve up to 5 % of take-off and landing slots at busy airports for new airlines could reshape access to limited airport capacity and lower entry barriers in India’s highly concentrated aviation market, according to a report by brokerage firm Jefferies."
+    },
+    {
+      "title": "Gencom acquires Sheraton Grand Chicago Riverwalk",
+      "link": "https://www.hoteldive.com/news/gencom-acquires-sheraton-grand-chicago-riverwalk/886397/",
+      "source": "Hotel Dive",
+      "region": "Global",
+      "pubDate": "2026-12-21T14:40:00.000Z",
+      "snippet": "” Gencom plans to reimagine Sheraton Grand Chicago Riverwalk “by pairing strategic capital with operating expertise and design vision,” per the release."
+    },
+    {
+      "title": "Fifty years of setting benchmarks: Anil Chadha on Legacy, Leadership and the Road Ahead",
+      "link": "https://www.hotelierindia.com/leadership/fifty-years-of-setting-benchmarks-anil-chadha-on-legacy-leadership-and-the-road-ahead",
+      "source": "Hotelier India",
+      "region": "India",
+      "pubDate": "2026-12-21T11:22:34.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Anantara Jewel Bagh Jaipur appoints Rahul Nama as General Manager",
+      "link": "https://www.hotelierindia.com/appointments/anantara-jewel-bagh-jaipur-appoints-rahul-nama-as-general-manager",
+      "source": "Hotelier India",
+      "region": "India",
+      "pubDate": "2026-12-21T11:09:02.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Celebrate the Holidays by the Coast at InterContinental Ras Al Khaimah Mina Al Arab Resort & Spa",
+      "link": "https://www.businesstraveller.com/news/holiday-by-the-coast-at-intercontinental-ras-al-khaimah/",
+      "source": "Business Traveller",
+      "region": "Global",
+      "pubDate": "2026-12-21T10:41:31.000Z",
+      "snippet": "Beachfront dining, festive takeaways and a New Year’s Eve gala headline the season at InterContinental Ras Al Khaimah Mina Al Arab Resort & Spa."
+    },
+    {
+      "title": "NGT appoints six-member panel to inspect proposed 106-room hotel near Kaziranga",
+      "link": "https://hospitalitybizindia.com/news-track/ngt-appoints-six-member-panel-to-inspect-proposed-106-room-hotel-near-kaziranga/",
+      "source": "HospitalityBiz India",
+      "region": "India",
+      "pubDate": "2026-12-21T08:11:30.000Z",
+      "snippet": "The National Green Tribunal (NGT) has directed a six-member joint committee to inspect a proposed 106-room five-star hotel near Kaziranga National Park and Tiger Reserve in Assam, following allegations of construction without mandatory environmental clearance."
     }
   ]
 }

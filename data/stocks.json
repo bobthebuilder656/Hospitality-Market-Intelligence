@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:54:55.856Z",
+  "generatedAt": "2026-12-22T00:59:19.122Z",
   "quotes": [
     {
       "id": "indian-hotels",
@@ -9,9 +9,9 @@
       "domain": "tajhotels.com",
       "exchange": "NSE",
       "currency": "INR",
-      "price": 904.7,
-      "change": 12.400012207031295,
-      "changePercent": 1.3896685393554373,
+      "price": 895.85,
+      "change": 3.5500122070312727,
+      "changePercent": 0.39784963079646996,
       "trend": [
         903.8499755859375,
         920.25,
@@ -23,7 +23,7 @@
       ],
       "weekLow52": 565,
       "weekHigh52": 934.1,
-      "asOf": "2026-12-18T10:09:20.000Z"
+      "asOf": "2026-12-21T10:09:02.000Z"
     },
     {
       "id": "eih",
@@ -33,9 +33,9 @@
       "domain": "oberoihotels.com",
       "exchange": "NSE",
       "currency": "INR",
-      "price": 365,
-      "change": -0.100006103515625,
-      "changePercent": -0.027391427511307846,
+      "price": 361.45,
+      "change": -3.6500061035156364,
+      "changePercent": -0.9997277574629133,
       "trend": [
         356.3500061035156,
         363.1499938964844,
@@ -47,7 +47,7 @@
       ],
       "weekLow52": 271.15,
       "weekHigh52": 393.3,
-      "asOf": "2026-12-18T10:00:04.000Z"
+      "asOf": "2026-12-21T10:00:03.000Z"
     },
     {
       "id": "lemon-tree",
@@ -57,9 +57,9 @@
       "domain": "lemontreehotels.com",
       "exchange": "NSE",
       "currency": "INR",
-      "price": 122.1,
-      "change": -0.9199966430664119,
-      "changePercent": -0.7478431703552353,
+      "price": 116.45,
+      "change": -6.569996643066403,
+      "changePercent": -5.340592442161068,
       "trend": [
         123.58000183105469,
         124.12000274658203,
@@ -71,7 +71,7 @@
       ],
       "weekLow52": 99.61,
       "weekHigh52": 166.5,
-      "asOf": "2026-12-18T09:59:57.000Z"
+      "asOf": "2026-12-21T09:59:54.000Z"
     },
     {
       "id": "chalet",
@@ -81,9 +81,9 @@
       "domain": "chalethotels.com",
       "exchange": "NSE",
       "currency": "INR",
-      "price": 919,
-      "change": 8.4000244140625,
-      "changePercent": 0.9224714077833566,
+      "price": 918.95,
+      "change": 8.350024414062545,
+      "changePercent": 0.9169805225054627,
       "trend": [
         885.9000244140625,
         877.7999877929688,
@@ -95,7 +95,7 @@
       ],
       "weekLow52": 691.35,
       "weekHigh52": 939.95,
-      "asOf": "2026-12-18T10:00:00.000Z"
+      "asOf": "2026-12-21T10:00:05.000Z"
     },
     {
       "id": "itc-hotels",
@@ -105,9 +105,9 @@
       "domain": "itchotels.com",
       "exchange": "NSE",
       "currency": "INR",
-      "price": 198.75,
-      "change": -6.1100006103515625,
-      "changePercent": -2.982524940031082,
+      "price": 200.59,
+      "change": -4.270000610351559,
+      "changePercent": -2.084350579727469,
       "trend": [
         202.64999389648438,
         202.66000366210938,
@@ -119,7 +119,7 @@
       ],
       "weekLow52": 137.3,
       "weekHigh52": 207.35,
-      "asOf": "2026-12-18T10:00:00.000Z"
+      "asOf": "2026-12-21T10:00:03.000Z"
     },
     {
       "id": "samhi",
@@ -129,9 +129,9 @@
       "domain": "samhi.co.in",
       "exchange": "NSE",
       "currency": "INR",
-      "price": 156.1,
-      "change": -2.629995727539068,
-      "changePercent": -1.6568990098465515,
+      "price": 152.94,
+      "change": -5.789995727539065,
+      "changePercent": -3.6477010542340245,
       "trend": [
         159.4199981689453,
         160.3699951171875,
@@ -143,7 +143,7 @@
       ],
       "weekLow52": 127,
       "weekHigh52": 203.09,
-      "asOf": "2026-12-18T10:00:00.000Z"
+      "asOf": "2026-12-21T10:00:01.000Z"
     },
     {
       "id": "juniper",
@@ -153,9 +153,9 @@
       "domain": "juniperhotels.com",
       "exchange": "NSE",
       "currency": "INR",
-      "price": 219,
-      "change": -4.1999969482421875,
-      "changePercent": -1.881719088560796,
+      "price": 218.21,
+      "change": -4.9899969482421795,
+      "changePercent": -2.235661745729911,
       "trend": [
         197.25999450683594,
         198.33999633789062,
@@ -167,7 +167,7 @@
       ],
       "weekLow52": 188.5,
       "weekHigh52": 275,
-      "asOf": "2026-12-18T09:59:57.000Z"
+      "asOf": "2026-12-21T10:00:04.000Z"
     },
     {
       "id": "mahindra-holidays",
@@ -177,9 +177,9 @@
       "domain": "clubmahindra.com",
       "exchange": "NSE",
       "currency": "INR",
-      "price": 183.9,
-      "change": 0.7300018310546932,
-      "changePercent": 0.3985378819414422,
+      "price": 182.85,
+      "change": -0.3199981689453182,
+      "changePercent": -0.17470009943995882,
       "trend": [
         187,
         185.80999755859375,
@@ -191,7 +191,7 @@
       ],
       "weekLow52": 177.85,
       "weekHigh52": 319.95,
-      "asOf": "2026-12-18T09:59:57.000Z"
+      "asOf": "2026-12-21T09:59:55.000Z"
     },
     {
       "id": "royal-orchid",
@@ -201,9 +201,9 @@
       "domain": "royalorchidhotels.com",
       "exchange": "NSE",
       "currency": "INR",
-      "price": 290,
-      "change": -2.350006103515625,
-      "changePercent": -0.8038330954176659,
+      "price": 287.35,
+      "change": -5.000006103515602,
+      "changePercent": -1.7102808274767727,
       "trend": [
         296.70001220703125,
         298.25,
@@ -215,7 +215,7 @@
       ],
       "weekLow52": 260.6,
       "weekHigh52": 420.5,
-      "asOf": "2026-12-18T09:59:53.000Z"
+      "asOf": "2026-12-21T10:00:04.000Z"
     },
     {
       "id": "jubilant-foodworks",
@@ -225,9 +225,9 @@
       "domain": "dominos.co.in",
       "exchange": "NSE",
       "currency": "INR",
-      "price": 429.4,
-      "change": 2.3999999999999773,
-      "changePercent": 0.5620608899297371,
+      "price": 430,
+      "change": 3,
+      "changePercent": 0.702576112412178,
       "trend": [
         405.04998779296875,
         415,
@@ -239,7 +239,7 @@
       ],
       "weekLow52": 397.3,
       "weekHigh52": 577.45,
-      "asOf": "2026-12-18T10:09:20.000Z"
+      "asOf": "2026-12-21T10:09:02.000Z"
     },
     {
       "id": "westlife",
@@ -249,9 +249,9 @@
       "domain": "westlife.in",
       "exchange": "NSE",
       "currency": "INR",
-      "price": 570.1,
-      "change": -21.999975585937477,
-      "changePercent": -3.7155846129138026,
+      "price": 579.05,
+      "change": -13.049975585937545,
+      "changePercent": -2.2040155588629085,
       "trend": [
         618.5499877929688,
         630.8499755859375,
@@ -263,7 +263,7 @@
       ],
       "weekLow52": 398.4,
       "weekHigh52": 723.6,
-      "asOf": "2026-12-18T09:59:56.000Z"
+      "asOf": "2026-12-21T09:59:46.000Z"
     },
     {
       "id": "devyani",
@@ -273,9 +273,9 @@
       "domain": "devyaniinternational.com",
       "exchange": "NSE",
       "currency": "INR",
-      "price": 127.46,
-      "change": 3.0700006103515562,
-      "changePercent": 2.468044557774182,
+      "price": 123.7,
+      "change": -0.6899993896484347,
+      "changePercent": -0.554706482059727,
       "trend": [
         124.91999816894531,
         128.2899932861328,
@@ -287,7 +287,7 @@
       ],
       "weekLow52": 91.55,
       "weekHigh52": 159.66,
-      "asOf": "2026-12-18T09:59:58.000Z"
+      "asOf": "2026-12-21T10:00:04.000Z"
     },
     {
       "id": "sapphire-foods",
@@ -297,9 +297,9 @@
       "domain": "sapphirefoods.in",
       "exchange": "NSE",
       "currency": "INR",
-      "price": 205,
-      "change": 3.2700042724609375,
-      "changePercent": 1.6209806879079482,
+      "price": 200.05,
+      "change": -1.6799957275390511,
+      "changePercent": -0.8327942116293354,
       "trend": [
         202.1199951171875,
         211.82000732421875,
@@ -311,7 +311,7 @@
       ],
       "weekLow52": 139.91,
       "weekHigh52": 265.4,
-      "asOf": "2026-12-18T10:00:02.000Z"
+      "asOf": "2026-12-21T09:59:59.000Z"
     },
     {
       "id": "restaurant-brands-asia",
@@ -321,9 +321,9 @@
       "domain": "burgerking.in",
       "exchange": "NSE",
       "currency": "INR",
-      "price": 93.31,
-      "change": -1.6300024414062477,
-      "changePercent": -1.7168763424166016,
+      "price": 91.92,
+      "change": -3.0200024414062483,
+      "changePercent": -3.18095888323796,
       "trend": [
         95.88999938964844,
         95.44999694824219,
@@ -335,7 +335,7 @@
       ],
       "weekLow52": 57.15,
       "weekHigh52": 111.15,
-      "asOf": "2026-12-18T10:00:01.000Z"
+      "asOf": "2026-12-21T10:00:01.000Z"
     },
     {
       "id": "speciality-restaurants",
@@ -345,9 +345,9 @@
       "domain": "specialityrestaurants.in",
       "exchange": "NSE",
       "currency": "INR",
-      "price": 127,
-      "change": -2.899993896484375,
-      "changePercent": -2.2324819343681748,
+      "price": 125.54,
+      "change": -4.359993896484369,
+      "changePercent": -3.3564234806344886,
       "trend": [
         132.74000549316406,
         132.9600067138672,
@@ -359,7 +359,7 @@
       ],
       "weekLow52": 82.7,
       "weekHigh52": 167.46,
-      "asOf": "2026-12-18T09:59:44.000Z"
+      "asOf": "2026-12-21T09:59:35.000Z"
     },
     {
       "id": "makemytrip",
@@ -369,21 +369,21 @@
       "domain": "makemytrip.com",
       "exchange": "NasdaqGS",
       "currency": "USD",
-      "price": 56.45,
-      "change": 0.04000015258789347,
-      "changePercent": 0.07090968391436457,
+      "price": 56.18,
+      "change": -0.2700007629394534,
+      "changePercent": -0.47830072504926213,
       "trend": [
-        53.189998626708984,
         60.20000076293945,
         57.20000076293945,
         55.400001525878906,
         55.2400016784668,
         56.40999984741211,
-        56.45000076293945
+        56.45000076293945,
+        56.18000030517578
       ],
       "weekLow52": 32.67,
       "weekHigh52": 86.94,
-      "asOf": "2026-12-18T21:00:01.000Z"
+      "asOf": "2026-12-21T21:00:01.000Z"
     },
     {
       "id": "easemytrip",
@@ -393,9 +393,9 @@
       "domain": "easemytrip.com",
       "exchange": "NSE",
       "currency": "INR",
-      "price": 6.18,
-      "change": -0.1000002098083499,
-      "changePercent": -1.5923599755962692,
+      "price": 6.2,
+      "change": -0.08000020980834943,
+      "changePercent": -1.273888648656444,
       "trend": [
         5.869999885559082,
         5.829999923706055,
@@ -407,7 +407,7 @@
       ],
       "weekLow52": 5.1,
       "weekHigh52": 10.6,
-      "asOf": "2026-12-18T10:00:03.000Z"
+      "asOf": "2026-12-21T10:00:02.000Z"
     },
     {
       "id": "ixigo",
@@ -417,9 +417,9 @@
       "domain": "ixigo.com",
       "exchange": "NSE",
       "currency": "INR",
-      "price": 160.5,
-      "change": 6.5500030517578125,
-      "changePercent": 4.25463019265919,
+      "price": 158.01,
+      "change": 4.060003051757803,
+      "changePercent": 2.637221911165592,
       "trend": [
         158.22999572753906,
         156.1199951171875,
@@ -431,7 +431,7 @@
       ],
       "weekLow52": 136.35,
       "weekHigh52": 274.1,
-      "asOf": "2026-12-18T09:59:56.000Z"
+      "asOf": "2026-12-21T10:00:04.000Z"
     },
     {
       "id": "yatra",
@@ -441,9 +441,9 @@
       "domain": "yatra.com",
       "exchange": "NSE",
       "currency": "INR",
-      "price": 101.5,
-      "change": -0.37000274658203125,
-      "changePercent": -0.3632106965801036,
+      "price": 102.03,
+      "change": 0.1599972534179699,
+      "changePercent": 0.15706022293529207,
       "trend": [
         95.9000015258789,
         97.55999755859375,
@@ -455,7 +455,7 @@
       ],
       "weekLow52": 68.01,
       "weekHigh52": 191,
-      "asOf": "2026-12-18T09:59:53.000Z"
+      "asOf": "2026-12-21T09:59:56.000Z"
     }
   ]
 }
