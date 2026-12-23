@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:31:46.406Z",
+  "generatedAt": "2026-12-23T23:29:51.572Z",
   "sources": [
     {
       "name": "Hotelier India",
@@ -75,7 +75,9 @@
       "ok": true,
       "fetched": 10,
       "kept": 4,
-      "dropped": {},
+      "dropped": {
+        "too old": 1
+      },
       "error": null
     },
     {
@@ -105,8 +107,8 @@
       "fetched": 10,
       "kept": 4,
       "dropped": {
-        "staff appointment": 1,
-        "too old": 4
+        "staff appointment": 3,
+        "too old": 3
       },
       "error": null
     },
@@ -117,8 +119,7 @@
       "fetched": 100,
       "kept": 4,
       "dropped": {
-        "too old": 6,
-        "non-English": 1
+        "too old": 8
       },
       "error": null
     },
@@ -156,8 +157,8 @@
       "fetched": 18,
       "kept": 4,
       "dropped": {
-        "non-English": 6,
-        "sponsored": 4
+        "non-English": 7,
+        "sponsored": 2
       },
       "error": null
     },
@@ -176,12 +177,42 @@
   "droppedItems": [
     {
       "source": "Travel Trade Journal",
+      "title": "Browns Hotels and Resorts appoints Global Destinations as India Sales and Representation Partner",
+      "reason": "staff appointment"
+    },
+    {
+      "source": "Travel Trade Journal",
+      "title": "JW Marriott Mumbai Juhu appoints Subhankar Bose as General Manager",
+      "reason": "staff appointment"
+    },
+    {
+      "source": "Travel Trade Journal",
       "title": "Hyatt appoints Anshul Sharma as Communications Director for India & Southwest Asia",
       "reason": "staff appointment"
     },
     {
-      "source": "Hospitality ON",
-      "title": "Barrière brings its historic maisons together under the Héritage Collection, with a new monogram",
+      "source": "Business Traveller",
+      "title": "Business Traveller Adventskalender, Tag 24: Gewinnen Sie eine Übernachtung für zwei inklusive Frühstück in einem Minor Hotel in Deutschland",
+      "reason": "non-English"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Uffizien und Co: So viel müssen Sie künftig für Italiens Sehenswürdigkeiten bezahlen",
+      "reason": "non-English"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Counting Down at Anantara: Two Ways to Spend New Year’s Eve on the Palm",
+      "reason": "sponsored"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Pisten, Hotels, Skiregionen: Wem gehören die Alpen?",
+      "reason": "non-English"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Meinung: Warum wird die Kluft zwischen Business Class und Economy Class immer größer?",
       "reason": "non-English"
     },
     {
@@ -196,42 +227,12 @@
     },
     {
       "source": "Business Traveller",
-      "title": "So beruhigen Sie Ihre Nerven während des Festtagsstresses",
+      "title": "Entspannte Feiertage: So beruhigen Sie Ihre Nervensystem",
       "reason": "non-English"
     },
     {
       "source": "Business Traveller",
       "title": "Neue Regeln: Darauf müssen sich Autofahrer 2027 auf Europas Straßen einstellen",
-      "reason": "non-English"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Umana Bali: Private Villa Living Above Melasti Beach",
-      "reason": "sponsored"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Business Traveller Adventskalender, Tag 22: Gewinnen Sie ein Reise- und Loungewear-Set von Karo Kauer im Wert von über 198 Euro!",
-      "reason": "non-English"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Neue Einreiseregeln weltweit: Das hat sich aktuell geändert",
-      "reason": "non-English"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Nigeria’s Industrial Powerhouse: Why Investors Are Betting Big On The Lekki Economic Zone",
-      "reason": "sponsored"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Celebrate the Holidays by the Coast at InterContinental Ras Al Khaimah Mina Al Arab Resort & Spa",
-      "reason": "sponsored"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Luxushotels sehen sich immer ähnlicher – diese drei Marken machen es anders",
       "reason": "non-English"
     },
     {
@@ -242,68 +243,76 @@
   ],
   "items": [
     {
-      "title": "A Christmas game for reservations teams: 4 minutes, 10 bookings, 9 rooms",
-      "link": "https://www.hospitalitynet.org/news/4136216/a-christmas-game-for-reservations-teams-4-minutes-10-bookings-9-rooms",
+      "title": "You run 2 hotels in the same city. Can AI tell me why I should care?",
+      "link": "https://www.hospitalitynet.org/opinion/4136237/you-run-2-hotels-in-the-same-city-can-ai-tell-me-why-i-should-care",
       "source": "Hospitality Net",
       "region": "Global",
-      "pubDate": "2026-12-22T21:40:04.000Z",
-      "snippet": "Lobby built a free browser game simulating a nearly full Alpine hotel reservation plan, letting reservations staff experience the puzzle of fitting ten bookings into nine rooms under time pressure."
+      "pubDate": "2026-12-23T21:05:29.000Z",
+      "snippet": "The author tests AI hotel recommendations for a Los Angeles trip and finds that multi-property groups like Dorchester Collection fail to surface cross-hotel benefits that could sway booking decisions."
     },
     {
-      "title": "The Trouble With Room Nights as a Measure of OTA Momentum",
-      "link": "https://skift.com/2026/12/22/the-trouble-with-room-nights-as-a-measure-of-ota-momentum/",
+      "title": "Larry Ellison to Sell Sensei to Montage as the Longevity Brand Shrinks to One Resort",
+      "link": "https://skift.com/2026/12/23/larry-ellison-to-sell-sensei-to-montage-as-the-longevity-brand-shrinks-to-one-resort/",
       "source": "Skift",
       "region": "Global",
-      "pubDate": "2026-12-22T20:06:56.000Z",
-      "snippet": "Skift Take: An online travel agency could report record room nights while its consumer businesses are losing competitive relevance. Agentic AI could accelerate a trend that the industry's most closely watched performance metric does little to illuminate. Analysts and investors have for years focused on “room nights” as a key measure of online travel agency momentum."
+      "pubDate": "2026-12-23T19:11:40.000Z",
+      "snippet": "Skift Take: The operator of Montage and Pendry hotels sees its Sensei acquisition as a chance to build smaller resorts catering to wealthy travelers who want to live longer. Photo Caption: Exterior of the Sensei at Zadún spa at sunset at the Ritz-Carlton Reserve resort in San José del Cabo, Mexico."
     },
     {
-      "title": "SpiceJet skips parliamentary panel meet while MPs grill aviation ministry over crisis, shutdown rumours",
-      "link": "https://hospitality.economictimes.indiatimes.com/news/travel/spicejet-skips-parliamentary-panel-meet-while-mps-grill-aviation-ministry-over-crisis-shutdown-rumours/136952376",
-      "source": "ET HospitalityWorld",
-      "region": "India",
-      "pubDate": "2026-12-22T14:30:00.000Z",
-      "snippet": "SpiceJet missed a parliamentary committee meeting amid operational troubles and protests over unpaid salaries. MPs questioned the ministry about the airline’s crisis and response to workers. The ministry requested time to submit documents. Members raised concerns about airline concentration and shutdowns."
+      "title": "Tracking hotel stock movements in France and Europe: 1,074 properties in 2026",
+      "link": "https://hospitality-on.com/en/hospitality/tracking-hotel-stock-movements-france-and-europe-1074-properties-2026",
+      "source": "Hospitality ON",
+      "region": "Global",
+      "pubDate": "2026-12-23T19:00:00.000Z",
+      "snippet": "From Brora to Alanya, this interactive map brings together the year's openings, reopenings and rebrandings. Each hotel comes with a descriptive profile: number of rooms, star rating, group and address, where known. Updated daily by the newsroom."
     },
     {
-      "title": "121.46M Americans expected to travel over year-end holiday period: AAA",
-      "link": "https://www.hoteldive.com/news/aaa-holiday-travel-forecast-2026/886544/",
+      "title": "12 impactful hospitality leader interviews from 2026",
+      "link": "https://www.hoteldive.com/news/hospitality-leader-interviews-from-2026/886697/",
       "source": "Hotel Dive",
       "region": "Global",
-      "pubDate": "2026-12-22T14:11:50.000Z",
-      "snippet": "While the number of domestic year-end holiday travelers is “leveling off” after two record years, the period will remain “steadily busy,” per AAA Travel VP Stacey Barber. The number of Americans traveling this holiday period is expected to be relatively in line with 2024 and 2025, which saw a record 119.7 million travelers and 121.52 million travelers, respectively, per AAA."
+      "pubDate": "2026-12-23T14:10:31.000Z",
+      "snippet": "Hotel executives from Placemakr and IHG explained how their companies aim to target growth, while others revealed their plans for deploying artificial intelligence. Hotel executives shared how they’re targeting growth, while others revealed plans for deploying artificial intelligence."
     },
     {
-      "title": "US Congress passes SAFEGUARDS Act to reinvest passenger security fees in airport infrastructure",
-      "link": "https://www.traveldailynews.com/associations/us-airport-security-fees-safeguards-act/",
-      "source": "Travel Daily News",
-      "region": "Global",
-      "pubDate": "2026-12-22T13:32:41.000Z",
-      "snippet": "WASHINGTON – The US Congress has approved bipartisan legislation to redirect airport security fees towards modernising the country’s aviation security infrastructure. The SAFEGUARDS Act (H.R. 8770) advances a key legislative priority of the U.S. Travel Association . The legislation now awaits President Donald Trump’s signature."
+      "title": "Hocco secures Rs 460 crore investment from Sofina to expand its national footprint and strengthen manufacturing infrastructure",
+      "link": "https://hospitality.economictimes.indiatimes.com/news/operations/food-and-beverages/hocco-secures-rs-460-crore-investment-from-sofina-to-expand-its-national-footprint-and-strengthen-manufacturing-infrastructure/136978225",
+      "source": "ET HospitalityWorld",
+      "region": "India",
+      "pubDate": "2026-12-23T12:30:00.000Z",
+      "snippet": "The fresh capital will be deployed towards expanding Hocco's presence across new states, augmenting its manufacturing capacity and strengthening its distribution and cold chain infrastructure."
     },
     {
-      "title": "TAFI Gujarat’s Stakeholders Showcase Meet records biggest-ever edition",
-      "link": "https://travelbizmonitor.com/top-stories/tafi-gujarats-stakeholders-showcase-meet-records-biggest-ever-edition/",
+      "title": "Marriott Executive Apartments Bellandur Bengaluru targets long-stay guests, with a team that is 85 percent women",
+      "link": "https://hospitality.economictimes.indiatimes.com/news/hotels/marriott-executive-apartments-bellandur-bengaluru-targets-long-stay-guests-with-a-team-that-is-85-percent-women/136977457",
+      "source": "ET HospitalityWorld",
+      "region": "India",
+      "pubDate": "2026-12-23T10:30:00.000Z",
+      "snippet": "The group's newest long-stay property, is aiming to fill a gap that conventional hotels leave open. General manager Priti Jha says guests staying longer want familiarity, space and privacy rather than hurried service. She expects long stays to make up 40 to 50 percent of business, with foreigners forming about 60 percent of guests."
+    },
+    {
+      "title": "Thomas Cook India’s Nature Trails expands Goa portfolio with second resort in Colva",
+      "link": "https://www.hotelierindia.com/development/thomas-cook-indias-nature-trails-expands-goa-portfolio-with-second-resort-in-colva",
+      "source": "Hotelier India",
+      "region": "India",
+      "pubDate": "2026-12-23T09:59:47.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Eight Continents expands Signature Collection in Udaipur",
+      "link": "https://travelbizmonitor.com/top-stories/eight-continents-expands-signature-collection-in-udaipur/",
       "source": "TravelBiz Monitor",
       "region": "India",
-      "pubDate": "2026-12-22T10:54:07.000Z",
-      "snippet": "The third edition of the TAFI Gujarat Chapter’s Stakeholders Showcase Meet witnessed its biggest-ever participation, bringing together 110 exhibitors across 150 stalls at Ahmedabad’s YMCA Club. The two-day event recorded an impressive footfall of 1,400 visitors on Day 1, with strong participation continuing on the second day."
+      "pubDate": "2026-12-23T06:30:01.000Z",
+      "snippet": "UK-headquartered Eight Continents Hotels & Resorts has expanded its presence in Udaipur with the addition of a Signature Collection property. Set in Rajasthan’s City of Lakes, the resort combines traditional elegance, modern amenities and personalised hospitality, catering to travellers seeking leisure stays as well as celebrations and special occasions."
     },
     {
-      "title": "Mumbai airport’s international flight shift to Navi Mumbai to be fair, transparent, says Civil Aviation Minister",
-      "link": "https://travelbizmonitor.com/top-stories/mumbai-airports-international-flight-shift-to-navi-mumbai-to-be-fair-transparent-says-civil-aviation-minister/",
-      "source": "TravelBiz Monitor",
-      "region": "India",
-      "pubDate": "2026-12-22T10:42:09.000Z",
-      "snippet": "The Minister in a written reply in the Rajya Sabha said 91% of CSMIA’s existing traffic capacity will remain unaffected during Phase-I redevelopment of Terminal 1 and historic airline slots will be protected."
-    },
-    {
-      "title": "Langham Hospitality Group debuts in Thailand with The Langham, Custom House, Bangkok",
-      "link": "https://traveltradejournal.com/langham-hospitality-group-debuts-in-thailand-with-the-langham-custom-house-bangkok/",
+      "title": "Accor announces TRIBE’s India debut with signing of 70-key hotel in Jaipur",
+      "link": "https://traveltradejournal.com/accor-announces-tribes-india-debut-with-70-key-hotel-in-jaipur/",
       "source": "Travel Trade Journal",
       "region": "India",
-      "pubDate": "2026-12-22T04:07:24.000Z",
-      "snippet": "Langham Hospitality Group (LHG) has announced the opening of The Langham, Custom House, Bangkok, marking its debut in Thailand. The 75-room luxury hotel welcomed its first guests on December 20, 2026, following an extensive restoration and conservation programme that transformed one of Bangkok’s historic riverside landmarks into a luxury hospitality destination."
+      "pubDate": "2026-12-23T02:50:44.000Z",
+      "snippet": "Accor has announced the signing of TRIBE Jaipur Bani Park, marking the lifestyle hospitality brand’s debut in India. Scheduled to open in 2027, the 70-key hotel will be developed in partnership with Paradise Mehak Properties LLP, a Jaipur-based real estate and hospitality company promoted by the Saboo family."
     },
     {
       "title": "Embassy REIT, Hilton to bring India’s first Waldorf Astoria to Bengaluru in 2027",
@@ -312,14 +321,6 @@
       "region": "India",
       "pubDate": "2026-12-22T02:57:04.000Z",
       "snippet": "Embassy Office Parks REIT and Hilton have signed an agreement to develop India’s first Waldorf Astoria hotel at Embassy ONE on Bellary Road in Bengaluru, with the property expected to open in 2027. The 230-room hotel will mark the debut of Hilton’s luxury brand in the Indian market."
-    },
-    {
-      "title": "Fifty years of setting benchmarks: Anil Chadha on Legacy, Leadership and the Road Ahead",
-      "link": "https://www.hotelierindia.com/leadership/fifty-years-of-setting-benchmarks-anil-chadha-on-legacy-leadership-and-the-road-ahead",
-      "source": "Hotelier India",
-      "region": "India",
-      "pubDate": "2026-12-21T11:22:34.000Z",
-      "snippet": ""
     }
   ]
 }
