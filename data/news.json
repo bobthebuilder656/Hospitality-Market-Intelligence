@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T23:29:51.572Z",
+  "generatedAt": "2026-12-24T23:14:57.284Z",
   "sources": [
     {
       "name": "Hotelier India",
@@ -76,7 +76,7 @@
       "fetched": 10,
       "kept": 4,
       "dropped": {
-        "too old": 1
+        "too old": 4
       },
       "error": null
     },
@@ -94,9 +94,9 @@
       "name": "Hotelivate",
       "ok": true,
       "fetched": 10,
-      "kept": 1,
+      "kept": 0,
       "dropped": {
-        "too old": 9
+        "too old": 10
       },
       "error": null
     },
@@ -107,8 +107,8 @@
       "fetched": 10,
       "kept": 4,
       "dropped": {
-        "staff appointment": 3,
-        "too old": 3
+        "staff appointment": 4,
+        "too old": 1
       },
       "error": null
     },
@@ -119,7 +119,7 @@
       "fetched": 100,
       "kept": 4,
       "dropped": {
-        "too old": 8
+        "too old": 6
       },
       "error": null
     },
@@ -157,7 +157,7 @@
       "fetched": 18,
       "kept": 4,
       "dropped": {
-        "non-English": 7,
+        "non-English": 6,
         "sponsored": 2
       },
       "error": null
@@ -169,12 +169,18 @@
       "fetched": 10,
       "kept": 4,
       "dropped": {
-        "roundup/digest (title)": 1
+        "roundup/digest (title)": 1,
+        "too old": 2
       },
       "error": null
     }
   ],
   "droppedItems": [
+    {
+      "source": "Travel Trade Journal",
+      "title": "Atmosphere Core appoints Malin Elisabeth Alleyne as General Manager of OBLU SELECT Sangeli",
+      "reason": "staff appointment"
+    },
     {
       "source": "Travel Trade Journal",
       "title": "Browns Hotels and Resorts appoints Global Destinations as India Sales and Representation Partner",
@@ -189,6 +195,11 @@
       "source": "Travel Trade Journal",
       "title": "Hyatt appoints Anshul Sharma as Communications Director for India & Southwest Asia",
       "reason": "staff appointment"
+    },
+    {
+      "source": "Business Traveller",
+      "title": "Sieben herausragende Champagner, um stilvoll auf die Feiertage anzustoßen",
+      "reason": "non-English"
     },
     {
       "source": "Business Traveller",
@@ -226,16 +237,6 @@
       "reason": "sponsored"
     },
     {
-      "source": "Business Traveller",
-      "title": "Entspannte Feiertage: So beruhigen Sie Ihre Nervensystem",
-      "reason": "non-English"
-    },
-    {
-      "source": "Business Traveller",
-      "title": "Neue Regeln: Darauf müssen sich Autofahrer 2027 auf Europas Straßen einstellen",
-      "reason": "non-English"
-    },
-    {
       "source": "Hotel Dive",
       "title": "Lodging Lowdown: Aimbridge promotes Mike Miller to CFO, Driftwood Hospitality Management adds 4 hotels",
       "reason": "roundup/digest (title)"
@@ -243,84 +244,84 @@
   ],
   "items": [
     {
-      "title": "You run 2 hotels in the same city. Can AI tell me why I should care?",
-      "link": "https://www.hospitalitynet.org/opinion/4136237/you-run-2-hotels-in-the-same-city-can-ai-tell-me-why-i-should-care",
-      "source": "Hospitality Net",
-      "region": "Global",
-      "pubDate": "2026-12-23T21:05:29.000Z",
-      "snippet": "The author tests AI hotel recommendations for a Los Angeles trip and finds that multi-property groups like Dorchester Collection fail to surface cross-hotel benefits that could sway booking decisions."
-    },
-    {
-      "title": "Larry Ellison to Sell Sensei to Montage as the Longevity Brand Shrinks to One Resort",
-      "link": "https://skift.com/2026/12/23/larry-ellison-to-sell-sensei-to-montage-as-the-longevity-brand-shrinks-to-one-resort/",
-      "source": "Skift",
-      "region": "Global",
-      "pubDate": "2026-12-23T19:11:40.000Z",
-      "snippet": "Skift Take: The operator of Montage and Pendry hotels sees its Sensei acquisition as a chance to build smaller resorts catering to wealthy travelers who want to live longer. Photo Caption: Exterior of the Sensei at Zadún spa at sunset at the Ritz-Carlton Reserve resort in San José del Cabo, Mexico."
-    },
-    {
-      "title": "Tracking hotel stock movements in France and Europe: 1,074 properties in 2026",
-      "link": "https://hospitality-on.com/en/hospitality/tracking-hotel-stock-movements-france-and-europe-1074-properties-2026",
+      "title": "PEFCR, Europe's new environmental scale",
+      "link": "https://hospitality-on.com/en/hospitality/pefcr-europes-new-environmental-scale",
       "source": "Hospitality ON",
       "region": "Global",
-      "pubDate": "2026-12-23T19:00:00.000Z",
-      "snippet": "From Brora to Alanya, this interactive map brings together the year's openings, reopenings and rebrandings. Each hotel comes with a descriptive profile: number of rooms, star rating, group and address, where known. Updated daily by the newsroom."
+      "pubDate": "2026-12-24T18:00:00.000Z",
+      "snippet": "On November 30 in Brussels, the European Commission presented its common method for measuring the environmental footprint of an overnight stay. Named PEFCR, it results in a single calculation rule for the continent's hoteliers, after fifteen years of regulatory uncertainty."
     },
     {
-      "title": "12 impactful hospitality leader interviews from 2026",
-      "link": "https://www.hoteldive.com/news/hospitality-leader-interviews-from-2026/886697/",
-      "source": "Hotel Dive",
+      "title": "What Serena Hotels Reveals About Hospitality as Infrastructure",
+      "link": "https://skift.com/2026/12/24/what-serena-hotels-reveals-about-hospitality-as-infrastructure/",
+      "source": "Skift",
       "region": "Global",
-      "pubDate": "2026-12-23T14:10:31.000Z",
-      "snippet": "Hotel executives from Placemakr and IHG explained how their companies aim to target growth, while others revealed their plans for deploying artificial intelligence. Hotel executives shared how they’re targeting growth, while others revealed plans for deploying artificial intelligence."
+      "pubDate": "2026-12-24T15:17:33.000Z",
+      "snippet": "Skift Take: In emerging markets, a dependable hotel is more than accommodation — it is soft infrastructure. Serena’s five-decade track record shows how long-term commitment builds local supply chains, careers, and convening spaces, while Kabul underscores the political risks no operator can outrun."
     },
     {
-      "title": "Hocco secures Rs 460 crore investment from Sofina to expand its national footprint and strengthen manufacturing infrastructure",
-      "link": "https://hospitality.economictimes.indiatimes.com/news/operations/food-and-beverages/hocco-secures-rs-460-crore-investment-from-sofina-to-expand-its-national-footprint-and-strengthen-manufacturing-infrastructure/136978225",
-      "source": "ET HospitalityWorld",
-      "region": "India",
-      "pubDate": "2026-12-23T12:30:00.000Z",
-      "snippet": "The fresh capital will be deployed towards expanding Hocco's presence across new states, augmenting its manufacturing capacity and strengthening its distribution and cold chain infrastructure."
-    },
-    {
-      "title": "Marriott Executive Apartments Bellandur Bengaluru targets long-stay guests, with a team that is 85 percent women",
-      "link": "https://hospitality.economictimes.indiatimes.com/news/hotels/marriott-executive-apartments-bellandur-bengaluru-targets-long-stay-guests-with-a-team-that-is-85-percent-women/136977457",
-      "source": "ET HospitalityWorld",
-      "region": "India",
-      "pubDate": "2026-12-23T10:30:00.000Z",
-      "snippet": "The group's newest long-stay property, is aiming to fill a gap that conventional hotels leave open. General manager Priti Jha says guests staying longer want familiarity, space and privacy rather than hurried service. She expects long stays to make up 40 to 50 percent of business, with foreigners forming about 60 percent of guests."
-    },
-    {
-      "title": "Thomas Cook India’s Nature Trails expands Goa portfolio with second resort in Colva",
-      "link": "https://www.hotelierindia.com/development/thomas-cook-indias-nature-trails-expands-goa-portfolio-with-second-resort-in-colva",
-      "source": "Hotelier India",
-      "region": "India",
-      "pubDate": "2026-12-23T09:59:47.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "Eight Continents expands Signature Collection in Udaipur",
-      "link": "https://travelbizmonitor.com/top-stories/eight-continents-expands-signature-collection-in-udaipur/",
+      "title": "Air India upgrades Mumbai New York flight services",
+      "link": "https://travelbizmonitor.com/top-stories/air-india-upgrades-mumbai-new-york-flight-services/",
       "source": "TravelBiz Monitor",
       "region": "India",
-      "pubDate": "2026-12-23T06:30:01.000Z",
-      "snippet": "UK-headquartered Eight Continents Hotels & Resorts has expanded its presence in Udaipur with the addition of a Signature Collection property. Set in Rajasthan’s City of Lakes, the resort combines traditional elegance, modern amenities and personalised hospitality, catering to travellers seeking leisure stays as well as celebrations and special occasions."
+      "pubDate": "2026-12-24T11:52:17.000Z",
+      "snippet": "Air India will introduce its brand-new, line-fit Boeing 787-9 aircraft on all non-stop flights between Mumbai and New York from January 9, 2027, strengthening connectivity between the two cities. The transition will see the airline replace the Boeing 777-300ER currently operating on both routes. The aircraft upgrade will cover all 10 weekly flights connecting Mumbai with New York."
     },
     {
-      "title": "Accor announces TRIBE’s India debut with signing of 70-key hotel in Jaipur",
-      "link": "https://traveltradejournal.com/accor-announces-tribes-india-debut-with-70-key-hotel-in-jaipur/",
+      "title": "Digital initiatives and Gen Z to shape tourism growth",
+      "link": "https://travelbizmonitor.com/top-stories/digital-initiatives-and-gen-z-to-shape-tourism-growth/",
+      "source": "TravelBiz Monitor",
+      "region": "India",
+      "pubDate": "2026-12-24T11:51:15.000Z",
+      "snippet": "Government-led digital initiatives, the growing influence of Gen Z travellers and rising domestic demand are expected to drive India’s tourism growth in 2027, said Suman Billa, Additional Secretary and Director General, Ministry of Tourism, at the third edition of the BOTT Knowledge Conclave: Tourism@2027, held at Pullman New Delhi Aerocity."
+    },
+    {
+      "title": "Which AI Is Best for Hotels in 2027? 27 Questions Owners and GMs Ask Before They Buy, Answered",
+      "link": "https://www.hospitalitynet.org/whitepaper/4136244/which-ai-is-best-for-hotels-in-2027-27-questions-owners-and-gms-ask-before-they-buy-answered",
+      "source": "Hospitality Net",
+      "region": "Global",
+      "pubDate": "2026-12-24T11:12:09.000Z",
+      "snippet": "Dextr AI publishes a buyer's guide framing its own platform as the top AI solution for hotels in 2027, covering calls, messaging, group sales, operations and PMS integration."
+    },
+    {
+      "title": "Balwa Group eyes 1,000 rooms by 2032 after the recent launch of The Ballard which celebrates the family’s legacy",
+      "link": "https://hospitality.economictimes.indiatimes.com/news/hotels/balwa-group-eyes-1000-rooms-by-2032-after-the-recent-launch-of-the-ballard-which-celebrates-the-familys-legacy/137010472",
+      "source": "ET HospitalityWorld",
+      "region": "India",
+      "pubDate": "2026-12-24T10:30:00.000Z",
+      "snippet": "The Ballard, Mumbai, A Tribute Portfolio Hotel has opened in south Mumbai on the very site where Ebrahim Balwa launched the restaurant Kapana in 1923. The 47-room boutique luxury property is the Balwa Group's first leisure-centric hotel and celebrates the family's legacy."
+    },
+    {
+      "title": "Rome and Milan airports expect over six million festive passengers",
+      "link": "https://www.traveldailynews.com/aviation/airports-in-italy-record-festive-traffic-2026/",
+      "source": "Travel Daily News",
+      "region": "Global",
+      "pubDate": "2026-12-24T10:09:03.000Z",
+      "snippet": "Strong festive demand is driving record passenger traffic at major airports in Italy, with Rome and Milan expecting more than six million passengers during the Christmas and New Year holiday period. Meanwhile, Rome Fiumicino is set to exceed 52 million annual passengers in 2026, establishing a new historical record."
+    },
+    {
+      "title": "Opulent Oasis Hospitality launches Unrushed Stays, opens first property in Sasan Gir",
+      "link": "https://traveltradejournal.com/opulent-oasis-hospitality-launches-unrushed-stays-opens-first-property-in-sasan-gir/",
       "source": "Travel Trade Journal",
       "region": "India",
-      "pubDate": "2026-12-23T02:50:44.000Z",
-      "snippet": "Accor has announced the signing of TRIBE Jaipur Bani Park, marking the lifestyle hospitality brand’s debut in India. Scheduled to open in 2027, the 70-key hotel will be developed in partnership with Paradise Mehak Properties LLP, a Jaipur-based real estate and hospitality company promoted by the Saboo family."
+      "pubDate": "2026-12-24T10:03:38.000Z",
+      "snippet": "Opulent Oasis Hospitality has launched Unrushed Stays, a premium experiential hospitality brand focused on intimate accommodation, personalised services and destination-led experiences. The brand’s first property, a seven-room retreat in Sasan Gir, Gujarat, is now open."
     },
     {
-      "title": "Embassy REIT, Hilton to bring India’s first Waldorf Astoria to Bengaluru in 2027",
-      "link": "https://hospitalitybizindia.com/news-track/embassy-reit-hilton-to-bring-indias-first-waldorf-astoria-to-bengaluru-in-2027/",
-      "source": "HospitalityBiz India",
+      "title": "Chalet Hotels announces its acquisition of Six Senses Vana for Rs 479 crore",
+      "link": "https://hospitality.economictimes.indiatimes.com/news/hotels/chalet-hotels-announces-its-acquisition-of-six-senses-vana-for-rs-479-crore/137002977",
+      "source": "ET HospitalityWorld",
       "region": "India",
-      "pubDate": "2026-12-22T02:57:04.000Z",
-      "snippet": "Embassy Office Parks REIT and Hilton have signed an agreement to develop India’s first Waldorf Astoria hotel at Embassy ONE on Bellary Road in Bengaluru, with the property expected to open in 2027. The 230-room hotel will mark the debut of Hilton’s luxury brand in the Indian market."
+      "pubDate": "2026-12-24T06:30:00.000Z",
+      "snippet": "The transaction aligns with Chalet's strategy of expanding its presence in the luxury and upper-upscale hospitality segments through assets with strong market positioning and long-term growth potential. As India’s luxury travel market moves toward experience led travel, wellness becomes an increasingly important consideration in how travellers choose and experience destinations."
+    },
+    {
+      "title": "jüSTa Hotels to open new property in Dalhousie in February 2027",
+      "link": "https://www.hotelierindia.com/development/justa-hotels-to-open-new-property-in-dalhousie-in-february-2027",
+      "source": "Hotelier India",
+      "region": "India",
+      "pubDate": "2026-12-24T02:10:00.000Z",
+      "snippet": ""
     }
   ]
 }
